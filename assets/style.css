@@ -33,9 +33,18 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .标.类垭口{background:var(--红)}
 .标.类营地{background:#2c5f3f}
 .标.选中{outline:3px solid var(--墨);outline-offset:1px;z-index:2}
-.图钮{position:absolute;right:30px;top:30px;display:grid;border:1px solid var(--墨);background:var(--纸)}
+.图盒:empty::after{content:"正在打开地图…";position:absolute;inset:0;display:grid;place-items:center;color:var(--淡墨)}
+.图钮{position:absolute;right:30px;display:grid;border:1px solid var(--墨);background:var(--纸)} .图钮.上{top:30px} .图钮.下{bottom:66px}
 .图钮 button{width:44px;height:44px;border:0;border-bottom:1px solid var(--线);background:none;font-size:22px;line-height:1;cursor:pointer}
-.图钮 button:last-child{border-bottom:0;font-size:13px;font-weight:600}
+.图钮 button:last-child{border-bottom:0} .图钮 .字{font-size:13px;font-weight:600} .图钮 .图形钮{padding:10px} .图钮 [aria-pressed=true]{background:var(--湖);color:#fff}
+.图钮 svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.图说{position:absolute;left:30px;right:86px;bottom:66px;width:fit-content;max-width:360px;padding:8px 14px;background:var(--墨);color:#fff;font-size:14px;line-height:1.6} .图说[hidden]{display:none}
+/* 路线圆点：数字是并在一起的路线数 */
+.群层{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.群{position:absolute;left:calc(var(--径)/-2);top:calc(var(--径)/-2);width:var(--径);height:var(--径);padding:0;border:2px solid #fff;border-radius:50%;background:var(--红);color:#fff;font:700 13px/1 var(--黑);cursor:pointer;pointer-events:auto;box-shadow:0 1px 3px rgba(23,48,44,.5)}
+.群[hidden]{display:none} .群::after{content:"";position:absolute;inset:-9px;border-radius:50%} .群:hover{background:var(--墨)}
+.标.本线{left:-17px;top:-17px;width:34px;height:34px;background:var(--墨);z-index:3}
+.满屏{position:fixed!important;inset:0;z-index:60;height:auto!important} .锁住,.锁住 body{overflow:hidden}
 .图钮 button:hover{background:var(--湖浅)}
 .图署{position:absolute;left:22px;bottom:21px;padding:1px 7px;background:rgba(246,249,248,.86);font-size:11px;line-height:1.6;color:var(--淡墨)}
 .图署 a{color:inherit}
@@ -44,6 +53,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .地卡 strong{display:block;font-size:16px}
 .地卡 p{margin:4px 0 0}
 .地卡 .数{color:var(--淡墨)}
+.卡列{max-height:min(46vh,260px);margin:8px 0 0;padding:0;overflow:auto;list-style:none} .卡列 li{padding:7px 0;border-top:1px solid var(--线)} .卡列 a{display:block;font-weight:600} .卡列 .数{font-size:13px}
 .地卡 button{position:absolute;right:2px;top:2px;width:36px;height:36px;border:0;background:none;font-size:20px;cursor:pointer}
 
 /* ---------- 海拔剖面 ---------- */
@@ -62,7 +72,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .站头 a{color:var(--墨);text-decoration:none;padding:4px 0}
 .站头 a:hover{color:var(--湖);text-decoration:underline}
 h1,h2,h3{font-family:var(--宋);line-height:1.35;text-wrap:balance}
-h1{margin:44px 0 14px;font-size:clamp(38px,4.2vw,58px);font-weight:900;letter-spacing:.02em;line-height:1.15}
+h1{margin:44px 0 14px;font-size:clamp(36px,3.8vw,58px);font-weight:900;letter-spacing:.02em;line-height:1.15;word-break:keep-all;overflow-wrap:anywhere} h1.可断{word-break:normal}
 .外名{margin:0 0 16px;color:var(--淡墨);font-size:16px;line-height:1.6}
 .外名 span{display:block}
 .外{display:block;font-size:13px;line-height:1.5;color:var(--淡墨)}
@@ -99,7 +109,12 @@ dt{font-weight:600} dd{margin:0}
 .途中 .符.类水源,.途中 .符.类瀑布{background:var(--湖)} .途中 .符.类温泉{background:#a23b12} .途中 .符.类垭口{background:var(--红)} .途中 .符.类营地{background:#2c5f3f}
 .途中 small{display:block;font-size:14px;color:var(--淡墨)}
 .途中 .自 button{padding:5px 4px;font-size:14px} .途中 .自 .符{width:20px;height:20px;margin:1px 2px 0} .途中 .自 .外{display:inline;margin-left:8px}
+.途中.无里 button{grid-template-columns:26px 1fr}
+.还有{border-top:1px solid var(--线);font-size:15px} .还有 summary{padding:10px 4px;color:var(--淡墨);cursor:pointer} .还有 .途中{margin:0}
 .去图{margin-top:14px}
+.回图{position:fixed;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:5;min-height:44px;padding:0 18px;border:0;background:var(--墨);color:#fff;font-size:15px;font-weight:600;box-shadow:0 2px 8px rgba(23,48,44,.35);cursor:pointer} .回图[hidden]{display:none}
+.提示{margin:0 0 20px;font-size:14px;color:var(--淡墨)}
+.载入 p{color:var(--淡墨)}
 
 .钮{display:inline-block;padding:9px 18px;border:1px solid var(--墨);background:var(--纸);color:var(--墨);font-weight:600;text-decoration:none;cursor:pointer}
 .钮:hover{background:var(--湖浅)}
@@ -141,24 +156,31 @@ ol.来源 li:target{background:var(--湖浅)}
   .文栏{border-left:0;padding-left:20px;padding-right:20px}
   .站头,.天{margin-left:-20px;margin-right:-20px;padding-left:20px;padding-right:20px}
   .站头 b{display:none} .站头{flex-wrap:nowrap;overflow-x:auto;gap:4px 14px;white-space:nowrap} .站头 .回{margin-right:4px}
-  h1{margin-top:28px}
+  h1{margin-top:28px;font-size:clamp(26px,8.5vw,38px)}
   dl>div{grid-template-columns:5.4em 1fr}
-  .地卡{left:24px;top:24px;max-width:calc(100% - 100px)} .图钮{right:24px;top:24px}
+  .地卡{left:24px;top:24px;max-width:calc(100% - 100px)} .图钮{right:24px} .图钮.上{top:24px} .图钮.下{bottom:60px} .图说{left:24px;right:80px;bottom:60px}
 }
 @media (max-width:640px){
+  .图钮{grid-auto-flow:column} .图钮 button{border-bottom:0;border-right:1px solid var(--线)} .图钮 button:last-child{border-right:0}
+  .地卡{top:auto;bottom:24px;right:24px;z-index:4;max-width:none} .图说{right:126px}
+}
+@media (max-width:640px),(min-width:960px) and (max-width:1240px){
   .四栏 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .四栏 tr{display:grid;grid-template-columns:auto 1fr;gap:0 16px;padding:12px 0;border-bottom:1px solid var(--线)}
   .四栏 th,.四栏 td{padding:0;border:0} .四栏 th,.四栏 td:last-child{grid-column:1/-1} .四栏 th{font-size:17px}
   .四栏 td:nth-child(3){font-weight:600}
+  .给司机 button{display:block;padding:10px 14px} .给司机 i{display:block;margin-top:2px;text-align:left}
 }
-@media (max-width:480px){ .清单{columns:1} .途中 button{grid-template-columns:4.2em 26px 1fr} }
-@media (min-width:960px){ .去图{display:none} }
+@media (max-width:480px){
+  .清单{columns:1} .途中 button{grid-template-columns:4.2em 26px 1fr}
+  .天数{gap:2px 18px}
+}
+@media (min-width:960px){ .去图,.回图{display:none} }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .天::before{transition:none} }
-@media print{ .图钮,.站头,.去图,.下载{display:none} .版面{display:block} .图栏{position:static;height:150mm} }
+@media print{ .回图,.图钮,.站头,.去图,.下载{display:none} .版面{display:block} .图栏{position:static;height:150mm} }
 
 /* ---------- 首页 ---------- */
-.首页 .图栏{grid-template-rows:minmax(0,1fr)}
-.首页 .标.类路线{background:var(--红)}
+.首页 .图栏{grid-template-rows:minmax(0,1fr)} .首页 .短句{margin-bottom:6px}
 .首页 h2{display:flex;align-items:baseline;gap:12px;margin:44px 0 6px;font-size:24px} .首页 h2 small{font:500 14px var(--黑);color:var(--淡墨)}
 .筛选{display:grid;gap:12px;margin:0 0 18px;padding:18px 0;border-top:1px solid var(--墨);border-bottom:1px solid var(--线)}
 .筛{display:flex;flex-wrap:wrap;gap:8px;align-items:center} .筛>span,.搜>span{width:3.2em;font-weight:600;font-size:15px}
@@ -169,7 +191,9 @@ ol.来源 li:target{background:var(--湖浅)}
 .计{margin:0;font-weight:600}
 .路线{display:block;padding:12px 0;border-top:1px solid var(--线);color:inherit;text-decoration:none} .路线:hover{background:var(--湖浅)}
 .路名{display:block;font:700 19px/1.4 var(--宋)} .路名 .外{font-family:var(--黑);font-weight:400}
-.路数{display:block;margin-top:3px;font-size:15px} .路注{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--淡墨)} .路注 .紧{color:#a01622;font-weight:600} .路注 .已存{color:#2c5f3f;font-weight:600} .路注 [hidden]{display:none}
+.路数{display:block;margin-top:3px;font-size:15px} .路数 span{white-space:nowrap} .路注{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--淡墨)} .路注 .紧{color:#a01622;font-weight:600} .路注 .已存{color:#2c5f3f;font-weight:600} .路注 [hidden]{display:none}
 .地卡 .钮{padding:6px 14px;font-size:14px}
 .先看 .钮{margin:4px 0 8px}
-@media (max-width:959px){ .首页 .图盒{height:46vh;height:46dvh} }
+.先看 .钮+.钮{margin-left:0}
+@media (max-width:959px){ .首页 .图盒{height:56vh;height:56dvh} .筛 button{min-height:36px;padding:4px 11px} .筛选{gap:10px} }
+@media (max-width:480px){ .筛[aria-label=地区]>span{width:100%} }

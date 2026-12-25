@@ -4,7 +4,7 @@
 <wpt lat="40.8231" lon="75.2887"><ele>3110</ele><name>塔什拉巴特驿站 / Tash-Rabat Caravanserai</name><desc>караван-сарай Таш-Рабат；15 世纪的石头驿站，旁边有蒙古包营地。门票 100 索姆。</desc><type>车站</type></wpt>
 <wpt lat="40.82164945" lon="75.2890185"><ele>3105</ele><name>露营地 / camp site</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="40.8178071" lon="75.2868507"><ele>3126</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="40.74" lon="75.3034"><ele>4019</ele><name>熊猫垭口 / Panda Pass</name><desc>перевал Панда；标高 4,025 米，南面就是恰特尔湖（Чатыр-Көл）。</desc><type>垭口</type></wpt>
+<wpt lat="40.74" lon="75.3034"><ele>4019</ele><name>熊猫垭口 / Panda Pass</name><desc>перевал Панда；标高 4,025 米，南面就是恰特尔科尔湖（Чатыр-Көл）。</desc><type>垭口</type></wpt>
 <trk><name>塔什拉巴特–熊猫垭口 / Tash-Rabat to Panda Pass</name><trkseg>
 <trkpt lat="40.823103" lon="75.288970"><ele>3108</ele></trkpt>
 <trkpt lat="40.823008" lon="75.288973"><ele>3107</ele></trkpt>

@@ -49,12 +49,18 @@
       剖.指(p.公里, true);
     }
   });
-  盒.append(地卡,
-    造("div", { class: "图钮" },
-      造("button", { type: "button", "aria-label": "放大", 点: () => 图.缩(1.7, undefined, undefined, true) }, "+"),
-      造("button", { type: "button", "aria-label": "缩小", 点: () => 图.缩(1 / 1.7, undefined, undefined, true) }, "−"),
-      造("button", { type: "button", 点: () => { 看天(-1); 图.看全程(); } }, "全程")),
-    造("div", { class: "图署" }, "地图数据 © ", 造("a", { href: "https://www.openstreetmap.org/copyright", target: "_blank", rel: "noopener" }, "开放街图（OpenStreetMap）"), " 贡献者"));
+  盒.append(地卡); 图.装钮(() => { 看天(-1); 图.选中(null); 图.看全程(); }, async () => { 图.选中(null); if (!图.国) 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); 图.看全国(); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); } });
+
+  /* 全国底图和其他路线：页面先显示完，再悄悄下载；点“全国”时马上下载 */
+  const 引入 = u => new Promise((好, 坏) => { const e = document.createElement("script"); e.src = u; e.onload = 好; e.onerror = () => { e.remove(); 坏(new Error(u)); }; document.head.append(e); });
+  const 本号 = D.编号, 站 = window.网站版, 址 = r => "../" + r.号 + (location.protocol === "file:" ? "/index.html" : "/");
+  let 全国事 = null;
+  function 接全国() {
+    return 全国事 ||= Promise.all(站.全国.map(引入)).then(() => {
+      图.接国(new window.全国层(图, window.总图数据, window.全部路线, { 根: "../assets/kg/", 址, 本号, 当选: 员 => { if (图.开 !== null) 图.选中(null); if (员 && 员.length === 1) 图.国.亮 = 员[0]; window.全国层.填卡(地卡, 员, 址, () => 图.选中(null)); } }));
+      写附近();
+    }).catch(e => { 全国事 = null; throw e; });
+  }
   const 去地点 = p => { if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(D.地点.indexOf(p), true); };
 
   /* ---------- 海拔剖面 ---------- */
@@ -76,7 +82,7 @@
       }
       S("text", { x: L - 8, y: T - 12, "text-anchor": "end" }, v).textContent = "米";
       const 里隔 = [.5, 1, 2, 5, 10, 20, 50].find(v => D.全长 / v <= (窄 ? 6 : 11)) || 50;
-      for (let k = 0; k <= D.全长 - 里隔 * .35; k += 里隔) S("text", { x: X(k), y: h - 7, "text-anchor": "middle" }, v).textContent = k ? +k.toFixed(1) : "0";
+      for (let k = 0; X(k) < w - R - 46; k += 里隔) S("text", { x: X(k), y: h - 7, "text-anchor": "middle" }, v).textContent = k ? +k.toFixed(1) : "0";
       S("text", { x: w - R, y: h - 7, "text-anchor": "end" }, v).textContent = "公里";
       const 线 = (a, b) => { let s = ""; for (let k = a; k < b; k += Math.max(.02, D.全长 / 900)) s += `${s ? "L" : "M"}${X(k).toFixed(1)} ${Y(在(k)).toFixed(1)}`; return s + `L${X(b).toFixed(1)} ${Y(在(b)).toFixed(1)}`; };
       const 面 = (a, b) => 线(a, b) + `L${X(b)} ${h - B}L${X(a)} ${h - B}Z`;
@@ -170,7 +176,7 @@
       造("li", null, "安卓手机：用 Chrome 打开，点右上角菜单，选“添加到主屏幕”，再打开要走的路线。"),
       造("li", null, "在微信里：先点右上角“…”，选“在浏览器打开”，再按上面做。")));
     navigator.serviceWorker.register("../sw.js").then(() => navigator.serviceWorker.ready)
-      .then(() => caches.open("kghike-routes")).then(c => c.addAll(window.网站版.文件)).then(() => { 存好.hidden = false; }).catch(() => {});
+      .then(() => caches.open("kghike-routes")).then(async c => { for (const f of 站.文件) if (f === "./" || !(await c.match(f))) await c.add(f); }).then(() => { 存好.hidden = false; }).catch(() => {});
   }
 
   /* 线路从哪来、有多准：按地图数据自动写 */
@@ -191,7 +197,7 @@
     T.回 ? [造("h3", null, T.回.题 || "从终点回来"), 段(T.回.文, T.回.源)] : null,
     T.地名 ? [造("h3", null, "给司机看"), 造("p", null, "点一下放大成整屏，直接把手机递给司机。"), 可亮(T.地名)] : null];
 
-  const 头部 = 造("header", null, 造("h1", null, N.名称 || D.名称), 造("p", { class: "外名" }, D.俄名 ? 造("span", { lang: "ru" }, D.俄名) : null, D.英名 ? 造("span", { lang: "en" }, D.英名) : null),
+  const 头部 = 造("header", null, 造("h1", { class: /[^\s：–（）]{9,}/.test(N.名称 || D.名称) ? "可断" : null }, (N.名称 || D.名称).replace(/第 (\d+) 段/, "第\u00a0$1\u00a0段")), 造("p", { class: "外名" }, D.俄名 ? 造("span", { lang: "ru" }, D.俄名) : null, D.英名 ? 造("span", { lang: "en" }, D.英名) : null),
     造("p", { class: "短句" }, N.短句),
     造("p", { class: "总数" }, N.总数 || (D.示意 ? (实.公里 ? `约 ${数(实.公里)} 公里${实.升 ? `，累计爬升约 ${数(实.升)} 米` : ""}（资料数字）` : "里程以当地资料为准") : 0) || `${倍 === 2 ? "往返 " : ""}${总里 < 20 ? +总里.toFixed(1) : Math.round(总里)} 公里，${一日 ? (N.时长 || "当天走完") : N.按段 ? `分 ${D.分天.length} 段，要走 ${N.按段}` : `走 ${D.分天.length} 天`}，累计爬升约 ${数(约(倍 === 2 ? D.总升 + D.总降 : D.分天.reduce((v, t) => v + t.升, 0)))} 米`),
     N.警告 ? 造("div", { class: "警告", role: "note" }, 造("h3", null, N.警告.题), 段(N.警告.文, N.警告.源)) : null,
@@ -199,6 +205,13 @@
     N.先看 ? 造("div", { class: "先看" }, 造("h3", null, `先知道这${"零一两三四五"[N.先看.length]}件事`), 造("ul", null, N.先看.map(t => 造("li", null, t)))) : null,
     D.示意 ? null : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地和水源，地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。")),
     离线块);
+  const 沿途 = 点 => 点.length ? 造("ul", { class: "途中" + (D.示意 ? " 无里" : "") }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, D.示意 ? null : 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))) : null;
+  /* 开放街图里自动标出的营地、泉眼：平时收成一行，免得把行程拉得太长 */
+  const 收起 = 点 => {
+    if (点.length < 3) return 沿途(点);
+    const 计 = {}; for (const p of 点) { const n = { 营地: /住宿|客栈|宾馆/.test(p.名) ? "住宿点" : "营地", 水源: "山泉", 休息: "观景或歇脚点" }[p.类] || p.类; 计[n] = (计[n] || 0) + 1; }
+    return 造("details", { class: "还有" }, 造("summary", null, "地图上还标了 " + Object.entries(计).map(([n, k]) => `${k} 个${n}`).join("、")), 沿途(点));
+  };
   const 段落 = [
     栏("行程", 一日 ? "怎么走" : N.按段 ? "分段走法" : "分日行程", N.行程.map((t, i) => {
       const s = D.分天[i], 低 = Math.min(s.起, s.止), 高 = Math.max(s.起, s.止), 倒 = s.起 > s.止, 末 = i === N.行程.length - 1;
@@ -210,7 +223,7 @@
         : 造("ul", { class: "天数" }, 造("li", null, 倍 === 2 ? "往返 " : null, 造("b", null, 公里字(一日 ? D.全长 * 倍 : s.里 ?? 高 - 低)), " 公里"), 造("li", null, "上升 ", 造("b", null, 数(升)), " 米"), 造("li", null, "下降 ", 造("b", null, 数(降)), " 米"), t.用时 ? 造("li", null, t.用时) : null),
         t.文.map((x, j) => 造("p", null, x, j === t.文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 一日 ? "" : 末 ? "到了之后：" : "过夜：", t.住, 源(t.源)) : null,
         造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); $("地图").scrollIntoView({ behavior: 顺 }); } }, 一日 ? "看地图" : `在地图上看这一${天字}`),
-        造("ul", { class: "途中" }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, D.示意 ? null : 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))));
+        沿途(点.filter(p => !p.自)), 收起(点.filter(p => p.自)));
       天块.push(e); return e;
     }), (N.变体 || []).map(v => [造("h3", null, v.题), 造("p", null, v.文, 源(v.源)),
       v.段 ? 表(["", "路段", "里程"], v.段.map(([题, a, b], i) => [`第 ${i + 1} 天`, 题, Math.abs(公里处(b) - 公里处(a)).toFixed(1) + " 公里"])) : null])),
@@ -234,10 +247,23 @@
       造("ol", { class: "来源" }, 用过.map((k, i) => 造("li", { id: "来源" + (i + 1) }, 造("a", { href: 公.来源[k][1], target: "_blank", rel: "noopener" }, 公.来源[k][0]), 造("span", null, "，" + 公.来源[k][2])))),
       造("p", { class: "尾" }, `地图数据生成于 ${D.生成日期}。步道、营地、水源来自开放街图（OpenStreetMap），按开放数据库许可（ODbL）使用；高程来自公开地形瓦片（Terrain Tiles）。`))];
 
-  $("正文").append(
+  const 附近栏 = 造("section", { class: "附近", hidden: true, "aria-labelledby": "附近" });
+  function 写附近() {
+    const L = window.全部路线, 本 = L.find(r => r.号 === 本号); if (!本) return;
+    const 米 = window.总图数据.米每像素 / 1000, 近 = L.filter(r => r !== 本).map(r => [Math.hypot(r.点[0] - 本.点[0], r.点[1] - 本.点[1]) * 米, r]).sort((a, b) => a[0] - b[0]).slice(0, 5);
+    附近栏.replaceChildren(造("h2", { id: "附近" }, "附近的路线"), ...近.map(([d, r]) => 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 外(r.俄, r.英)), 造("span", { class: "路数" }, window.全国层.概项(r).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("span", null, d < 1.5 ? "起点就在附近" : `直线约 ${d < 10 ? Math.round(d) : Math.round(d / 5) * 5} 公里`), r.月 ? 造("span", null, r.月) : null))));
+    附近栏.hidden = false;
+  }
+  段落.splice(段落.length - 1, 0, 附近栏);
+
+  $("正文").replaceChildren(
     造("nav", { class: "站头", "aria-label": "本页内容" }, window.网站版 ? 造("a", { class: "回", href: window.网站版.首页 }, "全部路线") : 造("b", null, "吉尔吉斯徒步"),
       [["行程", 一日 ? "走法" : "行程"], ["交通", "交通"], ["住宿", "住宿"], ["花费", "花费"], ["风险", "风险"], ["问路", "问路"], ["来源", "来源"]].map(([a, b]) => 造("a", { href: "#" + a }, b))),
     头部, ...段落);
+  /* 手机上往下读的时候，右下角留一个回到地图的按钮 */
+  const 回图 = 造("button", { class: "回图", type: "button", hidden: true, 点: () => $("地图").scrollIntoView({ behavior: 顺 }) }, "回到地图"); document.body.append(回图);
+  if (window.IntersectionObserver) new IntersectionObserver(([e]) => { 回图.hidden = e.isIntersecting; }).observe(盒);
+  (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => 接全国().catch(() => {}), { timeout: 4000 });
 
   /* 宽屏时，读到哪一天，地图就飞到哪一天；读完行程回到全程 */
   let 上次 = -2, 等;

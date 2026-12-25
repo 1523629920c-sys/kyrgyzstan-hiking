@@ -1,13 +1,21 @@
-/* 离线缓存：有网时拿最新的，4 秒没回应或断网就用存下来的。共用文件随版本更新，打开过的路线存在 kghike-routes 里 */
-const 库 = "kghike-5fa7e6606b", 线库 = "kghike-routes", 文件 = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js", "assets/page.js", "assets/common.js", "assets/style.css", "assets/home.js", "assets/routes.js", "assets/country.js", "assets/country.webp"], 共用 = new Set(文件.map(f => new URL(f, self.registration.scope).pathname));
+/* 离线缓存。文件名后面带版本号（?v=）的，内容不会变：手机里有就直接用。网页本身先拿最新的，4 秒没回应或断网才用存下来的。
+   共用文件随版本更新；打开过的路线和全国地图块存在 kghike-routes 里 */
+const 库 = "kghike-e7838ded90", 线库 = "kghike-routes", 文件 = ["./", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=b0a6c96f", "assets/kg.js?v=d810b1b7", "assets/page.js?v=a5fa7972", "assets/common.js?v=14e7fa8c", "assets/style.css?v=06da613f", "assets/home.js?v=48ea62a6", "assets/routes.js?v=23bf05af", "assets/country.js?v=0dd9bea0", "assets/kg/base.webp?v=ecef66e7"], 共用 = new Set(文件.map(f => new URL(f, self.registration.scope).href));
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(库).then(c => c.addAll(文件.map(f => new Request(f, { cache: "reload" }))))); });
 /* 同一网址下还有别的项目，只清理自己的旧缓存 */
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("kghike-") && n !== 库 && n !== 线库).map(n => caches.delete(n)))).then(() => self.clients.claim())));
+/* 存一份；同一个文件的旧版本顺手删掉 */
+async function 存下(键, r) {
+  const c = await caches.open(共用.has(键) ? 库 : 线库), 路 = 键.split("?")[0]; await c.put(键, r);
+  if (键.includes("?v=")) for (const q of await c.keys(路, { ignoreSearch: true })) if (q.url !== 键) await c.delete(q);
+}
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== location.origin) return;
-  const 存的 = () => caches.match(u.origin + u.pathname);
-  const 网 = fetch(e.request).then(async r => { if (r.ok && !r.redirected) { const 副 = r.clone(); await caches.open(共用.has(u.pathname) ? 库 : 线库).then(c => c.put(u.origin + u.pathname, 副)).catch(() => {}); } return r; });
-  e.waitUntil(网.then(() => {}, () => {}));
-  e.respondWith(Promise.race([网, new Promise((_, 停) => setTimeout(停, 4000))]).catch(() => 存的().then(r => r || 网)));
+  if (e.request.method !== "GET" || u.origin !== location.origin || !u.href.startsWith(self.registration.scope)) return;
+  const 定版 = u.searchParams.has("v"), 键 = 定版 ? u.href : u.origin + u.pathname;
+  const 取 = () => fetch(e.request).then(r => { if (r.ok && !r.redirected) { const 副 = r.clone(); e.waitUntil(存下(键, 副).catch(() => {})); } return r; });
+  const 旧的 = () => caches.match(键, { ignoreSearch: true });
+  if (定版) { e.respondWith(caches.match(键).then(r => r || 取().catch(() => 旧的().then(r => r || Response.error())))); return; }
+  const 网 = 取(); e.waitUntil(网.then(() => {}, () => {}));
+  e.respondWith(Promise.race([网, new Promise((_, 停) => setTimeout(停, 4000))]).catch(() => 旧的().then(r => r || 网)));
 });
