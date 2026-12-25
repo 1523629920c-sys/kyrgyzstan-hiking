@@ -208,7 +208,7 @@
         造("div", { class: "天头" }, 一日 ? null : 造("span", null, `第 ${i + 1} ${天字}`), 造("h3", null, t.题)),
         D.示意 ? 造("ul", { class: "天数" }, 一日 && 实.公里 ? [造("li", null, 造("b", null, 数(实.公里)), " 公里"), 实.升 ? 造("li", null, "上升 ", 造("b", null, 数(实.升)), " 米") : null, 实.降 ? 造("li", null, "下降 ", 造("b", null, 数(实.降)), " 米") : null] : t.公里 ? 造("li", null, 造("b", null, 数(t.公里)), " 公里") : null, t.实用时 ? 造("li", null, t.用时) : null)
         : 造("ul", { class: "天数" }, 造("li", null, 倍 === 2 ? "往返 " : null, 造("b", null, 公里字(一日 ? D.全长 * 倍 : s.里 ?? 高 - 低)), " 公里"), 造("li", null, "上升 ", 造("b", null, 数(升)), " 米"), 造("li", null, "下降 ", 造("b", null, 数(降)), " 米"), t.用时 ? 造("li", null, t.用时) : null),
-        t.文.map((x, j) => 造("p", null, x, j === t.文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 末 || 一日 ? "" : "过夜：", t.住, 源(t.源)) : null,
+        t.文.map((x, j) => 造("p", null, x, j === t.文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 一日 ? "" : 末 ? "到了之后：" : "过夜：", t.住, 源(t.源)) : null,
         造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); $("地图").scrollIntoView({ behavior: 顺 }); } }, 一日 ? "看地图" : `在地图上看这一${天字}`),
         造("ul", { class: "途中" }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, D.示意 ? null : 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))));
       天块.push(e); return e;
@@ -221,7 +221,7 @@
       N.水 ? [造("h3", null, "喝水"), 造("p", null, N.水.文, 源(N.水.源))] : null),
 
     栏("花费", "花费和装备", N.花费 ? [表(["项目", "价格", "说明"], N.花费.表), N.花费.说明 ? 造("p", null, N.花费.说明, 源(N.花费.源)) : null] : null,
-      造("h3", null, "必带装备"), 造("ul", { class: "清单" }, (装.必带 || 装备.必带).concat(装.另带 || []).map(x => 造("li", null, x))),
+      造("h3", null, "必带装备"), 造("ul", { class: "清单" }, (装.必带 || 装备.必带).concat(装.另带 || []).map(x => 造("li", null, D.示意 ? x.replace("和本页的轨迹文件", "") : x))),
       (装.露营加 || 装备.露营加) && !装.不露营 ? [造("h3", null, "自己露营再加"), 造("ul", { class: "清单" }, (装.露营加 || 装备.露营加).map(x => 造("li", null, x)))] : null,
       R && R.租 ? 造("p", null, R.租.文, 源(R.租.源)) : null),
 
