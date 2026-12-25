@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>阿特巴希科尔托尔湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="41.3433" lon="76.6287"><ele>2969</ele><name>车路尽头 / end of the road</name><desc>конец дороги；河谷路尽头一带，小路从这里往北到湖口。</desc><type>车站</type></wpt>
+<wpt lat="41.3526843" lon="76.6287374"><ele>3013</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="41.36" lon="76.628"><ele>3062</ele><name>科尔托尔湖 / Kol-Tor Lake</name><desc>озеро Көл-Төр；约 3,080 米，湖口有一小片营地。</desc><type>营地</type></wpt>
+<trk><name>阿特巴希科尔托尔湖 / Kol-Tor Lake (At-Bashi)</name><trkseg>
+<trkpt lat="41.343259" lon="76.628653"><ele>2971</ele></trkpt>
+<trkpt lat="41.343582" lon="76.628467"><ele>2982</ele></trkpt>
+<trkpt lat="41.343904" lon="76.628282"><ele>2992</ele></trkpt>
+<trkpt lat="41.344347" lon="76.628348"><ele>2984</ele></trkpt>
+<trkpt lat="41.344790" lon="76.628414"><ele>2980</ele></trkpt>
+<trkpt lat="41.345233" lon="76.628480"><ele>2973</ele></trkpt>
+<trkpt lat="41.345676" lon="76.628547"><ele>2972</ele></trkpt>
+<trkpt lat="41.346096" lon="76.628397"><ele>2982</ele></trkpt>
+<trkpt lat="41.346517" lon="76.628247"><ele>2989</ele></trkpt>
+<trkpt lat="41.346938" lon="76.628097"><ele>3005</ele></trkpt>
+<trkpt lat="41.347171" lon="76.627904"><ele>3011</ele></trkpt>
+<trkpt lat="41.347405" lon="76.627711"><ele>3019</ele></trkpt>
+<trkpt lat="41.347679" lon="76.627724"><ele>3014</ele></trkpt>
+<trkpt lat="41.347954" lon="76.627737"><ele>3010</ele></trkpt>
+<trkpt lat="41.348389" lon="76.627650"><ele>2997</ele></trkpt>
+<trkpt lat="41.348825" lon="76.627563"><ele>2999</ele></trkpt>
+<trkpt lat="41.349261" lon="76.627476"><ele>3009</ele></trkpt>
+<trkpt lat="41.349759" lon="76.627516"><ele>3023</ele></trkpt>
+<trkpt lat="41.350257" lon="76.627557"><ele>3026</ele></trkpt>
+<trkpt lat="41.350756" lon="76.627597"><ele>3026</ele></trkpt>
+<trkpt lat="41.351115" lon="76.627414"><ele>3038</ele></trkpt>
+<trkpt lat="41.351600" lon="76.627592"><ele>3033</ele></trkpt>
+<trkpt lat="41.352085" lon="76.627769"><ele>3027</ele></trkpt>
+<trkpt lat="41.352570" lon="76.627947"><ele>3030</ele></trkpt>
+<trkpt lat="41.353055" lon="76.628125"><ele>3035</ele></trkpt>
+<trkpt lat="41.353487" lon="76.628028"><ele>3043</ele></trkpt>
+<trkpt lat="41.353797" lon="76.628074"><ele>3048</ele></trkpt>
+<trkpt lat="41.354107" lon="76.628121"><ele>3053</ele></trkpt>
+<trkpt lat="41.354556" lon="76.628357"><ele>3065</ele></trkpt>
+<trkpt lat="41.355005" lon="76.628592"><ele>3071</ele></trkpt>
+<trkpt lat="41.355453" lon="76.628828"><ele>3086</ele></trkpt>
+<trkpt lat="41.355902" lon="76.629064"><ele>3089</ele></trkpt>
+<trkpt lat="41.356128" lon="76.628933"><ele>3091</ele></trkpt>
+<trkpt lat="41.356412" lon="76.628994"><ele>3083</ele></trkpt>
+<trkpt lat="41.360000" lon="76.628000"><ele>3062</ele></trkpt>
+</trkseg></trk></gpx>

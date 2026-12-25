@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>苏卢托尔双湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="42.3616" lon="73.8118"><ele>3064</ele><name>图阿舒隧道停车场 / Too-Ashuu tunnel parking</name><desc>парковка у тоннеля Төө-Ашуу；比什凯克–奥什公路上，隧道北口前。</desc><type>车站</type></wpt>
+<wpt lat="42.359" lon="73.8012"><ele>3184</ele><name>下湖 / lower lake</name><desc>нижнее озеро；附近常有马群。</desc><type>休息</type></wpt>
+<wpt lat="42.3547" lon="73.8"><ele>3241</ele><name>上湖 / upper lake</name><desc>верхнее озеро；两个湖里较高、较大的一个。</desc><type>休息</type></wpt>
+<trk><name>苏卢托尔双湖 / Suluutor (Kyz-Jigit) Lakes</name><trkseg>
+<trkpt lat="42.361427" lon="73.810722"><ele>3098</ele></trkpt>
+<trkpt lat="42.361825" lon="73.810450"><ele>3088</ele></trkpt>
+<trkpt lat="42.362223" lon="73.810177"><ele>3089</ele></trkpt>
+<trkpt lat="42.362452" lon="73.809972"><ele>3097</ele></trkpt>
+<trkpt lat="42.362681" lon="73.809766"><ele>3099</ele></trkpt>
+<trkpt lat="42.363079" lon="73.809370"><ele>3106</ele></trkpt>
+<trkpt lat="42.363477" lon="73.808973"><ele>3120</ele></trkpt>
+<trkpt lat="42.363789" lon="73.808591"><ele>3118</ele></trkpt>
+<trkpt lat="42.363960" lon="73.808275"><ele>3122</ele></trkpt>
+<trkpt lat="42.364131" lon="73.807960"><ele>3120</ele></trkpt>
+<trkpt lat="42.364332" lon="73.807583"><ele>3116</ele></trkpt>
+<trkpt lat="42.364495" lon="73.807410"><ele>3121</ele></trkpt>
+<trkpt lat="42.364841" lon="73.807236"><ele>3129</ele></trkpt>
+<trkpt lat="42.365047" lon="73.807160"><ele>3126</ele></trkpt>
+<trkpt lat="42.365244" lon="73.806987"><ele>3132</ele></trkpt>
+<trkpt lat="42.365436" lon="73.806836"><ele>3138</ele></trkpt>
+<trkpt lat="42.365684" lon="73.806767"><ele>3142</ele></trkpt>
+<trkpt lat="42.365890" lon="73.806836"><ele>3142</ele></trkpt>
+<trkpt lat="42.366164" lon="73.807022"><ele>3142</ele></trkpt>
+<trkpt lat="42.366416" lon="73.807247"><ele>3142</ele></trkpt>
+<trkpt lat="42.366669" lon="73.807473"><ele>3142</ele></trkpt>
+<trkpt lat="42.366908" lon="73.807745"><ele>3143</ele></trkpt>
+<trkpt lat="42.367118" lon="73.807913"><ele>3142</ele></trkpt>
+<trkpt lat="42.367242" lon="73.807954"><ele>3141</ele></trkpt>
+<trkpt lat="42.367289" lon="73.807879"><ele>3144</ele></trkpt>
+<trkpt lat="42.367156" lon="73.807705"><ele>3149</ele></trkpt>
+<trkpt lat="42.366848" lon="73.807282"><ele>3159</ele></trkpt>
+<trkpt lat="42.366604" lon="73.806862"><ele>3168</ele></trkpt>
+<trkpt lat="42.366360" lon="73.806443"><ele>3169</ele></trkpt>
+<trkpt lat="42.366176" lon="73.806130"><ele>3171</ele></trkpt>
+<trkpt lat="42.365992" lon="73.805817"><ele>3179</ele></trkpt>
+<trkpt lat="42.365791" lon="73.805626"><ele>3181</ele></trkpt>
+<trkpt lat="42.365633" lon="73.805539"><ele>3181</ele></trkpt>
+<trkpt lat="42.365428" lon="73.805556"><ele>3178</ele></trkpt>
+<trkpt lat="42.365252" lon="73.805638"><ele>3175</ele></trkpt>
+<trkpt lat="42.365085" lon="73.805730"><ele>3176</ele></trkpt>
+<trkpt lat="42.364914" lon="73.805800"><ele>3178</ele></trkpt>
+<trkpt lat="42.364743" lon="73.805748"><ele>3181</ele></trkpt>
+<trkpt lat="42.364640" lon="73.805499"><ele>3186</ele></trkpt>
+<trkpt lat="42.364486" lon="73.804890"><ele>3190</ele></trkpt>
+<trkpt lat="42.364268" lon="73.804369"><ele>3192</ele></trkpt>
+<trkpt lat="42.364089" lon="73.804057"><ele>3194</ele></trkpt>
+<trkpt lat="42.363909" lon="73.803871"><ele>3196</ele></trkpt>
+<trkpt lat="42.363605" lon="73.803790"><ele>3200</ele></trkpt>
+<trkpt lat="42.363211" lon="73.803785"><ele>3201</ele></trkpt>
+<trkpt lat="42.362698" lon="73.803863"><ele>3212</ele></trkpt>
+<trkpt lat="42.362184" lon="73.803941"><ele>3209</ele></trkpt>
+<trkpt lat="42.361679" lon="73.804013"><ele>3214</ele></trkpt>
+<trkpt lat="42.361175" lon="73.804086"><ele>3221</ele></trkpt>
+<trkpt lat="42.360783" lon="73.804134"><ele>3228</ele></trkpt>
+<trkpt lat="42.360391" lon="73.804182"><ele>3234</ele></trkpt>
+<trkpt lat="42.359999" lon="73.804231"><ele>3236</ele></trkpt>
+<trkpt lat="42.359694" lon="73.804268"><ele>3240</ele></trkpt>
+<trkpt lat="42.359390" lon="73.804306"><ele>3240</ele></trkpt>
+<trkpt lat="42.358854" lon="73.804366"><ele>3248</ele></trkpt>
+<trkpt lat="42.358318" lon="73.804425"><ele>3255</ele></trkpt>
+<trkpt lat="42.357781" lon="73.804485"><ele>3261</ele></trkpt>
+<trkpt lat="42.357392" lon="73.804468"><ele>3262</ele></trkpt>
+<trkpt lat="42.357067" lon="73.804436"><ele>3270</ele></trkpt>
+<trkpt lat="42.356742" lon="73.804404"><ele>3274</ele></trkpt>
+<trkpt lat="42.356425" lon="73.804173"><ele>3268</ele></trkpt>
+<trkpt lat="42.356275" lon="73.804005"><ele>3264</ele></trkpt>
+<trkpt lat="42.356023" lon="73.803976"><ele>3268</ele></trkpt>
+<trkpt lat="42.355650" lon="73.803947"><ele>3270</ele></trkpt>
+<trkpt lat="42.355441" lon="73.803964"><ele>3271</ele></trkpt>
+</trkseg></trk></gpx>

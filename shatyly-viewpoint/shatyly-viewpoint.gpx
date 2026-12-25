@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>沙特勒观景台</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="42.085" lon="77.1312"><ele>2473</ele><name>起点 / Boz-Salkyn valley road</name><desc>Боз-Салкын；博兹萨尔肯河谷的土路边，离博孔巴耶沃约 11.5 公里。</desc><type>车站</type></wpt>
+<wpt lat="42.0922577" lon="77.1303455"><ele>2532</ele><name>露营地 / camp site</name><desc>yurtcamp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.1" lon="77.1272"><ele>2596</ele><name>沙特勒观景台 / Shatyly Viewpoint</name><desc>Шатылы；波浪一样的山丘一直铺到湖边。日出时最好看。</desc><type>休息</type></wpt>
+<trk><name>沙特勒观景台 / Shatyly Panorama</name><trkseg>
+<trkpt lat="42.084986" lon="77.131214"><ele>2474</ele></trkpt>
+<trkpt lat="42.085245" lon="77.131389"><ele>2472</ele></trkpt>
+<trkpt lat="42.085416" lon="77.131298"><ele>2470</ele></trkpt>
+<trkpt lat="42.085743" lon="77.130965"><ele>2470</ele></trkpt>
+<trkpt lat="42.086164" lon="77.130661"><ele>2475</ele></trkpt>
+<trkpt lat="42.086498" lon="77.130634"><ele>2476</ele></trkpt>
+<trkpt lat="42.086833" lon="77.130607"><ele>2480</ele></trkpt>
+<trkpt lat="42.087205" lon="77.130700"><ele>2488</ele></trkpt>
+<trkpt lat="42.087409" lon="77.130786"><ele>2495</ele></trkpt>
+<trkpt lat="42.087549" lon="77.130849"><ele>2499</ele></trkpt>
+<trkpt lat="42.087764" lon="77.130826"><ele>2504</ele></trkpt>
+<trkpt lat="42.087974" lon="77.130637"><ele>2507</ele></trkpt>
+<trkpt lat="42.088195" lon="77.130315"><ele>2511</ele></trkpt>
+<trkpt lat="42.088399" lon="77.130119"><ele>2515</ele></trkpt>
+<trkpt lat="42.088673" lon="77.130009"><ele>2517</ele></trkpt>
+<trkpt lat="42.089017" lon="77.129970"><ele>2518</ele></trkpt>
+<trkpt lat="42.089302" lon="77.129907"><ele>2521</ele></trkpt>
+<trkpt lat="42.089559" lon="77.129829"><ele>2522</ele></trkpt>
+<trkpt lat="42.089766" lon="77.129699"><ele>2521</ele></trkpt>
+<trkpt lat="42.090060" lon="77.129600"><ele>2523</ele></trkpt>
+<trkpt lat="42.090239" lon="77.129322"><ele>2521</ele></trkpt>
+<trkpt lat="42.090408" lon="77.129245"><ele>2520</ele></trkpt>
+<trkpt lat="42.090698" lon="77.129340"><ele>2524</ele></trkpt>
+<trkpt lat="42.091002" lon="77.129424"><ele>2528</ele></trkpt>
+<trkpt lat="42.091307" lon="77.129508"><ele>2532</ele></trkpt>
+<trkpt lat="42.091325" lon="77.129500"><ele>2532</ele></trkpt>
+<trkpt lat="42.091740" lon="77.129305"><ele>2537</ele></trkpt>
+<trkpt lat="42.092092" lon="77.129062"><ele>2543</ele></trkpt>
+<trkpt lat="42.092393" lon="77.128755"><ele>2544</ele></trkpt>
+<trkpt lat="42.092694" lon="77.128539"><ele>2548</ele></trkpt>
+<trkpt lat="42.093015" lon="77.128372"><ele>2554</ele></trkpt>
+<trkpt lat="42.093400" lon="77.128246"><ele>2555</ele></trkpt>
+<trkpt lat="42.093581" lon="77.128250"><ele>2552</ele></trkpt>
+<trkpt lat="42.093925" lon="77.128156"><ele>2555</ele></trkpt>
+<trkpt lat="42.094267" lon="77.127984"><ele>2562</ele></trkpt>
+<trkpt lat="42.094458" lon="77.127862"><ele>2567</ele></trkpt>
+<trkpt lat="42.094706" lon="77.127673"><ele>2573</ele></trkpt>
+<trkpt lat="42.094921" lon="77.127705"><ele>2573</ele></trkpt>
+<trkpt lat="42.095135" lon="77.127696"><ele>2575</ele></trkpt>
+<trkpt lat="42.095222" lon="77.127651"><ele>2577</ele></trkpt>
+<trkpt lat="42.095305" lon="77.127475"><ele>2582</ele></trkpt>
+<trkpt lat="42.095396" lon="77.127321"><ele>2584</ele></trkpt>
+<trkpt lat="42.095403" lon="77.127113"><ele>2591</ele></trkpt>
+<trkpt lat="42.095590" lon="77.126789"><ele>2592</ele></trkpt>
+<trkpt lat="42.095841" lon="77.126537"><ele>2590</ele></trkpt>
+<trkpt lat="42.096185" lon="77.126262"><ele>2592</ele></trkpt>
+<trkpt lat="42.096396" lon="77.126153"><ele>2590</ele></trkpt>
+<trkpt lat="42.096613" lon="77.126203"><ele>2583</ele></trkpt>
+<trkpt lat="42.096898" lon="77.126311"><ele>2579</ele></trkpt>
+<trkpt lat="42.097139" lon="77.126298"><ele>2576</ele></trkpt>
+<trkpt lat="42.097417" lon="77.126320"><ele>2572</ele></trkpt>
+<trkpt lat="42.097714" lon="77.126311"><ele>2568</ele></trkpt>
+<trkpt lat="42.098036" lon="77.126230"><ele>2569</ele></trkpt>
+<trkpt lat="42.098353" lon="77.126352"><ele>2571</ele></trkpt>
+<trkpt lat="42.098588" lon="77.126456"><ele>2577</ele></trkpt>
+<trkpt lat="42.098745" lon="77.126424"><ele>2578</ele></trkpt>
+<trkpt lat="42.098832" lon="77.126433"><ele>2579</ele></trkpt>
+<trkpt lat="42.099022" lon="77.126453"><ele>2583</ele></trkpt>
+<trkpt lat="42.099289" lon="77.126525"><ele>2592</ele></trkpt>
+<trkpt lat="42.099450" lon="77.126679"><ele>2596</ele></trkpt>
+<trkpt lat="42.099580" lon="77.126932"><ele>2598</ele></trkpt>
+<trkpt lat="42.099797" lon="77.127121"><ele>2597</ele></trkpt>
+<trkpt lat="42.099947" lon="77.127242"><ele>2597</ele></trkpt>
+</trkseg></trk></gpx>

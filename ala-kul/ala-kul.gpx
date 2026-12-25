@@ -1,28 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>阿拉湖经典线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
-<wpt lat="42.44406" lon="78.41368"><ele>1926</ele><name>101 路终点站</name><desc>从卡拉科尔市区坐 101 路小巴到最后一站，就是徒步起点。</desc><type>车站</type></wpt>
-<wpt lat="42.39444" lon="78.45397"><ele>2110</ele><name>出租车可到的桥</name><desc>打车到这里，能少走约 7 公里土路。再往里约 2 公里，开放地图上标着多数越野车也过不去。</desc><type>桥</type></wpt>
-<wpt lat="42.36348" lon="78.47124"><ele>2266</ele><name>路边山泉</name><desc>主路边的泉眼。</desc><type>水源</type></wpt>
-<wpt lat="42.36221" lon="78.47115"><ele>2276</ele><name>河边露营地</name><desc>可以自己搭帐篷。</desc><type>营地</type></wpt>
-<wpt lat="42.35403" lon="78.47102"><ele>2326</ele><name>路中山泉</name><desc>清水直接从路面中间涌出来。</desc><type>水源</type></wpt>
-<wpt lat="42.31779" lon="78.47044"><ele>2534</ele><name>吊桥（收费点）</name><desc>国家公园门票在这里交，收据留好，出山时会查。过桥后开始爬升。</desc><type>桥</type></wpt>
-<wpt lat="42.31539" lon="78.47166"><ele>2539</ele><name>第一营地</name><desc>不过吊桥，沿主路再走约 300 米。有蒙古包营地和收费露营地，有厕所。</desc><type>营地</type></wpt>
-<wpt lat="42.32546" lon="78.49912"><ele>2959</ele><name>西罗塔营地</name><desc>森林上缘，约 2,950 米。有蒙古包、帐篷和一间免费的避难小屋。</desc><type>营地</type></wpt>
-<wpt lat="42.32396" lon="78.51841"><ele>3436</ele><name>湖口瀑布</name><desc>到湖前的最后一段陡坡，从瀑布旁边翻上去。</desc><type>瀑布</type></wpt>
-<wpt lat="42.3199" lon="78.52608"><ele>3566</ele><name>湖边山泉</name><desc>湖边扎营时取水的地方。</desc><type>水源</type></wpt>
-<wpt lat="42.3189" lon="78.52759"><ele>3543</ele><name>湖边营地</name><desc>主路在上方，下到湖边约 250 米。有收费帐篷营地，旁边也能自己搭帐篷，但平地不多。</desc><type>营地</type></wpt>
-<wpt lat="42.32639" lon="78.54534"><ele>3912</ele><name>阿拉湖垭口</name><desc>全程最高点。东侧下坡是松动的碎石，很陡，小心上方落石。</desc><type>垭口</type></wpt>
-<wpt lat="42.33078" lon="78.55741"><ele>3605</ele><name>垭口下营地</name><desc>陡坡走完后的第一个蒙古包营地，旁边有山泉。</desc><type>营地</type></wpt>
-<wpt lat="42.33645" lon="78.58064"><ele>3290</ele><name>河谷露营地</name><desc>可以自己搭帐篷，往前约 100 米有山泉。</desc><type>营地</type></wpt>
-<wpt lat="42.35433" lon="78.62173"><ele>2598</ele><name>谷口营地</name><desc>凯尔迪克河谷汇入阿拉善河谷的地方。</desc><type>营地</type></wpt>
-<wpt lat="42.3724" lon="78.6114"><ele>2514</ele><name>阿尔滕阿拉善</name><desc>温泉村，有客栈、蒙古包和室内温泉。室内温泉要按时段预约。</desc><type>温泉</type></wpt>
-<wpt lat="42.37895" lon="78.59774"><ele>2481</ele><name>免费温泉</name><desc>从大路往下走约 10 分钟，在河边的小石洞里，不收费。</desc><type>温泉</type></wpt>
-<wpt lat="42.3911" lon="78.59114"><ele>2378</ele><name>山泉</name><desc>下山土路旁。</desc><type>水源</type></wpt>
-<wpt lat="42.4134" lon="78.57373"><ele>2227</ele><name>河边野餐桌</name><desc>有人在河边搭了桌凳。</desc><type>休息</type></wpt>
-<wpt lat="42.45598" lon="78.52917"><ele>1945</ele><name>山泉</name><desc>快出山时的最后一处泉水。</desc><type>水源</type></wpt>
-<wpt lat="42.47356" lon="78.53006"><ele>1881</ele><name>350 路车站</name><desc>徒步终点。坐 350 路小巴回卡拉科尔市区。</desc><type>车站</type></wpt>
-<trk><name>阿拉湖经典线</name><trkseg>
+<wpt lat="42.44406" lon="78.41368"><ele>1926</ele><name>101 路终点站 / Bus 101 terminus</name><desc>Конечная маршрутки № 101；从卡拉科尔市区坐 101 路小巴到最后一站，就是徒步起点。</desc><type>车站</type></wpt>
+<wpt lat="42.4325" lon="78.4209104"><ele>1983</ele><name>住宿点 / Karakol Yurt Village</name><desc>ночлег；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.4067376" lon="78.4492366"><ele>2065</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.3966337" lon="78.4533423"><ele>2105</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.39444" lon="78.45397"><ele>2110</ele><name>出租车可到的桥 / bridge, taxi drop-off</name><desc>мост через реку Каракол；打车到这里，能少走约 7 公里土路。再往里约 2 公里，开放地图上标着多数越野车也过不去。</desc><type>桥</type></wpt>
+<wpt lat="42.3805657" lon="78.4619446"><ele>2201</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.36348" lon="78.47124"><ele>2266</ele><name>路边山泉 / spring</name><desc>родник；主路边的泉眼。</desc><type>水源</type></wpt>
+<wpt lat="42.36221" lon="78.47115"><ele>2276</ele><name>河边露营地 / camp site</name><desc>место для палатки；可以自己搭帐篷。</desc><type>营地</type></wpt>
+<wpt lat="42.3558106" lon="78.4723764"><ele>2305</ele><name>露营地 / Nice place to camp</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.35403" lon="78.47102"><ele>2326</ele><name>路中山泉 / spring on the road</name><desc>родник на дороге；清水直接从路面中间涌出来。</desc><type>水源</type></wpt>
+<wpt lat="42.3388967" lon="78.467675"><ele>2448</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.3222113" lon="78.4694343"><ele>2464</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.318508" lon="78.4694746"><ele>2527</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.31779" lon="78.47044"><ele>2534</ele><name>吊桥（收费点） / suspension bridge, park fee</name><desc>подвесной мост, касса парка；国家公园门票在这里交，收据留好，出山时会查。过桥后开始爬升。</desc><type>桥</type></wpt>
+<wpt lat="42.31539" lon="78.47166"><ele>2539</ele><name>第一营地 / First Camp, Karakol valley</name><desc>альплагерь «Каракол»；不过吊桥，沿主路再走约 300 米。有蒙古包营地和收费露营地，有厕所。</desc><type>营地</type></wpt>
+<wpt lat="42.3200311" lon="78.4805294"><ele>2692</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.32546" lon="78.49912"><ele>2959</ele><name>西罗塔营地 / Sirota Camp</name><desc>Сирота；森林上缘，约 2,950 米。有蒙古包、帐篷和一间免费的避难小屋。</desc><type>营地</type></wpt>
+<wpt lat="42.3257728" lon="78.5087176"><ele>3170</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.32396" lon="78.51841"><ele>3436</ele><name>湖口瀑布 / waterfall below the lake</name><desc>водопад у Ала-Куля；到湖前的最后一段陡坡，从瀑布旁边翻上去。</desc><type>瀑布</type></wpt>
+<wpt lat="42.3225108" lon="78.5218921"><ele>3547</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.3214527" lon="78.5231763"><ele>3538</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.3199" lon="78.52608"><ele>3566</ele><name>湖边山泉 / lakeside spring</name><desc>родник у озера；湖边扎营时取水的地方。</desc><type>水源</type></wpt>
+<wpt lat="42.3189" lon="78.52759"><ele>3543</ele><name>湖边营地 / Ala-Kul lake camp</name><desc>лагерь на озере Ала-Куль；主路在上方，下到湖边约 250 米。有收费帐篷营地，旁边也能自己搭帐篷，但平地不多。</desc><type>营地</type></wpt>
+<wpt lat="42.32639" lon="78.54534"><ele>3912</ele><name>阿拉湖垭口 / Ala-Kul Pass</name><desc>перевал Алакель Северный；全程最高点。东侧下坡是松动的碎石，很陡，小心上方落石。</desc><type>垭口</type></wpt>
+<wpt lat="42.33078" lon="78.55741"><ele>3605</ele><name>垭口下营地 / camp below the pass</name><desc>юрточный лагерь под перевалом；陡坡走完后的第一个蒙古包营地，旁边有山泉。</desc><type>营地</type></wpt>
+<wpt lat="42.3330976" lon="78.5675324"><ele>3472</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.3330943" lon="78.5715551"><ele>3388</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.33645" lon="78.58064"><ele>3290</ele><name>河谷露营地 / camp site, Keldike valley</name><desc>место для палатки, ущ. Кельдике；可以自己搭帐篷，往前约 100 米有山泉。</desc><type>营地</type></wpt>
+<wpt lat="42.3367278" lon="78.5821049"><ele>3261</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.3496276" lon="78.6113233"><ele>2811</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.35433" lon="78.62173"><ele>2598</ele><name>谷口营地 / Keldike Yurt Camp</name><desc>юрточный лагерь Кельдике；凯尔迪克河谷汇入阿拉善河谷的地方。</desc><type>营地</type></wpt>
+<wpt lat="42.3589607" lon="78.6205621"><ele>2587</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.3700149" lon="78.6156946"><ele>2540</ele><name>住宿点 / lodging</name><desc>Emin Sky Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.3724" lon="78.6114"><ele>2514</ele><name>阿尔滕阿拉善 / Altyn-Arashan</name><desc>Алтын-Арашан；温泉村，有客栈、蒙古包和室内温泉。室内温泉要按时段预约。</desc><type>温泉</type></wpt>
+<wpt lat="42.3761708" lon="78.6081355"><ele>2510</ele><name>住宿点 / lodging</name><desc>Eco Yurt Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.37895" lon="78.59774"><ele>2481</ele><name>免费温泉 / free hot spring</name><desc>источник «Ласточкино гнездо»；从大路往下走约 10 分钟，在河边的小石洞里，不收费。</desc><type>温泉</type></wpt>
+<wpt lat="42.3808614" lon="78.5973003"><ele>2498</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.3840097" lon="78.5948975"><ele>2442</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.3911" lon="78.59114"><ele>2378</ele><name>山泉 / spring</name><desc>родник；下山土路旁。</desc><type>水源</type></wpt>
+<wpt lat="42.399615" lon="78.584246"><ele>2370</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.4134" lon="78.57373"><ele>2227</ele><name>河边野餐桌 / picnic table</name><desc>столик у реки；有人在河边搭了桌凳。</desc><type>休息</type></wpt>
+<wpt lat="42.4517007" lon="78.5338253"><ele>1966</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.45598" lon="78.52917"><ele>1945</ele><name>山泉 / spring</name><desc>родник；快出山时的最后一处泉水。</desc><type>水源</type></wpt>
+<wpt lat="42.4651762" lon="78.5297058"><ele>1911</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.4709833" lon="78.5307879"><ele>1875</ele><name>住宿点 / lodging</name><desc>Ganbar Guest Houses；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.47356" lon="78.53006"><ele>1881</ele><name>350 路车站 / Bus 350 stop, Ak-Suu</name><desc>остановка маршрутки № 350, Ак-Суу；徒步终点。坐 350 路小巴回卡拉科尔市区。</desc><type>车站</type></wpt>
+<trk><name>阿拉湖经典线 / Ala-Kul Trek</name><trkseg>
 <trkpt lat="42.444176" lon="78.413727"><ele>1927</ele></trkpt>
 <trkpt lat="42.443702" lon="78.414048"><ele>1926</ele></trkpt>
 <trkpt lat="42.442880" lon="78.414860"><ele>1930</ele></trkpt>
