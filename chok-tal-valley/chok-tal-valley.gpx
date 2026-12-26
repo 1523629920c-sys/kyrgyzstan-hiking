@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>乔克塔尔山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 6.5–7.2 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>乔克塔尔山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 5.6–12.0 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6805" lon="76.6885"><ele>2645</ele><name>夏牧场路边 / Chok-Tal jailoo</name><desc>джайлоо Чоктал；从乔克塔尔村开车上来，路短但颠。</desc><type>车站</type></wpt>
+<wpt lat="42.697365" lon="76.682269"><ele>2948</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.706084" lon="76.696316"><ele>3053</ele><name>过河：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="42.706084" lon="76.696316"><ele>3053</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.713033" lon="76.711307"><ele>3152</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.721017" lon="76.718839"><ele>3243</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.724136" lon="76.718929"><ele>3245</ele><name>过河：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.729967" lon="76.7177"><ele>3284</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.738088" lon="76.706465"><ele>3383</ele><name>河水：南乔克塔尔 / South Choktal</name><desc>Южный Чоктал；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.7385" lon="76.7095"><ele>3424</ele><name>第一个湖 / lower lake</name><desc>озеро в ущелье Чоктал；再往上翻一段碎石坡还有第二个更大的湖。</desc><type>休息</type></wpt>
 <trk><name>乔克塔尔山谷 / Chok-Tal Valley</name><trkseg>
 <trkpt lat="42.680494" lon="76.688504"><ele>2645</ele></trkpt>
@@ -162,6 +170,29 @@
 <trkpt lat="42.702904" lon="76.689246"><ele>3016</ele></trkpt>
 <trkpt lat="42.703493" lon="76.690186"><ele>3021</ele></trkpt>
 <trkpt lat="42.706084" lon="76.696316"><ele>3053</ele></trkpt>
+<trkpt lat="42.706137" lon="76.696526"><ele>3055</ele></trkpt>
+<trkpt lat="42.706201" lon="76.696789"><ele>3057</ele></trkpt>
+<trkpt lat="42.706254" lon="76.697105"><ele>3059</ele></trkpt>
+<trkpt lat="42.706281" lon="76.697445"><ele>3059</ele></trkpt>
+<trkpt lat="42.706313" lon="76.697788"><ele>3060</ele></trkpt>
+<trkpt lat="42.706395" lon="76.698132"><ele>3061</ele></trkpt>
+<trkpt lat="42.706533" lon="76.698475"><ele>3063</ele></trkpt>
+<trkpt lat="42.706675" lon="76.698818"><ele>3065</ele></trkpt>
+<trkpt lat="42.706786" lon="76.699162"><ele>3067</ele></trkpt>
+<trkpt lat="42.706896" lon="76.699505"><ele>3070</ele></trkpt>
+<trkpt lat="42.707038" lon="76.699848"><ele>3072</ele></trkpt>
+<trkpt lat="42.707176" lon="76.700191"><ele>3074</ele></trkpt>
+<trkpt lat="42.707263" lon="76.700535"><ele>3075</ele></trkpt>
+<trkpt lat="42.707318" lon="76.700878"><ele>3076</ele></trkpt>
+<trkpt lat="42.707405" lon="76.701221"><ele>3077</ele></trkpt>
+<trkpt lat="42.707546" lon="76.701565"><ele>3080</ele></trkpt>
+<trkpt lat="42.707712" lon="76.701908"><ele>3083</ele></trkpt>
+<trkpt lat="42.707878" lon="76.702251"><ele>3087</ele></trkpt>
+<trkpt lat="42.708047" lon="76.702595"><ele>3089</ele></trkpt>
+<trkpt lat="42.708217" lon="76.702938"><ele>3091</ele></trkpt>
+<trkpt lat="42.708384" lon="76.703274"><ele>3096</ele></trkpt>
+<trkpt lat="42.708562" lon="76.703564"><ele>3099</ele></trkpt>
+<trkpt lat="42.708745" lon="76.703748"><ele>3099</ele></trkpt>
 <trkpt lat="42.708917" lon="76.703825"><ele>3100</ele></trkpt>
 <trkpt lat="42.709020" lon="76.704996"><ele>3109</ele></trkpt>
 <trkpt lat="42.709909" lon="76.706381"><ele>3123</ele></trkpt>
@@ -179,6 +210,28 @@
 <trkpt lat="42.721684" lon="76.718181"><ele>3247</ele></trkpt>
 <trkpt lat="42.722952" lon="76.718354"><ele>3243</ele></trkpt>
 <trkpt lat="42.724136" lon="76.718929"><ele>3245</ele></trkpt>
+<trkpt lat="42.724280" lon="76.719008"><ele>3245</ele></trkpt>
+<trkpt lat="42.724468" lon="76.719056"><ele>3246</ele></trkpt>
+<trkpt lat="42.724698" lon="76.719072"><ele>3249</ele></trkpt>
+<trkpt lat="42.724948" lon="76.719069"><ele>3251</ele></trkpt>
+<trkpt lat="42.725200" lon="76.719037"><ele>3251</ele></trkpt>
+<trkpt lat="42.725452" lon="76.718956"><ele>3251</ele></trkpt>
+<trkpt lat="42.725704" lon="76.718844"><ele>3252</ele></trkpt>
+<trkpt lat="42.725956" lon="76.718731"><ele>3256</ele></trkpt>
+<trkpt lat="42.726209" lon="76.718618"><ele>3258</ele></trkpt>
+<trkpt lat="42.726461" lon="76.718506"><ele>3259</ele></trkpt>
+<trkpt lat="42.726713" lon="76.718425"><ele>3260</ele></trkpt>
+<trkpt lat="42.726965" lon="76.718393"><ele>3262</ele></trkpt>
+<trkpt lat="42.727217" lon="76.718388"><ele>3264</ele></trkpt>
+<trkpt lat="42.727470" lon="76.718388"><ele>3264</ele></trkpt>
+<trkpt lat="42.727722" lon="76.718388"><ele>3264</ele></trkpt>
+<trkpt lat="42.727974" lon="76.718388"><ele>3266</ele></trkpt>
+<trkpt lat="42.728226" lon="76.718388"><ele>3270</ele></trkpt>
+<trkpt lat="42.728478" lon="76.718388"><ele>3272</ele></trkpt>
+<trkpt lat="42.728731" lon="76.718388"><ele>3274</ele></trkpt>
+<trkpt lat="42.728980" lon="76.718386"><ele>3276</ele></trkpt>
+<trkpt lat="42.729212" lon="76.718374"><ele>3277</ele></trkpt>
+<trkpt lat="42.729403" lon="76.718338"><ele>3278</ele></trkpt>
 <trkpt lat="42.729555" lon="76.718279"><ele>3279</ele></trkpt>
 <trkpt lat="42.731206" lon="76.715961"><ele>3293</ele></trkpt>
 <trkpt lat="42.731412" lon="76.714486"><ele>3297</ele></trkpt>

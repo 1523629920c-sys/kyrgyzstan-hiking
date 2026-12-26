@@ -1,18 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿尔滕阿拉善温泉</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿尔滕阿拉善温泉</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.47356" lon="78.53006"><ele>1881</ele><name>350 路车站 / Bus 350 stop, Ak-Suu</name><desc>остановка 350, Ак-Суу；350 路小巴在这里停，路口有指向温泉村的牌子。</desc><type>车站</type></wpt>
+<wpt lat="42.471905" lon="78.5305336"><ele>1878</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="42.4709833" lon="78.5307879"><ele>1875</ele><name>住宿点 / lodging</name><desc>Ganbar Guest Houses；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.471242" lon="78.531159"><ele>1875</ele><name>过桥：阿拉善 / Arashan</name><desc>Арашан；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.471302" lon="78.531154"><ele>1875</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.463106" lon="78.530445"><ele>1903</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 40 米。附近是托科伊。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.4559779" lon="78.5291713"><ele>1945</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.4517007" lon="78.5338253"><ele>1966</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.452284" lon="78.533624"><ele>1951</ele><name>过桥：阿拉善 / Arashan</name><desc>Арашан；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.451657" lon="78.5339102"><ele>1964</ele><name>避雨棚 / shelter</name><desc>укрытие；开放街图标注的避雨棚或小屋，不一定能过夜。</desc><type>营地</type></wpt>
+<wpt lat="42.447529" lon="78.538076"><ele>1993</ele><name>过桥：阿拉善 / Arashan</name><desc>Арашан；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.446828" lon="78.540296"><ele>2020</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.442659" lon="78.55253"><ele>2048</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.435222" lon="78.563906"><ele>2103</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.42513" lon="78.56817"><ele>2145</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4133969" lon="78.5737346"><ele>2227</ele><name>野餐点 / picnic site</name><desc>место для пикника；开放街图标注的野餐点。</desc><type>休息</type></wpt>
+<wpt lat="42.413256" lon="78.573612"><ele>2222</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.413256" lon="78.573612"><ele>2222</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.402055" lon="78.5834"><ele>2363</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.399615" lon="78.584246"><ele>2370</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.3911" lon="78.5911441"><ele>2378</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.3840097" lon="78.5948975"><ele>2442</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.3808614" lon="78.5973003"><ele>2498</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.37895" lon="78.59774"><ele>2481</ele><name>免费温泉 / free hot spring</name><desc>источник «Ласточкино гнездо»；河边小石洞里的天然温泉，不收费。</desc><type>温泉</type></wpt>
-<wpt lat="42.3761708" lon="78.6081355"><ele>2510</ele><name>住宿点 / lodging</name><desc>Eco Yurt Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.3761708" lon="78.6081355"><ele>2510</ele><name>Eco 蒙古包营地 / Eco Yurt Camp</name><desc>Eco Yurt Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.373879" lon="78.609533"><ele>2506</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3724" lon="78.6114"><ele>2514</ele><name>阿尔滕阿拉善 / Altyn-Arashan</name><desc>Алтын-Арашан；温泉村，有客栈、蒙古包和室内温泉。室内温泉要按时段预约。</desc><type>温泉</type></wpt>
+<wpt lat="42.3722184" lon="78.6124259"><ele>2517</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <trk><name>阿尔滕阿拉善温泉 / Altyn-Arashan Hot Springs</name><trkseg>
 <trkpt lat="42.473512" lon="78.530133"><ele>1881</ele></trkpt>
 <trkpt lat="42.473217" lon="78.530143"><ele>1882</ele></trkpt>

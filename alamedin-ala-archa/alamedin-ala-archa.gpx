@@ -1,26 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿拉梅金–阿拉阿查高山穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿拉梅金–阿拉阿查高山穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 2.5–2.9 公里，第 9.0–9.5 公里，第 10.0–10.4 公里，第 41.9–42.3 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.561" lon="74.6623"><ele>1992</ele><name>阿拉梅金河谷 / Alamedin valley</name><desc>долина Аламедин；从疗养院往里约 5 公里。</desc><type>休息</type></wpt>
+<wpt lat="42.561011" lon="74.662417"><ele>1993</ele><name>河水：萨雷克 / Salyk</name><desc>Салык；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5594666" lon="74.6620896"><ele>1997</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5468018" lon="74.6620613"><ele>2060</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.537141" lon="74.659736"><ele>2141</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5226176" lon="74.6544243"><ele>2231</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5198587" lon="74.6542924"><ele>2252</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.5120042" lon="74.6563413"><ele>2300</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.4983553" lon="74.6550101"><ele>2333</ele><name>观景点 / viewpoint</name><desc>вид на Кара-Джалаг；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.5072997" lon="74.6568988"><ele>2329</ele><name>带炉子的小屋 / hut with stove</name><desc>Хижина с печкой；开放街图标注的避雨棚或小屋，不一定能过夜。</desc><type>营地</type></wpt>
+<wpt lat="42.499087" lon="74.65539"><ele>2334</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.4983553" lon="74.6550101"><ele>2333</ele><name>看卡拉贾拉格的观景点 / view of Kara-Jalag</name><desc>вид на Кара-Джалаг；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.4922256" lon="74.6546175"><ele>2346</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.477007" lon="74.664197"><ele>2599</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.462769" lon="74.6716408"><ele>2744</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.456946" lon="74.67353"><ele>2765</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.435244" lon="74.678337"><ele>3033</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.435244" lon="74.678337"><ele>3033</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.431257" lon="74.674812"><ele>3124</ele><name>过河：阿拉梅金 / Alamedin</name><desc>Аламүдүн；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.423837" lon="74.669781"><ele>3258</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 70 米。附近是阿拉梅金。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.422752" lon="74.664079"><ele>3333</ele><name>溪水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.421" lon="74.6281"><ele>4052</ele><name>西图尤克托尔垭口 / Tuyuk-Tor West Pass</name><desc>перевал Туюк-Тор Западный；第一个垭口，标高约 3,970 米。</desc><type>垭口</type></wpt>
+<wpt lat="42.411028" lon="74.592087"><ele>3293</ele><name>河水：图尤克阿拉阿查 / Tuyuk-Ala-Archa</name><desc>Туюк-Алаарча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.397981" lon="74.577427"><ele>3066</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 40 米。附近是图尤克阿拉阿查。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.39431" lon="74.577593"><ele>3045</ele><name>河水：图尤克阿拉阿查 / Tuyuk-Ala-Archa</name><desc>Туюк-Алаарча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.37433" lon="74.555314"><ele>2801</ele><name>河水：图尤克阿拉阿查 / Tuyuk-Ala-Archa</name><desc>Туюк-Алаарча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.372876" lon="74.552021"><ele>2778</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 50 米。附近是图尤克阿拉阿查。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.385557" lon="74.536228"><ele>2843</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是阿拉阿查。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.389431" lon="74.532042"><ele>2868</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.399264" lon="74.51828"><ele>2948</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Алаарча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.413952" lon="74.513226"><ele>3034</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 60 米。附近是阿拉阿查。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.414247" lon="74.512333"><ele>3037</ele><name>过河：阿拉阿查 / Ala-Archa</name><desc>Алаарча；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.414443" lon="74.51226"><ele>3037</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Алаарча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4301" lon="74.4776"><ele>4007</ele><name>托克托古尔垭口 / Toktogul Pass</name><desc>перевал Токтогул；第二个垭口，标高约 4,050 米，全程最高。</desc><type>垭口</type></wpt>
-<wpt lat="42.443528799999996" lon="74.45272320000001"><ele>3407</ele><name>住宿点 / lodging</name><desc>верхняя Ала-арча；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.439922" lon="74.457839"><ele>3467</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.443528799999996" lon="74.45272320000001"><ele>3407</ele><name>上阿拉阿查 / Upper Ala-Archa</name><desc>верхняя Ала-арча；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.444377" lon="74.45417"><ele>3390</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.450037" lon="74.452633"><ele>3331</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.453316" lon="74.451795"><ele>3292</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.455508" lon="74.451427"><ele>3290</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 70 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.455619" lon="74.452275"><ele>3294</ele><name>过河</name><desc>车路过河，图上没有标桥，多半有桥或涵洞，不能确定。</desc><type>过河</type></wpt>
+<wpt lat="42.461879" lon="74.453847"><ele>3209</ele><name>过河</name><desc>车路过河，图上没有标桥，多半有桥或涵洞，不能确定。</desc><type>过河</type></wpt>
+<wpt lat="42.461883" lon="74.453848"><ele>3209</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.465675" lon="74.453203"><ele>3136</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.469568" lon="74.456761"><ele>3035</ele><name>过河：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.471927" lon="74.457869"><ele>3035</ele><name>过河：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.478959" lon="74.464349"><ele>2956</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4802554" lon="74.465611"><ele>2943</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.48304" lon="74.469262"><ele>2937</ele><name>过河：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；车路过河，图上没有标桥，多半有桥或涵洞，不能确定。</desc><type>过河</type></wpt>
 <wpt lat="42.4838887" lon="74.4722249"><ele>2905</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.487794" lon="74.475931"><ele>2793</ele><name>过河：金迪苏 / Jindisuu</name><desc>Жиндисуу；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.487794" lon="74.475931"><ele>2793</ele><name>溪水：金迪苏 / Jindisuu</name><desc>Жиндисуу；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.491879" lon="74.478712"><ele>2725</ele><name>过河：图尤克 / Tuyuk</name><desc>Туюк；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.499314" lon="74.47855"><ele>2680</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 70 米。附近是阿拉阿查。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.500056" lon="74.47914"><ele>2682</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.513915" lon="74.48039"><ele>2574</ele><name>过桥：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5173333" lon="74.4800263"><ele>2532</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.52054" lon="74.479061"><ele>2511</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.5206461" lon="74.4794812"><ele>2511</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.528832" lon="74.47988"><ele>2427</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.5350769" lon="74.4814659"><ele>2365</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.537006" lon="74.4820092"><ele>2350</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.5426181" lon="74.484176"><ele>2317</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.542292" lon="74.48364"><ele>2309</ele><name>过桥：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.544093" lon="74.485252"><ele>2301</ele><name>过河：捷克托尔 / Teke-Tor</name><desc>Теке-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.5493073" lon="74.4887045"><ele>2258</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.550094" lon="74.487261"><ele>2252</ele><name>过桥：阿克赛 / Ak-Sai</name><desc>Ак-Сай；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.550132" lon="74.487181"><ele>2252</ele><name>河水：阿克赛 / Ak-Sai</name><desc>Ак-Сай；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5508" lon="74.4869"><ele>2252</ele><name>阿拉阿查车路尽头 / Ala-Archa road end</name><desc>Ала-Арча；往北走不远就是登山营地。</desc><type>车站</type></wpt>
 <trk><name>阿拉梅金–阿拉阿查高山穿越 / Alamedin to Ala-Archa Traverse</name><trkseg>
 <trkpt lat="42.560979" lon="74.662297"><ele>1992</ele></trkpt>
@@ -44,6 +92,20 @@
 <trkpt lat="42.540317" lon="74.660903"><ele>2107</ele></trkpt>
 <trkpt lat="42.539540" lon="74.660672"><ele>2113</ele></trkpt>
 <trkpt lat="42.538842" lon="74.660618"><ele>2123</ele></trkpt>
+<trkpt lat="42.538699" lon="74.660409"><ele>2122</ele></trkpt>
+<trkpt lat="42.538511" lon="74.660181"><ele>2122</ele></trkpt>
+<trkpt lat="42.538280" lon="74.659982"><ele>2123</ele></trkpt>
+<trkpt lat="42.538030" lon="74.659867"><ele>2125</ele></trkpt>
+<trkpt lat="42.537777" lon="74.659830"><ele>2129</ele></trkpt>
+<trkpt lat="42.537524" lon="74.659824"><ele>2133</ele></trkpt>
+<trkpt lat="42.537271" lon="74.659824"><ele>2140</ele></trkpt>
+<trkpt lat="42.537018" lon="74.659824"><ele>2146</ele></trkpt>
+<trkpt lat="42.536766" lon="74.659824"><ele>2150</ele></trkpt>
+<trkpt lat="42.536513" lon="74.659824"><ele>2154</ele></trkpt>
+<trkpt lat="42.536260" lon="74.659824"><ele>2161</ele></trkpt>
+<trkpt lat="42.536011" lon="74.659822"><ele>2171</ele></trkpt>
+<trkpt lat="42.535790" lon="74.659806"><ele>2178</ele></trkpt>
+<trkpt lat="42.535633" lon="74.659758"><ele>2178</ele></trkpt>
 <trkpt lat="42.535539" lon="74.659677"><ele>2177</ele></trkpt>
 <trkpt lat="42.533212" lon="74.659813"><ele>2207</ele></trkpt>
 <trkpt lat="42.531690" lon="74.658854"><ele>2237</ele></trkpt>
@@ -86,11 +148,42 @@
 <trkpt lat="42.485578" lon="74.659732"><ele>2553</ele></trkpt>
 <trkpt lat="42.484903" lon="74.660196"><ele>2563</ele></trkpt>
 <trkpt lat="42.484117" lon="74.660402"><ele>2563</ele></trkpt>
+<trkpt lat="42.484006" lon="74.660462"><ele>2564</ele></trkpt>
+<trkpt lat="42.483839" lon="74.660497"><ele>2564</ele></trkpt>
+<trkpt lat="42.483614" lon="74.660515"><ele>2562</ele></trkpt>
+<trkpt lat="42.483365" lon="74.660549"><ele>2565</ele></trkpt>
+<trkpt lat="42.483112" lon="74.660629"><ele>2567</ele></trkpt>
+<trkpt lat="42.482859" lon="74.660736"><ele>2566</ele></trkpt>
+<trkpt lat="42.482605" lon="74.660817"><ele>2571</ele></trkpt>
+<trkpt lat="42.482352" lon="74.660854"><ele>2580</ele></trkpt>
+<trkpt lat="42.482099" lon="74.660897"><ele>2588</ele></trkpt>
+<trkpt lat="42.481846" lon="74.661010"><ele>2593</ele></trkpt>
+<trkpt lat="42.481593" lon="74.661203"><ele>2592</ele></trkpt>
+<trkpt lat="42.481339" lon="74.661428"><ele>2592</ele></trkpt>
+<trkpt lat="42.481092" lon="74.661656"><ele>2596</ele></trkpt>
+<trkpt lat="42.480880" lon="74.661894"><ele>2595</ele></trkpt>
+<trkpt lat="42.480749" lon="74.662134"><ele>2595</ele></trkpt>
 <trkpt lat="42.480700" lon="74.662352"><ele>2596</ele></trkpt>
 <trkpt lat="42.480074" lon="74.662840"><ele>2590</ele></trkpt>
 <trkpt lat="42.479770" lon="74.664299"><ele>2596</ele></trkpt>
 <trkpt lat="42.478941" lon="74.665559"><ele>2604</ele></trkpt>
 <trkpt lat="42.477626" lon="74.664640"><ele>2601</ele></trkpt>
+<trkpt lat="42.477465" lon="74.664592"><ele>2599</ele></trkpt>
+<trkpt lat="42.477267" lon="74.664476"><ele>2597</ele></trkpt>
+<trkpt lat="42.477032" lon="74.664288"><ele>2599</ele></trkpt>
+<trkpt lat="42.476782" lon="74.664100"><ele>2604</ele></trkpt>
+<trkpt lat="42.476528" lon="74.663987"><ele>2608</ele></trkpt>
+<trkpt lat="42.476275" lon="74.663950"><ele>2610</ele></trkpt>
+<trkpt lat="42.476022" lon="74.663944"><ele>2611</ele></trkpt>
+<trkpt lat="42.475769" lon="74.663944"><ele>2610</ele></trkpt>
+<trkpt lat="42.475516" lon="74.663944"><ele>2610</ele></trkpt>
+<trkpt lat="42.475262" lon="74.663944"><ele>2612</ele></trkpt>
+<trkpt lat="42.475009" lon="74.663950"><ele>2615</ele></trkpt>
+<trkpt lat="42.474756" lon="74.663987"><ele>2625</ele></trkpt>
+<trkpt lat="42.474503" lon="74.664105"><ele>2630</ele></trkpt>
+<trkpt lat="42.474254" lon="74.664324"><ele>2635</ele></trkpt>
+<trkpt lat="42.474030" lon="74.664584"><ele>2640</ele></trkpt>
+<trkpt lat="42.473864" lon="74.664785"><ele>2644</ele></trkpt>
 <trkpt lat="42.473757" lon="74.664899"><ele>2645</ele></trkpt>
 <trkpt lat="42.471774" lon="74.665930"><ele>2671</ele></trkpt>
 <trkpt lat="42.471263" lon="74.666990"><ele>2696</ele></trkpt>
@@ -665,6 +758,18 @@
 <trkpt lat="42.429732" lon="74.478034"><ele>3994</ele></trkpt>
 <trkpt lat="42.430255" lon="74.477305"><ele>3996</ele></trkpt>
 <trkpt lat="42.430524" lon="74.476768"><ele>3975</ele></trkpt>
+<trkpt lat="42.430470" lon="74.476648"><ele>3976</ele></trkpt>
+<trkpt lat="42.430442" lon="74.476439"><ele>3974</ele></trkpt>
+<trkpt lat="42.430459" lon="74.476140"><ele>3968</ele></trkpt>
+<trkpt lat="42.430544" lon="74.475803"><ele>3961</ele></trkpt>
+<trkpt lat="42.430711" lon="74.475460"><ele>3951</ele></trkpt>
+<trkpt lat="42.430936" lon="74.475117"><ele>3940</ele></trkpt>
+<trkpt lat="42.431186" lon="74.474773"><ele>3929</ele></trkpt>
+<trkpt lat="42.431439" lon="74.474430"><ele>3920</ele></trkpt>
+<trkpt lat="42.431693" lon="74.474087"><ele>3911</ele></trkpt>
+<trkpt lat="42.431942" lon="74.473747"><ele>3905</ele></trkpt>
+<trkpt lat="42.432170" lon="74.473427"><ele>3903</ele></trkpt>
+<trkpt lat="42.432347" lon="74.473154"><ele>3897</ele></trkpt>
 <trkpt lat="42.432472" lon="74.472927"><ele>3891</ele></trkpt>
 <trkpt lat="42.432456" lon="74.472305"><ele>3884</ele></trkpt>
 <trkpt lat="42.431823" lon="74.470717"><ele>3852</ele></trkpt>

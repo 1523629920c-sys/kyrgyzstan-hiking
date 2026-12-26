@@ -1,14 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿尔查托尔垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿尔查托尔垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.2091" lon="78.1872"><ele>2483</ele><name>大红水河谷上游 / upper Chon-Kyzyl-Suu</name><desc>верховья Чон-Кызыл-Суу；从吉卢苏温泉沿河谷往上走到这里，约一天路程。</desc><type>休息</type></wpt>
+<wpt lat="42.209292" lon="78.187185"><ele>2484</ele><name>河水：沙特勒 / Shatyly</name><desc>Шатылы；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.1994123" lon="78.1966353"><ele>2559</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.199319" lon="78.196613"><ele>2558</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.194868" lon="78.1990949"><ele>2572</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.1937996" lon="78.2013612"><ele>2569</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.185035" lon="78.2081"><ele>2680</ele><name>河水：卡拉巴塔克 / Kara-Batak</name><desc>Кара Батак；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.180185" lon="78.223894"><ele>2813</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.180185" lon="78.223894"><ele>2813</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.186088" lon="78.243527"><ele>3212</ele><name>溪水：阿尔查托尔 / Archator</name><desc>Арчатор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.191685" lon="78.253083"><ele>3400</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.191685" lon="78.253083"><ele>3400</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.1933233" lon="78.2547981"><ele>3438</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.1978714" lon="78.2687331"><ele>3614</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.197647" lon="78.268103"><ele>3598</ele><name>溪水：阿尔查托尔 / Archator</name><desc>Арчатор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2029" lon="78.2753"><ele>3906</ele><name>阿尔查托尔垭口 / Archa-Tor Pass</name><desc>перевал Арчатор；标高约 3,900 米。</desc><type>垭口</type></wpt>
+<wpt lat="42.207786" lon="78.287234"><ele>3581</ele><name>溪水：阿桑图库姆 / Asantukum</name><desc>Асантукум；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.20787" lon="78.287401"><ele>3575</ele><name>过河：阿桑图库姆 / Asantukum</name><desc>Асантукум；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.214714" lon="78.303866"><ele>3229</ele><name>溪水：阿桑图库姆 / Asantukum</name><desc>Асантукум；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.221927" lon="78.318651"><ele>3086</ele><name>溪水：阿桑图库姆 / Asantukum</name><desc>Асантукум；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.226313" lon="78.329805"><ele>2958</ele><name>溪水：阿桑图库姆 / Asantukum</name><desc>Асантукум；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.229778" lon="78.338174"><ele>2778</ele><name>溪水：阿桑图库姆 / Asantukum</name><desc>Асантукум；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2314753" lon="78.3430605"><ele>2648</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.234689" lon="78.341938"><ele>2631</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.2478" lon="78.336906"><ele>2609</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.2478" lon="78.336906"><ele>2609</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.252791" lon="78.334751"><ele>2589</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 40 米。附近是杰提奥古兹。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.255853" lon="78.332951"><ele>2580</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.26648" lon="78.327633"><ele>2540</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.266602" lon="78.327434"><ele>2538</ele><name>过河：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.268128" lon="78.3277498"><ele>2549</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.2713" lon="78.3266"><ele>2530</ele><name>杰提奥古兹河谷上游 / upper Jeti-Ögüz valley</name><desc>верховья Джети-Огуз；往下走到科克贾伊克牧场，那里有营地和车。</desc><type>休息</type></wpt>
 <trk><name>阿尔查托尔垭口 / Archa-Tor Pass</name><trkseg>

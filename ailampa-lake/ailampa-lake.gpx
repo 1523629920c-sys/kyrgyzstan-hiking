@@ -1,12 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>艾兰帕湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>艾兰帕湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2251</ele><name>吉尔加兰村 / Jyrgalan</name><desc>Жыргалаң；331 路小巴到这里。客栈、小卖部、旅游信息点都在村里。</desc><type>车站</type></wpt>
+<wpt lat="42.6081038" lon="79.0088065"><ele>2250</ele><name>多林卡小店 / Dolinka shop</name><desc>Долинка；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="42.6049811" lon="79.0061475"><ele>2266</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.60456" lon="79.003817"><ele>2255</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.59508" lon="79.000251"><ele>2308</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.578865" lon="78.996133"><ele>2506</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.571376" lon="78.998845"><ele>2537</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.557171" lon="79.010474"><ele>2595</ele><name>过桥：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.557123" lon="79.010454"><ele>2596</ele><name>河水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5568" lon="79.0106"><ele>2599</ele><name>埃基恰特营地 / Eki-Chat</name><desc>Эки-Чат；两条山谷汇合处的夏牧场，夏天有蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.5527928" lon="79.0227898"><ele>2652</ele><name>住宿点 / lodging</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
-<wpt lat="42.5342634" lon="79.0450966"><ele>2895</ele><name>露营地 / camp site</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.554029" lon="79.019776"><ele>2634</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.554104" lon="79.019799"><ele>2633</ele><name>过桥：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.5527928" lon="79.0227898"><ele>2652</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.546253" lon="79.029422"><ele>2723</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.5342634" lon="79.0450966"><ele>2895</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.532182" lon="79.047956"><ele>2936</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5261737" lon="79.0558867"><ele>2995</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.523556" lon="79.055065"><ele>2979</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.523556" lon="79.055065"><ele>2979</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.514941" lon="79.054943"><ele>2992</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.505087" lon="79.049269"><ele>3004</ele><name>过河：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.503617" lon="79.047489"><ele>3021</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 110 米。附近是吉尔加兰。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.502079" lon="79.048065"><ele>3014</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.484725" lon="79.047406"><ele>3126</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4787" lon="79.0493"><ele>3195</ele><name>下艾兰帕湖 / Lower Ailampa Lake</name><desc>озеро Айлампа；湖边可以搭帐篷，夏天有牧民在这里放牧、钓鱼。</desc><type>营地</type></wpt>
 <trk><name>艾兰帕湖 / Ailampa Lakes Trek</name><trkseg>
 <trkpt lat="42.608595" lon="79.009580"><ele>2250</ele></trkpt>

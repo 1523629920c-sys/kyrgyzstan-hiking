@@ -1,32 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿拉梅金–伊塞克阿塔穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿拉梅金–伊塞克阿塔穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6046" lon="74.6623"><ele>1797</ele><name>阿拉梅金疗养院 / Teplye Klyuchi, Alamedin</name><desc>санаторий «Тёплые Ключи», Аламедин；公路尽头的温泉疗养院，步道从这里往南。</desc><type>车站</type></wpt>
 <wpt lat="42.6018568" lon="74.6611734"><ele>1780</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.577036" lon="74.660941"><ele>1952</ele><name>过桥：阿奇克塔什 / Achiktash</name><desc>Ачикташ；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.576987" lon="74.661103"><ele>1956</ele><name>河水：阿奇克塔什 / Achiktash</name><desc>Ачикташ；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5739418" lon="74.6597455"><ele>1926</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.561016" lon="74.662306"><ele>1992</ele><name>过桥：萨雷克 / Salyk</name><desc>Салык；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.561327" lon="74.662198"><ele>1992</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5594666" lon="74.6620896"><ele>1997</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5468018" lon="74.6620613"><ele>2060</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.537397" lon="74.659733"><ele>2133</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5226176" lon="74.6544243"><ele>2231</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5198587" lon="74.6542924"><ele>2252</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.5120042" lon="74.6563413"><ele>2300</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.4983553" lon="74.6550101"><ele>2333</ele><name>观景点 / viewpoint</name><desc>вид на Кара-Джалаг；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.5072997" lon="74.6568988"><ele>2329</ele><name>带炉子的小屋 / hut with stove</name><desc>Хижина с печкой；开放街图标注的避雨棚或小屋，不一定能过夜。</desc><type>营地</type></wpt>
+<wpt lat="42.4983553" lon="74.6550101"><ele>2333</ele><name>看卡拉贾拉格的观景点 / view of Kara-Jalag</name><desc>вид на Кара-Джалаг；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.49448" lon="74.654602"><ele>2343</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4922256" lon="74.6546175"><ele>2346</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.462769" lon="74.6716408"><ele>2744</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.457352" lon="74.678421"><ele>2935</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.454629" lon="74.69398"><ele>3058</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4533229" lon="74.6955085"><ele>3077</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.4471501" lon="74.698251"><ele>3135</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.443795" lon="74.702578"><ele>3152</ele><name>过河：阿舒托尔 / Ashutor</name><desc>Ашутор；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.443795" lon="74.702578"><ele>3152</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.429424" lon="74.717405"><ele>3277</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.409389" lon="74.746685"><ele>3726</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 220 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.4098531" lon="74.7501929"><ele>3751</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.411793" lon="74.7632306"><ele>4013</ele><name>垭口 / pass</name><desc>Аламедин Восточный；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="42.411793" lon="74.7632306"><ele>4013</ele><name>东阿拉梅金垭口 / Alamedin East Pass</name><desc>Аламедин Восточный；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="42.4185773" lon="74.7788406"><ele>3822</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.422" lon="74.7767"><ele>3917</ele><name>伊塞克阿塔垭口 / Issyk-Ata Pass</name><desc>перевал Ысык-Ата；标高约 3,930 米。</desc><type>垭口</type></wpt>
 <wpt lat="42.4376854" lon="74.7962113"><ele>3433</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.4557661" lon="74.7973698"><ele>3252</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.4888313" lon="74.7997698"><ele>3003</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.467412" lon="74.79166"><ele>3116</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 90 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.474833" lon="74.795324"><ele>3109</ele><name>湖水：奥尔托库尔湖 / Ortokul</name><desc>Ортокуль；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.489948" lon="74.80093"><ele>2994</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.4916188" lon="74.8022938"><ele>2993</ele><name>饮水点 / Possible to get drinkable water here</name><desc>питьевая вода；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.503474" lon="74.810014"><ele>3004</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.514753" lon="74.820499"><ele>2839</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 40 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.5204865" lon="74.8268538"><ele>2809</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.520815" lon="74.826886"><ele>2808</ele><name>过河：伊塞克阿塔 / Issyk-Ata Peak</name><desc>Иссык-Ата；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.534489" lon="74.840755"><ele>2680</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 70 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.536197" lon="74.841544"><ele>2686</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.544769" lon="74.86308"><ele>2472</ele><name>河水：伊塞克阿塔 / Issyk-Ata Peak</name><desc>Иссык-Ата；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5620585" lon="74.8870614"><ele>2223</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.5687592" lon="74.8911376"><ele>2146</ele><name>露营地 / Place for camping near the water source</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5756036" lon="74.8952338"><ele>2063</ele><name>露营地 / Place for camping</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5840418" lon="74.8968537"><ele>2109</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.583037" lon="74.900311"><ele>2015</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.595297" lon="74.904058"><ele>1892</ele><name>过桥：伊塞克阿塔 / Issyk-Ata</name><desc>Ысык-Ата；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5957154" lon="74.9068559"><ele>1900</ele><name>山泉 / Hot drinking spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.5979211" lon="74.906032"><ele>1874</ele><name>伊塞克阿塔酒店 / Issyk-Ata Hotel</name><desc>Отель "Ысык-Ата"；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.5988" lon="74.9072"><ele>1870</ele><name>伊塞克阿塔疗养院 / Issyk-Ata resort</name><desc>курорт Ысык-Ата；苏联时期的温泉疗养院，旁边有刻着佛像的大石头。</desc><type>温泉</type></wpt>
 <trk><name>阿拉梅金–伊塞克阿塔穿越 / Alamedin to Issyk-Ata Traverse</name><trkseg>
 <trkpt lat="42.604590" lon="74.662311"><ele>1797</ele></trkpt>
@@ -1182,7 +1209,7 @@
 <trkpt lat="42.499891" lon="74.809076"><ele>3003</ele></trkpt>
 <trkpt lat="42.500121" lon="74.809231"><ele>2994</ele></trkpt>
 <trkpt lat="42.500346" lon="74.809379"><ele>2997</ele></trkpt>
-<trkpt lat="42.500516" lon="74.809470"><ele>2999</ele></trkpt>
+<trkpt lat="42.500516" lon="74.809470"><ele>3000</ele></trkpt>
 <trkpt lat="42.500700" lon="74.809508"><ele>3000</ele></trkpt>
 <trkpt lat="42.500898" lon="74.809551"><ele>2999</ele></trkpt>
 <trkpt lat="42.501058" lon="74.809604"><ele>3001</ele></trkpt>
@@ -1366,7 +1393,7 @@
 <trkpt lat="42.535350" lon="74.839791"><ele>2704</ele></trkpt>
 <trkpt lat="42.535593" lon="74.840065"><ele>2699</ele></trkpt>
 <trkpt lat="42.535766" lon="74.840475"><ele>2692</ele></trkpt>
-<trkpt lat="42.535939" lon="74.840884"><ele>2688</ele></trkpt>
+<trkpt lat="42.535939" lon="74.840884"><ele>2689</ele></trkpt>
 <trkpt lat="42.536120" lon="74.840968"><ele>2689</ele></trkpt>
 <trkpt lat="42.536086" lon="74.841533"><ele>2685</ele></trkpt>
 <trkpt lat="42.536197" lon="74.841544"><ele>2686</ele></trkpt>

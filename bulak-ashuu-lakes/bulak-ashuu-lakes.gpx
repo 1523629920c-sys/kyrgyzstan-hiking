@@ -1,11 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>布拉克阿舒双湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>布拉克阿舒双湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 10.8–11.4 公里，第 11.8–22.1 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2251</ele><name>吉尔加兰村 / Jyrgalan</name><desc>Жыргалаң；331 路小巴到这里。客栈、小卖部、旅游信息点都在村里。</desc><type>车站</type></wpt>
+<wpt lat="42.6081038" lon="79.0088065"><ele>2250</ele><name>多林卡小店 / Dolinka shop</name><desc>Долинка；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="42.6049811" lon="79.0061475"><ele>2266</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.60456" lon="79.003817"><ele>2255</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.59508" lon="79.000251"><ele>2308</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.578865" lon="78.996133"><ele>2506</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.571376" lon="78.998845"><ele>2537</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.557171" lon="79.010474"><ele>2595</ele><name>过桥：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；图上标了桥。桥可能被洪水冲掉，出发前问一声。附近约 2 处过这条河。</desc><type>桥</type></wpt>
 <wpt lat="42.5568" lon="79.0106"><ele>2599</ele><name>埃基恰特营地 / Eki-Chat</name><desc>Эки-Чат；两条山谷汇合处的夏牧场，夏天有蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.557301" lon="79.010527"><ele>2593</ele><name>河水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.534092" lon="78.985468"><ele>2918</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.52925" lon="78.98746"><ele>3007</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.52039" lon="78.984628"><ele>3030</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.520067" lon="78.983974"><ele>3030</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 50 米。附近是泰里姆托尔布拉克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.508706" lon="78.981384"><ele>3077</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.497622" lon="78.984527"><ele>3081</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.499" lon="78.9905"><ele>3247</ele><name>泰里姆托尔营地 / Terim-Tor camp</name><desc>долина Терим-Тор；第一晚的扎营处，开阔的河谷平地。这里是附近最冷的营地之一。</desc><type>营地</type></wpt>
+<wpt lat="42.489406" lon="78.988497"><ele>3089</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.477094" lon="78.992634"><ele>3143</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.475769" lon="78.993244"><ele>3151</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 50 米。附近是泰里姆托尔布拉克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.465813" lon="79.001097"><ele>3205</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.459723" lon="78.998158"><ele>3321</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4529" lon="78.9883"><ele>3490</ele><name>布拉克阿舒湖 / Bulak-Ashuu Lakes</name><desc>озёра Булак-Ашуу；两个冰川湖，海拔约 3,500 米，湖后面是尖峰和冰川。</desc><type>休息</type></wpt>
+<wpt lat="42.453731" lon="78.993496"><ele>3477</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>布拉克阿舒双湖 / Bulak-Ashuu Lakes Trek</name><trkseg>
 <trkpt lat="42.608595" lon="79.009580"><ele>2250</ele></trkpt>
 <trkpt lat="42.608970" lon="79.009365"><ele>2251</ele></trkpt>
@@ -310,6 +330,28 @@
 <trkpt lat="42.534396" lon="78.987453"><ele>2889</ele></trkpt>
 <trkpt lat="42.533889" lon="78.987423"><ele>2896</ele></trkpt>
 <trkpt lat="42.532719" lon="78.987890"><ele>2934</ele></trkpt>
+<trkpt lat="42.532718" lon="78.987658"><ele>2934</ele></trkpt>
+<trkpt lat="42.532718" lon="78.987382"><ele>2934</ele></trkpt>
+<trkpt lat="42.532718" lon="78.987061"><ele>2935</ele></trkpt>
+<trkpt lat="42.532718" lon="78.986721"><ele>2943</ele></trkpt>
+<trkpt lat="42.532718" lon="78.986378"><ele>2952</ele></trkpt>
+<trkpt lat="42.532718" lon="78.986040"><ele>2957</ele></trkpt>
+<trkpt lat="42.532723" lon="78.985735"><ele>2956</ele></trkpt>
+<trkpt lat="42.532736" lon="78.985507"><ele>2954</ele></trkpt>
+<trkpt lat="42.532757" lon="78.985357"><ele>2953</ele></trkpt>
+<trkpt lat="42.532386" lon="78.985464"><ele>2968</ele></trkpt>
+<trkpt lat="42.532014" lon="78.985571"><ele>2978</ele></trkpt>
+<trkpt lat="42.531698" lon="78.985443"><ele>2989</ele></trkpt>
+<trkpt lat="42.531492" lon="78.985754"><ele>2992</ele></trkpt>
+<trkpt lat="42.531287" lon="78.986065"><ele>2994</ele></trkpt>
+<trkpt lat="42.531021" lon="78.986288"><ele>3001</ele></trkpt>
+<trkpt lat="42.530755" lon="78.986511"><ele>3005</ele></trkpt>
+<trkpt lat="42.530490" lon="78.986734"><ele>3005</ele></trkpt>
+<trkpt lat="42.530224" lon="78.986957"><ele>3002</ele></trkpt>
+<trkpt lat="42.529958" lon="78.987181"><ele>2999</ele></trkpt>
+<trkpt lat="42.529745" lon="78.987159"><ele>3003</ele></trkpt>
+<trkpt lat="42.529682" lon="78.987064"><ele>3006</ele></trkpt>
+<trkpt lat="42.529429" lon="78.987408"><ele>3006</ele></trkpt>
 <trkpt lat="42.529539" lon="78.987404"><ele>3004</ele></trkpt>
 <trkpt lat="42.528672" lon="78.987572"><ele>3013</ele></trkpt>
 <trkpt lat="42.528011" lon="78.987367"><ele>3015</ele></trkpt>
@@ -388,6 +430,31 @@
 <trkpt lat="42.461571" lon="78.999016"><ele>3288</ele></trkpt>
 <trkpt lat="42.459459" lon="78.998036"><ele>3327</ele></trkpt>
 <trkpt lat="42.457487" lon="78.997371"><ele>3353</ele></trkpt>
+<trkpt lat="42.457509" lon="78.997212"><ele>3353</ele></trkpt>
+<trkpt lat="42.457497" lon="78.996979"><ele>3355</ele></trkpt>
+<trkpt lat="42.457415" lon="78.996672"><ele>3359</ele></trkpt>
+<trkpt lat="42.457249" lon="78.996334"><ele>3366</ele></trkpt>
+<trkpt lat="42.457027" lon="78.995991"><ele>3373</ele></trkpt>
+<trkpt lat="42.456806" lon="78.995647"><ele>3380</ele></trkpt>
+<trkpt lat="42.456640" lon="78.995304"><ele>3379</ele></trkpt>
+<trkpt lat="42.456549" lon="78.994961"><ele>3381</ele></trkpt>
+<trkpt lat="42.456498" lon="78.994624"><ele>3390</ele></trkpt>
+<trkpt lat="42.456439" lon="78.994326"><ele>3395</ele></trkpt>
+<trkpt lat="42.456369" lon="78.994119"><ele>3398</ele></trkpt>
 <trkpt lat="42.456308" lon="78.994002"><ele>3401</ele></trkpt>
+<trkpt lat="42.456175" lon="78.993883"><ele>3404</ele></trkpt>
+<trkpt lat="42.456019" lon="78.993790"><ele>3406</ele></trkpt>
+<trkpt lat="42.455876" lon="78.993691"><ele>3409</ele></trkpt>
+<trkpt lat="42.455789" lon="78.993518"><ele>3415</ele></trkpt>
+<trkpt lat="42.455733" lon="78.993276"><ele>3425</ele></trkpt>
+<trkpt lat="42.455642" lon="78.993062"><ele>3440</ele></trkpt>
+<trkpt lat="42.455476" lon="78.992944"><ele>3456</ele></trkpt>
+<trkpt lat="42.455250" lon="78.992912"><ele>3470</ele></trkpt>
+<trkpt lat="42.455001" lon="78.992944"><ele>3477</ele></trkpt>
+<trkpt lat="42.454748" lon="78.993056"><ele>3483</ele></trkpt>
+<trkpt lat="42.454494" lon="78.993244"><ele>3486</ele></trkpt>
+<trkpt lat="42.454245" lon="78.993431"><ele>3484</ele></trkpt>
+<trkpt lat="42.454019" lon="78.993533"><ele>3480</ele></trkpt>
+<trkpt lat="42.453848" lon="78.993541"><ele>3478</ele></trkpt>
 <trkpt lat="42.453731" lon="78.993496"><ele>3477</ele></trkpt>
 </trkseg></trk></gpx>

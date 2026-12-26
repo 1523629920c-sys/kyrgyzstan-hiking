@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>At-Jailoo 湖（阿特贾伊洛湖）</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>At-Jailoo 湖（阿特贾伊洛湖）</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.1499" lon="79.4462"><ele>2720</ele><name>At-Jailoo 营地 / At-Jailoo base</name><desc>База Ат-Жайлоо；狩猎小屋和营地，徒步起点，旁边有泉水。</desc><type>营地</type></wpt>
+<wpt lat="42.142389" lon="79.478781"><ele>2829</ele><name>河水：阿特贾伊洛 / At-Jailoo</name><desc>Атджайлау；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.14338" lon="79.478874"><ele>2804</ele><name>过桥：阿特贾伊洛 / At-Jailoo</name><desc>Атджайлау；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.1366035" lon="79.480682"><ele>2980</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.127173" lon="79.468639"><ele>3328</ele><name>河水：阿特贾伊洛 / At-Jailoo</name><desc>Атджайлау；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.122995" lon="79.459941"><ele>3464</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.113" lon="79.4317"><ele>3644</ele><name>At-Jailoo 湖 / At-Jailoo Lake</name><desc>озеро Ат-Жайлоо；湖边的草地可以扎营。</desc><type>营地</type></wpt>
+<wpt lat="42.11436" lon="79.431891"><ele>3649</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>At-Jailoo 湖（阿特贾伊洛湖） / At-Jailoo Lake</name><trkseg>
 <trkpt lat="42.149654" lon="79.446647"><ele>2722</ele></trkpt>
 <trkpt lat="42.149800" lon="79.447124"><ele>2723</ele></trkpt>

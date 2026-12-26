@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>大卡因迪山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>大卡因迪山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 4.8–9.5 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.686" lon="73.7993"><ele>1095</ele><name>卡拉布拉克村 / Kara-Bulak village</name><desc>Кара-Булак；进山前的最后一个村子。前 4–5 公里是老车路，尽量坐车走完。</desc><type>车站</type></wpt>
+<wpt lat="42.678079" lon="73.793966"><ele>1129</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.670387" lon="73.791398"><ele>1166</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.667223" lon="73.788626"><ele>1183</ele><name>过桥：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.659061" lon="73.783537"><ele>1226</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.648724" lon="73.780469"><ele>1279</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.640967" lon="73.780211"><ele>1313</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.633076" lon="73.779592"><ele>1365</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.62533" lon="73.771381"><ele>1411</ele><name>河水：大卡因迪 / Chon-Kaindy</name><desc>Чон-Кайынгды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.616568" lon="73.770331"><ele>1471</ele><name>河水：大卡因迪 / Chong-Kaindy</name><desc>Чоӊ-Кайыӊды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.61" lon="73.765"><ele>1779</ele><name>山谷中段 / mid valley</name><desc>ущелье Чоң-Кайыңды；视野打开的地方，走到这里就可以掉头。</desc><type>休息</type></wpt>
 <trk><name>大卡因迪山谷 / Chon-Kaindy Valley</name><trkseg>
 <trkpt lat="42.685587" lon="73.799740"><ele>1100</ele></trkpt>

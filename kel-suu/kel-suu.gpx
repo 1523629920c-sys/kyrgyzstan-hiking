@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>科尔苏湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>科尔苏湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="40.759" lon="76.396"><ele>3330</ele><name>科克基亚蒙古包营地 / Kok-Kiya yurt camps</name><desc>юрты Көк-Кыя；科克基亚河谷里的营地，夏天有很多家。</desc><type>营地</type></wpt>
 <wpt lat="40.7509159" lon="76.3995663"><ele>3341</ele><name>露营地 / camp site</name><desc>Jygral's yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="40.740625" lon="76.411292"><ele>3344</ele><name>河水：科尔苏 / Kel-Suu</name><desc>Көл-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.73328" lon="76.406182"><ele>3358</ele><name>河水：科尔苏 / Kel-Suu</name><desc>Көл-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.725239" lon="76.396412"><ele>3366</ele><name>河水：科尔苏 / Kel-Suu</name><desc>Көл-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.714212" lon="76.39105"><ele>3380</ele><name>河水：科尔苏 / Kel-Suu</name><desc>Көл-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.7116582" lon="76.3900517"><ele>3397</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="40.706742" lon="76.389386"><ele>3462</ele><name>河水：科尔苏 / Kel-Suu</name><desc>Көл-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.7022" lon="76.39"><ele>3513</ele><name>科尔苏湖 / Kel-Suu Lake</name><desc>озеро Көл-Суу；约 3,514 米。夏天有人出租小船，可以划进峭壁之间。</desc><type>休息</type></wpt>
 <trk><name>科尔苏湖 / Kel-Suu Lake</name><trkseg>
 <trkpt lat="40.759135" lon="76.395641"><ele>3332</ele></trkpt>

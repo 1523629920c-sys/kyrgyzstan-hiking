@@ -1,14 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿德根冰川湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿德根冰川湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5722" lon="74.4827"><ele>2090</ele><name>阿德根停车点 / Adygene trailhead</name><desc>парковка Адыгене；登山营地以北约 1 公里。</desc><type>车站</type></wpt>
+<wpt lat="42.572367" lon="74.481883"><ele>2081</ele><name>过桥：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5691633" lon="74.4782335"><ele>2121</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5696522" lon="74.4766128"><ele>2158</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.568958" lon="74.475983"><ele>2170</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.55928" lon="74.458969"><ele>2519</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.5555" lon="74.456333"><ele>2647</ele><name>过桥：阿德根 / Adygine</name><desc>Адыгине；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5461908" lon="74.4524248"><ele>2841</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.5365934" lon="74.4521178"><ele>3046</ele><name>露营地 / camp site</name><desc>Стоянка Электро；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.5220029" lon="74.4407897"><ele>3488</ele><name>露营地 / Camp Adygene</name><desc>Стоянка Адыгене；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.537395" lon="74.4527"><ele>3039</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.5365934" lon="74.4521178"><ele>3046</ele><name>电工营地 / Elektro camp</name><desc>Стоянка Электро；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.527598" lon="74.447904"><ele>3306</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.5220029" lon="74.4407897"><ele>3488</ele><name>阿德根营地 / Adygene camp</name><desc>Стоянка Адыгене；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.521843" lon="74.440813"><ele>3492</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5135678" lon="74.438142"><ele>3592</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.512962" lon="74.438315"><ele>3584</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.5117" lon="74.4366"><ele>3581</ele><name>阿德根湖和气象站 / Adygene Lake &amp; station</name><desc>озеро Адыгене, метеостанция；约 3,590 米。蓝屋顶的气象站夏天有科考人员。</desc><type>营地</type></wpt>
+<wpt lat="42.511955" lon="74.437819"><ele>3585</ele><name>湖水：阿德根 / Adygine</name><desc>Адыгине；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>阿德根冰川湖 / Adygene Glacier Loop</name><trkseg>
 <trkpt lat="42.572183" lon="74.482745"><ele>2091</ele></trkpt>
 <trkpt lat="42.572184" lon="74.482417"><ele>2083</ele></trkpt>

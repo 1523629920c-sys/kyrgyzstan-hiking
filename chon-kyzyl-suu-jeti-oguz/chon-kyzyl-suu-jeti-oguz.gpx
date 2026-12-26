@@ -1,18 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>大红水河谷–七头牛山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>大红水河谷–七头牛山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 18.1–18.9 公里，第 20.6–21.0 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.3028" lon="78.0851"><ele>1965</ele><name>大红水河谷入口 / Chon-Kyzyl-Suu gorge</name><desc>ущ. Чон-Кызыл-Суу；从克孜勒苏镇进来的土路。</desc><type>休息</type></wpt>
 <wpt lat="42.2959275" lon="78.0925783"><ele>1995</ele><name>住宿点 / lodging</name><desc>Гостевой дом Качы；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
-<wpt lat="42.22167145" lon="78.16772775"><ele>2332</ele><name>住宿点 / Ayuu-Tor hot springs</name><desc>Аюу-ор жылуу-Суу；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
-<wpt lat="42.2173414" lon="78.2624539"><ele>3919</ele><name>垭口 / Echo</name><desc>Эхо；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="42.28767" lon="78.104954"><ele>2014</ele><name>河水：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.286072" lon="78.107128"><ele>2021</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 1 度，离水约 60 米。附近是琼克孜勒苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.264479" lon="78.120518"><ele>2106</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 210 米。附近是琼克孜勒苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.256148" lon="78.126279"><ele>2119</ele><name>河水：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.244867" lon="78.136069"><ele>2178</ele><name>河水：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.243133" lon="78.138714"><ele>2184</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是琼克孜勒苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.234205" lon="78.148633"><ele>2249</ele><name>河水：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.233537" lon="78.149194"><ele>2260</ele><name>过桥：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.22167145" lon="78.16772775"><ele>2332</ele><name>阿尤奥尔吉卢苏住宿点 / Ayuu-Or Jyluu-Suu lodging</name><desc>Аюу-ор жылуу-Суу；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.221535" lon="78.167517"><ele>2334</ele><name>过桥：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.218433" lon="78.173935"><ele>2389</ele><name>过河：阿尤托尔 / Ayutor</name><desc>Аютор；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.218461" lon="78.174036"><ele>2386</ele><name>溪水：阿尤托尔 / Ayutor</name><desc>Аютор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.216936" lon="78.176594"><ele>2406</ele><name>过桥：琼克孜勒苏 / Chon-Kyzyl-Suu</name><desc>Чон-Кызылсуу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.211079" lon="78.183765"><ele>2458</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.209241" lon="78.187072"><ele>2482</ele><name>过桥：沙特勒 / Shatyly</name><desc>Шатылы；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.212154" lon="78.195453"><ele>2688</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.212154" lon="78.195453"><ele>2688</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.216859" lon="78.200387"><ele>2937</ele><name>过河：沙特勒 / Shatyly</name><desc>Шатылы；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.219908" lon="78.210926"><ele>3148</ele><name>河水：沙特勒 / Shatyly</name><desc>Шатылы；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.22101" lon="78.236429"><ele>3466</ele><name>河水：沙特勒 / Shatyly</name><desc>Шатылы；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.218475" lon="78.241024"><ele>3532</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 130 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.2173414" lon="78.2624539"><ele>3919</ele><name>回声垭口 / Ekho Pass</name><desc>Эхо；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="42.222972" lon="78.277883"><ele>3628</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2238618" lon="78.2797725"><ele>3620</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.224323" lon="78.289776"><ele>3479</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 40 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.223699" lon="78.290136"><ele>3486</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.223745" lon="78.292797"><ele>3422</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.232305" lon="78.302375"><ele>3242</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.232898" lon="78.305312"><ele>3216</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.233437" lon="78.306177"><ele>3208</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.236376" lon="78.314124"><ele>3087</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 5 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.238963" lon="78.321705"><ele>2973</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.246067" lon="78.335539"><ele>2657</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.246067" lon="78.335539"><ele>2657</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.252791" lon="78.334751"><ele>2589</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 40 米。附近是杰提奥古兹。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.266602" lon="78.327434"><ele>2538</ele><name>过河：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.26648" lon="78.327633"><ele>2540</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.268128" lon="78.3277498"><ele>2549</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.271455" lon="78.326441"><ele>2528</ele><name>过桥：西捷列特 / West Teleti</name><desc>Телеты западная；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.2733996" lon="78.3222654"><ele>2496</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.276385" lon="78.317777"><ele>2485</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.2772546" lon="78.3160281"><ele>2470</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.281102" lon="78.313169"><ele>2439</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.285351" lon="78.299459"><ele>2335</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.286897" lon="78.297739"><ele>2323</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2912889" lon="78.280403"><ele>2258</ele><name>露营地 / Novi Nomad Yurt camp</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.291895" lon="78.2795"><ele>2253</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.29635" lon="78.270764"><ele>2224</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.2992674" lon="78.2672468"><ele>2225</ele><name>餐馆 / cafe</name><desc>Сардар；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
+<wpt lat="42.298941" lon="78.267448"><ele>2224</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.299532" lon="78.265743"><ele>2216</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是杰提奥古兹。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.301079" lon="78.264483"><ele>2199</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.309429" lon="78.262832"><ele>2157</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.315703" lon="78.256527"><ele>2135</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.317256" lon="78.25448"><ele>2109</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.3190949" lon="78.2522393"><ele>2102</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.322475" lon="78.2482"><ele>2072</ele><name>过桥：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.328934" lon="78.241648"><ele>2047</ele><name>河水：杰提奥古兹 / Jeti-Oguz</name><desc>Джеты-Огуз；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3299" lon="78.2389"><ele>2041</ele><name>杰提奥古兹疗养院 / Jeti-Ögüz resort</name><desc>курорт Джети-Огуз；“七头牛”红岩旁边的疗养院，终点。</desc><type>车站</type></wpt>
-<wpt lat="42.3312673" lon="78.2394783"><ele>2033</ele><name>住宿点 / Guest house Kenzhe</name><desc>Гостевой дом Кенже；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.3312211" lon="78.2399685"><ele>2034</ele><name>杰提奥古兹 / Jeti-Ögüz</name><desc>Жети-Өгүз；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <trk><name>大红水河谷–七头牛山谷 / Chon-Kyzyl-Suu to Jeti-Ögüz</name><trkseg>
 <trkpt lat="42.302763" lon="78.085129"><ele>1965</ele></trkpt>
 <trkpt lat="42.302206" lon="78.085640"><ele>1964</ele></trkpt>
@@ -374,7 +424,35 @@
 <trkpt lat="42.222059" lon="78.215137"><ele>3257</ele></trkpt>
 <trkpt lat="42.222933" lon="78.217604"><ele>3297</ele></trkpt>
 <trkpt lat="42.223298" lon="78.220029"><ele>3311</ele></trkpt>
+<trkpt lat="42.223302" lon="78.220213"><ele>3314</ele></trkpt>
+<trkpt lat="42.223305" lon="78.220461"><ele>3321</ele></trkpt>
+<trkpt lat="42.223306" lon="78.220773"><ele>3325</ele></trkpt>
+<trkpt lat="42.223306" lon="78.221111"><ele>3326</ele></trkpt>
+<trkpt lat="42.223306" lon="78.221455"><ele>3326</ele></trkpt>
+<trkpt lat="42.223306" lon="78.221798"><ele>3326</ele></trkpt>
+<trkpt lat="42.223306" lon="78.222141"><ele>3331</ele></trkpt>
+<trkpt lat="42.223306" lon="78.222485"><ele>3339</ele></trkpt>
+<trkpt lat="42.223306" lon="78.222828"><ele>3343</ele></trkpt>
+<trkpt lat="42.223304" lon="78.223164"><ele>3345</ele></trkpt>
+<trkpt lat="42.223291" lon="78.223454"><ele>3346</ele></trkpt>
+<trkpt lat="42.223252" lon="78.223640"><ele>3347</ele></trkpt>
 <trkpt lat="42.223187" lon="78.223720"><ele>3345</ele></trkpt>
+<trkpt lat="42.223252" lon="78.223951"><ele>3350</ele></trkpt>
+<trkpt lat="42.223291" lon="78.224227"><ele>3354</ele></trkpt>
+<trkpt lat="42.223304" lon="78.224548"><ele>3355</ele></trkpt>
+<trkpt lat="42.223306" lon="78.224888"><ele>3353</ele></trkpt>
+<trkpt lat="42.223306" lon="78.225231"><ele>3356</ele></trkpt>
+<trkpt lat="42.223310" lon="78.225574"><ele>3364</ele></trkpt>
+<trkpt lat="42.223333" lon="78.225918"><ele>3368</ele></trkpt>
+<trkpt lat="42.223393" lon="78.226261"><ele>3372</ele></trkpt>
+<trkpt lat="42.223472" lon="78.226604"><ele>3379</ele></trkpt>
+<trkpt lat="42.223532" lon="78.226948"><ele>3384</ele></trkpt>
+<trkpt lat="42.223556" lon="78.227291"><ele>3388</ele></trkpt>
+<trkpt lat="42.223560" lon="78.227634"><ele>3391</ele></trkpt>
+<trkpt lat="42.223556" lon="78.227978"><ele>3393</ele></trkpt>
+<trkpt lat="42.223534" lon="78.228318"><ele>3391</ele></trkpt>
+<trkpt lat="42.223485" lon="78.228636"><ele>3390</ele></trkpt>
+<trkpt lat="42.223436" lon="78.228906"><ele>3390</ele></trkpt>
 <trkpt lat="42.223410" lon="78.229127"><ele>3391</ele></trkpt>
 <trkpt lat="42.222154" lon="78.232904"><ele>3423</ele></trkpt>
 <trkpt lat="42.221566" lon="78.236122"><ele>3461</ele></trkpt>
@@ -384,6 +462,16 @@
 <trkpt lat="42.219659" lon="78.242517"><ele>3548</ele></trkpt>
 <trkpt lat="42.219873" lon="78.245974"><ele>3591</ele></trkpt>
 <trkpt lat="42.220374" lon="78.248513"><ele>3612</ele></trkpt>
+<trkpt lat="42.220396" lon="78.248704"><ele>3613</ele></trkpt>
+<trkpt lat="42.220468" lon="78.248955"><ele>3616</ele></trkpt>
+<trkpt lat="42.220602" lon="78.249268"><ele>3621</ele></trkpt>
+<trkpt lat="42.220791" lon="78.249607"><ele>3627</ele></trkpt>
+<trkpt lat="42.221021" lon="78.249950"><ele>3633</ele></trkpt>
+<trkpt lat="42.221268" lon="78.250294"><ele>3639</ele></trkpt>
+<trkpt lat="42.221494" lon="78.250637"><ele>3644</ele></trkpt>
+<trkpt lat="42.221659" lon="78.250977"><ele>3645</ele></trkpt>
+<trkpt lat="42.221735" lon="78.251294"><ele>3649</ele></trkpt>
+<trkpt lat="42.221728" lon="78.251560"><ele>3652</ele></trkpt>
 <trkpt lat="42.221673" lon="78.251774"><ele>3653</ele></trkpt>
 <trkpt lat="42.221400" lon="78.253190"><ele>3675</ele></trkpt>
 <trkpt lat="42.221069" lon="78.253405"><ele>3689</ele></trkpt>
@@ -410,6 +498,28 @@
 <trkpt lat="42.217851" lon="78.265237"><ele>3825</ele></trkpt>
 <trkpt lat="42.217780" lon="78.267180"><ele>3800</ele></trkpt>
 <trkpt lat="42.217719" lon="78.268092"><ele>3791</ele></trkpt>
+<trkpt lat="42.217691" lon="78.268524"><ele>3787</ele></trkpt>
+<trkpt lat="42.217712" lon="78.268937"><ele>3785</ele></trkpt>
+<trkpt lat="42.217732" lon="78.269351"><ele>3786</ele></trkpt>
+<trkpt lat="42.217753" lon="78.269765"><ele>3789</ele></trkpt>
+<trkpt lat="42.217774" lon="78.270179"><ele>3787</ele></trkpt>
+<trkpt lat="42.217862" lon="78.270581"><ele>3782</ele></trkpt>
+<trkpt lat="42.217951" lon="78.270982"><ele>3780</ele></trkpt>
+<trkpt lat="42.218039" lon="78.271384"><ele>3779</ele></trkpt>
+<trkpt lat="42.218127" lon="78.271786"><ele>3778</ele></trkpt>
+<trkpt lat="42.218216" lon="78.272188"><ele>3773</ele></trkpt>
+<trkpt lat="42.218421" lon="78.272275"><ele>3763</ele></trkpt>
+<trkpt lat="42.218627" lon="78.272362"><ele>3755</ele></trkpt>
+<trkpt lat="42.218955" lon="78.272552"><ele>3744</ele></trkpt>
+<trkpt lat="42.219283" lon="78.272741"><ele>3736</ele></trkpt>
+<trkpt lat="42.219612" lon="78.272931"><ele>3729</ele></trkpt>
+<trkpt lat="42.219950" lon="78.273122"><ele>3724</ele></trkpt>
+<trkpt lat="42.220289" lon="78.273313"><ele>3718</ele></trkpt>
+<trkpt lat="42.220628" lon="78.273504"><ele>3709</ele></trkpt>
+<trkpt lat="42.220422" lon="78.273161"><ele>3715</ele></trkpt>
+<trkpt lat="42.220217" lon="78.272818"><ele>3721</ele></trkpt>
+<trkpt lat="42.220011" lon="78.272476"><ele>3726</ele></trkpt>
+<trkpt lat="42.219805" lon="78.272133"><ele>3733</ele></trkpt>
 <trkpt lat="42.219600" lon="78.271790"><ele>3740</ele></trkpt>
 <trkpt lat="42.220628" lon="78.273504"><ele>3709</ele></trkpt>
 <trkpt lat="42.221058" lon="78.275621"><ele>3683</ele></trkpt>

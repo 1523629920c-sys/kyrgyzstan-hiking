@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>伊塞克阿塔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>伊塞克阿塔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5988" lon="74.9072"><ele>1870</ele><name>伊塞克阿塔疗养院 / Issyk-Ata resort</name><desc>курорт Ысык-Ата；小巴终点，有室外温泉池。</desc><type>温泉</type></wpt>
+<wpt lat="42.5979211" lon="74.906032"><ele>1874</ele><name>伊塞克阿塔酒店 / Issyk-Ata Hotel</name><desc>Отель "Ысык-Ата"；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.5972" lon="74.9076"><ele>1888</ele><name>佛石 / Buddha Rock</name><desc>камень Будды；刻着药师佛像的大石头。</desc><type>休息</type></wpt>
 <wpt lat="42.5957154" lon="74.9068559"><ele>1900</ele><name>山泉 / Hot drinking spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.595297" lon="74.904058"><ele>1892</ele><name>过桥：伊塞克阿塔 / Issyk-Ata</name><desc>Ысык-Ата；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.583135" lon="74.89956"><ele>2035</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.584" lon="74.8969"><ele>2106</ele><name>伊塞克阿塔瀑布 / Issyk-Ata Waterfall</name><desc>водопад Ысык-Ата；支谷里的瀑布，最后几步要爬石头。</desc><type>瀑布</type></wpt>
 <trk><name>伊塞克阿塔瀑布 / Issyk-Ata Waterfall</name><trkseg>
 <trkpt lat="42.598629" lon="74.907333"><ele>1873</ele></trkpt>

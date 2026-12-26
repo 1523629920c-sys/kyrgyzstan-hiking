@@ -1,19 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>卡拉科尔峡谷环线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 16.8–17.5 公里，第 18.3–19.7 公里，第 21.5–22.3 公里，第 27.9–28.6 公里，第 30.5–31.9 公里，第 32.6–33.3 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>卡拉科尔峡谷环线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 16.8–17.5 公里，第 17.8–18.1 公里，第 18.3–19.7 公里，第 20.5–20.9 公里，第 21.6–22.4 公里，第 28.1–28.8 公里，第 29.6–30.0 公里，第 30.7–32.1 公里，第 32.3–32.7 公里，第 33.0–33.6 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="42.437774" lon="78.417492"><ele>1928</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 50 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.4336" lon="78.422706"><ele>1949</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.4252111" lon="78.43509764999999"><ele>2007</ele><name>住宿点 / lodging</name><desc>Jaisán；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.422881" lon="78.436539"><ele>2003</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.422909" lon="78.436664"><ele>2004</ele><name>过桥：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.411841" lon="78.44763"><ele>2051</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.40077" lon="78.451481"><ele>2091</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.394425" lon="78.453936"><ele>2110</ele><name>过桥：卡拉科尔 / Karakol</name><desc>Каракол；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.394442" lon="78.453926"><ele>2110</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.3808" lon="78.459613"><ele>2235</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3805657" lon="78.4619446"><ele>2201</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.369571" lon="78.46936"><ele>2242</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3622147" lon="78.4711478"><ele>2276</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.3540315" lon="78.4710208"><ele>2325</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.341501" lon="78.46981"><ele>2441</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.337103" lon="78.467617"><ele>2448</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.329347" lon="78.468445"><ele>2456</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3222113" lon="78.4694343"><ele>2464</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.318508" lon="78.4694746"><ele>2527</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.3026137" lon="78.4433272"><ele>2998</ele><name>露营地 / Camping site</name><desc>Место для ночевок；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.316373" lon="78.471023"><ele>2535</ele><name>过河：艾托尔 / Aytor</name><desc>Айтор；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.3141283" lon="78.470847"><ele>2543</ele><name>饮水点 / drinking water</name><desc>питьевая вода；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.31502" lon="78.470364"><ele>2548</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是艾托尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.30063" lon="78.438441"><ele>3083</ele><name>溪水：艾托尔 / Aytor</name><desc>Айтор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2741" lon="78.4222"><ele>3991</ele><name>加斯捷洛垭口 / Gastello Pass</name><desc>перевал Гастелло；标高约 4,008 米，全程最高。</desc><type>垭口</type></wpt>
+<wpt lat="42.30063" lon="78.438441"><ele>3083</ele><name>溪水：艾托尔 / Aytor</name><desc>Айтор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.3026137" lon="78.4433272"><ele>2998</ele><name>露营地 / camp site</name><desc>Место для ночевок；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.311723" lon="78.461005"><ele>2759</ele><name>溪水：艾托尔 / Aytor</name><desc>Айтор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.31539" lon="78.47166"><ele>2539</ele><name>第一营地 / First Camp</name><desc>альплагерь «Каракол»；环线从这里分开，也在这里合拢。</desc><type>营地</type></wpt>
+<wpt lat="42.3175681" lon="78.47032"><ele>2534</ele><name>森林入口小店 / Forest Gate</name><desc>Forest Gate；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
+<wpt lat="42.318725" lon="78.469414"><ele>2519</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.333102" lon="78.467357"><ele>2450</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.337103" lon="78.467617"><ele>2448</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.3388967" lon="78.467675"><ele>2448</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="42.349367" lon="78.47125"><ele>2352</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3634761" lon="78.4712355"><ele>2266</ele><name>山泉 / Spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.363491" lon="78.471737"><ele>2266</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 40 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.3808" lon="78.459613"><ele>2235</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.394442" lon="78.453926"><ele>2110</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3966337" lon="78.4533423"><ele>2105</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.4067376" lon="78.4492366"><ele>2065</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.411841" lon="78.44763"><ele>2051</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.422316" lon="78.436375"><ele>2002</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 60 米。附近是卡拉科尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.422881" lon="78.436539"><ele>2003</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.42878225" lon="78.43065759999999"><ele>1993</ele><name>阿拉湖民族营地 / Ala-Kol Etno</name><desc>Ala-Kol Etno；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.4325" lon="78.4209104"><ele>1983</ele><name>住宿点 / Karakol Yurt Village</name><desc>ночлег；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.4336" lon="78.422706"><ele>1949</ele><name>河水：卡拉科尔 / Karakol</name><desc>Каракол；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.44406" lon="78.41368"><ele>1926</ele><name>101 路终点站 / Bus 101 terminus</name><desc>конечная маршрутки № 101；从市区坐 101 路到最后一站。</desc><type>车站</type></wpt>
 <trk><name>卡拉科尔峡谷环线 / Karakol Gorge Circuit</name><trkseg>
 <trkpt lat="42.444176" lon="78.413727"><ele>1927</ele></trkpt>
@@ -402,6 +435,29 @@
 <trkpt lat="42.315544" lon="78.471066"><ele>2541</ele></trkpt>
 <trkpt lat="42.315348" lon="78.470320"><ele>2548</ele></trkpt>
 <trkpt lat="42.314510" lon="78.469271"><ele>2555</ele></trkpt>
+<trkpt lat="42.314483" lon="78.469150"><ele>2557</ele></trkpt>
+<trkpt lat="42.314425" lon="78.468940"><ele>2561</ele></trkpt>
+<trkpt lat="42.314346" lon="78.468641"><ele>2563</ele></trkpt>
+<trkpt lat="42.314286" lon="78.468304"><ele>2571</ele></trkpt>
+<trkpt lat="42.314262" lon="78.467960"><ele>2583</ele></trkpt>
+<trkpt lat="42.314258" lon="78.467617"><ele>2594</ele></trkpt>
+<trkpt lat="42.314258" lon="78.467274"><ele>2606</ele></trkpt>
+<trkpt lat="42.314254" lon="78.466930"><ele>2616</ele></trkpt>
+<trkpt lat="42.314227" lon="78.466587"><ele>2620</ele></trkpt>
+<trkpt lat="42.314143" lon="78.466244"><ele>2626</ele></trkpt>
+<trkpt lat="42.314001" lon="78.465900"><ele>2637</ele></trkpt>
+<trkpt lat="42.313834" lon="78.465562"><ele>2649</ele></trkpt>
+<trkpt lat="42.313667" lon="78.465251"><ele>2659</ele></trkpt>
+<trkpt lat="42.313501" lon="78.464988"><ele>2664</ele></trkpt>
+<trkpt lat="42.313354" lon="78.464752"><ele>2676</ele></trkpt>
+<trkpt lat="42.313247" lon="78.464490"><ele>2690</ele></trkpt>
+<trkpt lat="42.313160" lon="78.464178"><ele>2697</ele></trkpt>
+<trkpt lat="42.313072" lon="78.463840"><ele>2703</ele></trkpt>
+<trkpt lat="42.312989" lon="78.463497"><ele>2708</ele></trkpt>
+<trkpt lat="42.312902" lon="78.463154"><ele>2713</ele></trkpt>
+<trkpt lat="42.312795" lon="78.462818"><ele>2720</ele></trkpt>
+<trkpt lat="42.312676" lon="78.462527"><ele>2725</ele></trkpt>
+<trkpt lat="42.312571" lon="78.462339"><ele>2724</ele></trkpt>
 <trkpt lat="42.312486" lon="78.462255"><ele>2724</ele></trkpt>
 <trkpt lat="42.312300" lon="78.461610"><ele>2746</ele></trkpt>
 <trkpt lat="42.312016" lon="78.461486"><ele>2746</ele></trkpt>
@@ -412,9 +468,59 @@
 <trkpt lat="42.311550" lon="78.461010"><ele>2754</ele></trkpt>
 <trkpt lat="42.311723" lon="78.461005"><ele>2759</ele></trkpt>
 <trkpt lat="42.312320" lon="78.460990"><ele>2773</ele></trkpt>
+<trkpt lat="42.312186" lon="78.460891"><ele>2772</ele></trkpt>
+<trkpt lat="42.312068" lon="78.460695"><ele>2772</ele></trkpt>
+<trkpt lat="42.311971" lon="78.460400"><ele>2769</ele></trkpt>
+<trkpt lat="42.311858" lon="78.460064"><ele>2769</ele></trkpt>
+<trkpt lat="42.311692" lon="78.459721"><ele>2775</ele></trkpt>
+<trkpt lat="42.311493" lon="78.459377"><ele>2777</ele></trkpt>
+<trkpt lat="42.311331" lon="78.459034"><ele>2780</ele></trkpt>
+<trkpt lat="42.311244" lon="78.458691"><ele>2785</ele></trkpt>
+<trkpt lat="42.311220" lon="78.458347"><ele>2795</ele></trkpt>
+<trkpt lat="42.311241" lon="78.458008"><ele>2808</ele></trkpt>
+<trkpt lat="42.311310" lon="78.457695"><ele>2816</ele></trkpt>
+<trkpt lat="42.311421" lon="78.457442"><ele>2821</ele></trkpt>
 <trkpt lat="42.311550" lon="78.457250"><ele>2829</ele></trkpt>
 <trkpt lat="42.310920" lon="78.456330"><ele>2843</ele></trkpt>
 <trkpt lat="42.311160" lon="78.455390"><ele>2876</ele></trkpt>
+<trkpt lat="42.311073" lon="78.455162"><ele>2879</ele></trkpt>
+<trkpt lat="42.310920" lon="78.454888"><ele>2879</ele></trkpt>
+<trkpt lat="42.310699" lon="78.454567"><ele>2882</ele></trkpt>
+<trkpt lat="42.310450" lon="78.454227"><ele>2891</ele></trkpt>
+<trkpt lat="42.310196" lon="78.453884"><ele>2898</ele></trkpt>
+<trkpt lat="42.309942" lon="78.453541"><ele>2907</ele></trkpt>
+<trkpt lat="42.309688" lon="78.453197"><ele>2910</ele></trkpt>
+<trkpt lat="42.309435" lon="78.452854"><ele>2912</ele></trkpt>
+<trkpt lat="42.309181" lon="78.452511"><ele>2912</ele></trkpt>
+<trkpt lat="42.308927" lon="78.452168"><ele>2914</ele></trkpt>
+<trkpt lat="42.308673" lon="78.451824"><ele>2916</ele></trkpt>
+<trkpt lat="42.308419" lon="78.451481"><ele>2918</ele></trkpt>
+<trkpt lat="42.308165" lon="78.451143"><ele>2923</ele></trkpt>
+<trkpt lat="42.307911" lon="78.450832"><ele>2919</ele></trkpt>
+<trkpt lat="42.307657" lon="78.450569"><ele>2922</ele></trkpt>
+<trkpt lat="42.307403" lon="78.450333"><ele>2930</ele></trkpt>
+<trkpt lat="42.307149" lon="78.450070"><ele>2932</ele></trkpt>
+<trkpt lat="42.306896" lon="78.449759"><ele>2934</ele></trkpt>
+<trkpt lat="42.306642" lon="78.449421"><ele>2936</ele></trkpt>
+<trkpt lat="42.306388" lon="78.449078"><ele>2934</ele></trkpt>
+<trkpt lat="42.306134" lon="78.448734"><ele>2938</ele></trkpt>
+<trkpt lat="42.305880" lon="78.448391"><ele>2943</ele></trkpt>
+<trkpt lat="42.305626" lon="78.448048"><ele>2948</ele></trkpt>
+<trkpt lat="42.305376" lon="78.447704"><ele>2946</ele></trkpt>
+<trkpt lat="42.305150" lon="78.447361"><ele>2948</ele></trkpt>
+<trkpt lat="42.304979" lon="78.447018"><ele>2952</ele></trkpt>
+<trkpt lat="42.304864" lon="78.446674"><ele>2954</ele></trkpt>
+<trkpt lat="42.304749" lon="78.446331"><ele>2959</ele></trkpt>
+<trkpt lat="42.304579" lon="78.445988"><ele>2964</ele></trkpt>
+<trkpt lat="42.304353" lon="78.445644"><ele>2964</ele></trkpt>
+<trkpt lat="42.304103" lon="78.445301"><ele>2965</ele></trkpt>
+<trkpt lat="42.303849" lon="78.444958"><ele>2973</ele></trkpt>
+<trkpt lat="42.303595" lon="78.444614"><ele>2980</ele></trkpt>
+<trkpt lat="42.303345" lon="78.444271"><ele>2984</ele></trkpt>
+<trkpt lat="42.303115" lon="78.443928"><ele>2987</ele></trkpt>
+<trkpt lat="42.302924" lon="78.443592"><ele>2991</ele></trkpt>
+<trkpt lat="42.302775" lon="78.443301"><ele>2997</ele></trkpt>
+<trkpt lat="42.302658" lon="78.443113"><ele>3001</ele></trkpt>
 <trkpt lat="42.302560" lon="78.443030"><ele>3002</ele></trkpt>
 <trkpt lat="42.302020" lon="78.439680"><ele>3042</ele></trkpt>
 <trkpt lat="42.301890" lon="78.439340"><ele>3043</ele></trkpt>
@@ -422,11 +528,54 @@
 <trkpt lat="42.300630" lon="78.438441"><ele>3083</ele></trkpt>
 <trkpt lat="42.299290" lon="78.438480"><ele>3133</ele></trkpt>
 <trkpt lat="42.298330" lon="78.437660"><ele>3186</ele></trkpt>
+<trkpt lat="42.298206" lon="78.437671"><ele>3189</ele></trkpt>
+<trkpt lat="42.298072" lon="78.437624"><ele>3194</ele></trkpt>
+<trkpt lat="42.297918" lon="78.437553"><ele>3203</ele></trkpt>
+<trkpt lat="42.297727" lon="78.437528"><ele>3214</ele></trkpt>
+<trkpt lat="42.297500" lon="78.437560"><ele>3226</ele></trkpt>
+<trkpt lat="42.297274" lon="78.437635"><ele>3235</ele></trkpt>
+<trkpt lat="42.297084" lon="78.437748"><ele>3246</ele></trkpt>
+<trkpt lat="42.296937" lon="78.437866"><ele>3257</ele></trkpt>
+<trkpt lat="42.296826" lon="78.437973"><ele>3266</ele></trkpt>
+<trkpt lat="42.296739" lon="78.438091"><ele>3274</ele></trkpt>
+<trkpt lat="42.296651" lon="78.438199"><ele>3283</ele></trkpt>
+<trkpt lat="42.296540" lon="78.438241"><ele>3292</ele></trkpt>
+<trkpt lat="42.296393" lon="78.438188"><ele>3301</ele></trkpt>
+<trkpt lat="42.296203" lon="78.438016"><ele>3311</ele></trkpt>
+<trkpt lat="42.295977" lon="78.437742"><ele>3333</ele></trkpt>
+<trkpt lat="42.295756" lon="78.437442"><ele>3345</ele></trkpt>
+<trkpt lat="42.295589" lon="78.437198"><ele>3356</ele></trkpt>
 <trkpt lat="42.295480" lon="78.437020"><ele>3363</ele></trkpt>
 <trkpt lat="42.293740" lon="78.434420"><ele>3405</ele></trkpt>
 <trkpt lat="42.294170" lon="78.433740"><ele>3422</ele></trkpt>
 <trkpt lat="42.293050" lon="78.432900"><ele>3424</ele></trkpt>
 <trkpt lat="42.292580" lon="78.429700"><ele>3496</ele></trkpt>
+<trkpt lat="42.292628" lon="78.429627"><ele>3498</ele></trkpt>
+<trkpt lat="42.292632" lon="78.429446"><ele>3501</ele></trkpt>
+<trkpt lat="42.292555" lon="78.429157"><ele>3508</ele></trkpt>
+<trkpt lat="42.292390" lon="78.428822"><ele>3518</ele></trkpt>
+<trkpt lat="42.292163" lon="78.428478"><ele>3528</ele></trkpt>
+<trkpt lat="42.291913" lon="78.428135"><ele>3533</ele></trkpt>
+<trkpt lat="42.291659" lon="78.427792"><ele>3537</ele></trkpt>
+<trkpt lat="42.291406" lon="78.427448"><ele>3545</ele></trkpt>
+<trkpt lat="42.291156" lon="78.427105"><ele>3553</ele></trkpt>
+<trkpt lat="42.290925" lon="78.426767"><ele>3564</ele></trkpt>
+<trkpt lat="42.290731" lon="78.426461"><ele>3575</ele></trkpt>
+<trkpt lat="42.290560" lon="78.426231"><ele>3586</ele></trkpt>
+<trkpt lat="42.290390" lon="78.426080"><ele>3598</ele></trkpt>
+<trkpt lat="42.290219" lon="78.425962"><ele>3605</ele></trkpt>
+<trkpt lat="42.290048" lon="78.425850"><ele>3614</ele></trkpt>
+<trkpt lat="42.289854" lon="78.425764"><ele>3625</ele></trkpt>
+<trkpt lat="42.289624" lon="78.425699"><ele>3631</ele></trkpt>
+<trkpt lat="42.289374" lon="78.425614"><ele>3638</ele></trkpt>
+<trkpt lat="42.289120" lon="78.425501"><ele>3643</ele></trkpt>
+<trkpt lat="42.288866" lon="78.425383"><ele>3653</ele></trkpt>
+<trkpt lat="42.288612" lon="78.425233"><ele>3663</ele></trkpt>
+<trkpt lat="42.288358" lon="78.425007"><ele>3674</ele></trkpt>
+<trkpt lat="42.288104" lon="78.424734"><ele>3685</ele></trkpt>
+<trkpt lat="42.287854" lon="78.424481"><ele>3697</ele></trkpt>
+<trkpt lat="42.287627" lon="78.424278"><ele>3705</ele></trkpt>
+<trkpt lat="42.287456" lon="78.424113"><ele>3713</ele></trkpt>
 <trkpt lat="42.287340" lon="78.423970"><ele>3720</ele></trkpt>
 <trkpt lat="42.287240" lon="78.423760"><ele>3726</ele></trkpt>
 <trkpt lat="42.284830" lon="78.422560"><ele>3776</ele></trkpt>
@@ -478,11 +627,54 @@
 <trkpt lat="42.284830" lon="78.422560"><ele>3776</ele></trkpt>
 <trkpt lat="42.287240" lon="78.423760"><ele>3726</ele></trkpt>
 <trkpt lat="42.287340" lon="78.423970"><ele>3720</ele></trkpt>
+<trkpt lat="42.287456" lon="78.424113"><ele>3713</ele></trkpt>
+<trkpt lat="42.287627" lon="78.424278"><ele>3705</ele></trkpt>
+<trkpt lat="42.287854" lon="78.424481"><ele>3697</ele></trkpt>
+<trkpt lat="42.288104" lon="78.424734"><ele>3685</ele></trkpt>
+<trkpt lat="42.288358" lon="78.425007"><ele>3674</ele></trkpt>
+<trkpt lat="42.288612" lon="78.425233"><ele>3663</ele></trkpt>
+<trkpt lat="42.288866" lon="78.425383"><ele>3653</ele></trkpt>
+<trkpt lat="42.289120" lon="78.425501"><ele>3643</ele></trkpt>
+<trkpt lat="42.289374" lon="78.425614"><ele>3638</ele></trkpt>
+<trkpt lat="42.289624" lon="78.425699"><ele>3631</ele></trkpt>
+<trkpt lat="42.289854" lon="78.425764"><ele>3625</ele></trkpt>
+<trkpt lat="42.290048" lon="78.425850"><ele>3614</ele></trkpt>
+<trkpt lat="42.290219" lon="78.425962"><ele>3605</ele></trkpt>
+<trkpt lat="42.290390" lon="78.426080"><ele>3598</ele></trkpt>
+<trkpt lat="42.290560" lon="78.426231"><ele>3586</ele></trkpt>
+<trkpt lat="42.290731" lon="78.426461"><ele>3575</ele></trkpt>
+<trkpt lat="42.290925" lon="78.426767"><ele>3564</ele></trkpt>
+<trkpt lat="42.291156" lon="78.427105"><ele>3553</ele></trkpt>
+<trkpt lat="42.291406" lon="78.427448"><ele>3545</ele></trkpt>
+<trkpt lat="42.291659" lon="78.427792"><ele>3537</ele></trkpt>
+<trkpt lat="42.291913" lon="78.428135"><ele>3533</ele></trkpt>
+<trkpt lat="42.292163" lon="78.428478"><ele>3528</ele></trkpt>
+<trkpt lat="42.292390" lon="78.428822"><ele>3518</ele></trkpt>
+<trkpt lat="42.292555" lon="78.429157"><ele>3508</ele></trkpt>
+<trkpt lat="42.292632" lon="78.429446"><ele>3501</ele></trkpt>
+<trkpt lat="42.292628" lon="78.429627"><ele>3498</ele></trkpt>
 <trkpt lat="42.292580" lon="78.429700"><ele>3496</ele></trkpt>
 <trkpt lat="42.293050" lon="78.432900"><ele>3424</ele></trkpt>
 <trkpt lat="42.294170" lon="78.433740"><ele>3422</ele></trkpt>
 <trkpt lat="42.293740" lon="78.434420"><ele>3405</ele></trkpt>
 <trkpt lat="42.295480" lon="78.437020"><ele>3363</ele></trkpt>
+<trkpt lat="42.295589" lon="78.437198"><ele>3356</ele></trkpt>
+<trkpt lat="42.295756" lon="78.437442"><ele>3345</ele></trkpt>
+<trkpt lat="42.295977" lon="78.437742"><ele>3333</ele></trkpt>
+<trkpt lat="42.296203" lon="78.438016"><ele>3311</ele></trkpt>
+<trkpt lat="42.296393" lon="78.438188"><ele>3301</ele></trkpt>
+<trkpt lat="42.296540" lon="78.438241"><ele>3292</ele></trkpt>
+<trkpt lat="42.296651" lon="78.438199"><ele>3283</ele></trkpt>
+<trkpt lat="42.296739" lon="78.438091"><ele>3274</ele></trkpt>
+<trkpt lat="42.296826" lon="78.437973"><ele>3266</ele></trkpt>
+<trkpt lat="42.296937" lon="78.437866"><ele>3257</ele></trkpt>
+<trkpt lat="42.297084" lon="78.437748"><ele>3246</ele></trkpt>
+<trkpt lat="42.297274" lon="78.437635"><ele>3235</ele></trkpt>
+<trkpt lat="42.297500" lon="78.437560"><ele>3226</ele></trkpt>
+<trkpt lat="42.297727" lon="78.437528"><ele>3214</ele></trkpt>
+<trkpt lat="42.297918" lon="78.437553"><ele>3203</ele></trkpt>
+<trkpt lat="42.298072" lon="78.437624"><ele>3194</ele></trkpt>
+<trkpt lat="42.298206" lon="78.437671"><ele>3189</ele></trkpt>
 <trkpt lat="42.298330" lon="78.437660"><ele>3186</ele></trkpt>
 <trkpt lat="42.299290" lon="78.438480"><ele>3133</ele></trkpt>
 <trkpt lat="42.300630" lon="78.438441"><ele>3083</ele></trkpt>
@@ -490,9 +682,59 @@
 <trkpt lat="42.301890" lon="78.439340"><ele>3043</ele></trkpt>
 <trkpt lat="42.302020" lon="78.439680"><ele>3042</ele></trkpt>
 <trkpt lat="42.302560" lon="78.443030"><ele>3002</ele></trkpt>
+<trkpt lat="42.302602" lon="78.443113"><ele>3002</ele></trkpt>
+<trkpt lat="42.302696" lon="78.443301"><ele>2998</ele></trkpt>
+<trkpt lat="42.302864" lon="78.443592"><ele>2992</ele></trkpt>
+<trkpt lat="42.303091" lon="78.443928"><ele>2987</ele></trkpt>
+<trkpt lat="42.303341" lon="78.444271"><ele>2984</ele></trkpt>
+<trkpt lat="42.303595" lon="78.444614"><ele>2980</ele></trkpt>
+<trkpt lat="42.303849" lon="78.444958"><ele>2973</ele></trkpt>
+<trkpt lat="42.304103" lon="78.445301"><ele>2965</ele></trkpt>
+<trkpt lat="42.304353" lon="78.445644"><ele>2964</ele></trkpt>
+<trkpt lat="42.304579" lon="78.445988"><ele>2964</ele></trkpt>
+<trkpt lat="42.304749" lon="78.446331"><ele>2959</ele></trkpt>
+<trkpt lat="42.304864" lon="78.446674"><ele>2954</ele></trkpt>
+<trkpt lat="42.304979" lon="78.447018"><ele>2952</ele></trkpt>
+<trkpt lat="42.305150" lon="78.447361"><ele>2948</ele></trkpt>
+<trkpt lat="42.305376" lon="78.447704"><ele>2946</ele></trkpt>
+<trkpt lat="42.305626" lon="78.448048"><ele>2948</ele></trkpt>
+<trkpt lat="42.305880" lon="78.448391"><ele>2943</ele></trkpt>
+<trkpt lat="42.306134" lon="78.448734"><ele>2938</ele></trkpt>
+<trkpt lat="42.306388" lon="78.449078"><ele>2934</ele></trkpt>
+<trkpt lat="42.306642" lon="78.449421"><ele>2936</ele></trkpt>
+<trkpt lat="42.306896" lon="78.449759"><ele>2934</ele></trkpt>
+<trkpt lat="42.307149" lon="78.450070"><ele>2932</ele></trkpt>
+<trkpt lat="42.307403" lon="78.450333"><ele>2930</ele></trkpt>
+<trkpt lat="42.307657" lon="78.450569"><ele>2922</ele></trkpt>
+<trkpt lat="42.307911" lon="78.450832"><ele>2919</ele></trkpt>
+<trkpt lat="42.308165" lon="78.451143"><ele>2923</ele></trkpt>
+<trkpt lat="42.308419" lon="78.451481"><ele>2918</ele></trkpt>
+<trkpt lat="42.308673" lon="78.451824"><ele>2916</ele></trkpt>
+<trkpt lat="42.308927" lon="78.452168"><ele>2914</ele></trkpt>
+<trkpt lat="42.309181" lon="78.452511"><ele>2912</ele></trkpt>
+<trkpt lat="42.309435" lon="78.452854"><ele>2912</ele></trkpt>
+<trkpt lat="42.309688" lon="78.453197"><ele>2910</ele></trkpt>
+<trkpt lat="42.309942" lon="78.453541"><ele>2907</ele></trkpt>
+<trkpt lat="42.310196" lon="78.453884"><ele>2898</ele></trkpt>
+<trkpt lat="42.310450" lon="78.454227"><ele>2891</ele></trkpt>
+<trkpt lat="42.310699" lon="78.454567"><ele>2882</ele></trkpt>
+<trkpt lat="42.310920" lon="78.454888"><ele>2879</ele></trkpt>
+<trkpt lat="42.311073" lon="78.455162"><ele>2879</ele></trkpt>
 <trkpt lat="42.311160" lon="78.455390"><ele>2876</ele></trkpt>
 <trkpt lat="42.310920" lon="78.456330"><ele>2843</ele></trkpt>
 <trkpt lat="42.311550" lon="78.457250"><ele>2829</ele></trkpt>
+<trkpt lat="42.311421" lon="78.457442"><ele>2821</ele></trkpt>
+<trkpt lat="42.311310" lon="78.457695"><ele>2816</ele></trkpt>
+<trkpt lat="42.311241" lon="78.458008"><ele>2808</ele></trkpt>
+<trkpt lat="42.311220" lon="78.458347"><ele>2795</ele></trkpt>
+<trkpt lat="42.311244" lon="78.458691"><ele>2785</ele></trkpt>
+<trkpt lat="42.311331" lon="78.459034"><ele>2780</ele></trkpt>
+<trkpt lat="42.311493" lon="78.459377"><ele>2777</ele></trkpt>
+<trkpt lat="42.311692" lon="78.459721"><ele>2775</ele></trkpt>
+<trkpt lat="42.311858" lon="78.460064"><ele>2769</ele></trkpt>
+<trkpt lat="42.311971" lon="78.460400"><ele>2769</ele></trkpt>
+<trkpt lat="42.312068" lon="78.460695"><ele>2772</ele></trkpt>
+<trkpt lat="42.312186" lon="78.460891"><ele>2772</ele></trkpt>
 <trkpt lat="42.312320" lon="78.460990"><ele>2773</ele></trkpt>
 <trkpt lat="42.311723" lon="78.461005"><ele>2759</ele></trkpt>
 <trkpt lat="42.311550" lon="78.461010"><ele>2754</ele></trkpt>
@@ -503,6 +745,29 @@
 <trkpt lat="42.312016" lon="78.461486"><ele>2746</ele></trkpt>
 <trkpt lat="42.312300" lon="78.461610"><ele>2746</ele></trkpt>
 <trkpt lat="42.312486" lon="78.462255"><ele>2724</ele></trkpt>
+<trkpt lat="42.312571" lon="78.462339"><ele>2724</ele></trkpt>
+<trkpt lat="42.312676" lon="78.462527"><ele>2725</ele></trkpt>
+<trkpt lat="42.312795" lon="78.462818"><ele>2720</ele></trkpt>
+<trkpt lat="42.312902" lon="78.463154"><ele>2713</ele></trkpt>
+<trkpt lat="42.312989" lon="78.463497"><ele>2708</ele></trkpt>
+<trkpt lat="42.313072" lon="78.463840"><ele>2703</ele></trkpt>
+<trkpt lat="42.313160" lon="78.464178"><ele>2697</ele></trkpt>
+<trkpt lat="42.313243" lon="78.464490"><ele>2690</ele></trkpt>
+<trkpt lat="42.313330" lon="78.464752"><ele>2677</ele></trkpt>
+<trkpt lat="42.313441" lon="78.464988"><ele>2665</ele></trkpt>
+<trkpt lat="42.313588" lon="78.465251"><ele>2659</ele></trkpt>
+<trkpt lat="42.313774" lon="78.465562"><ele>2649</ele></trkpt>
+<trkpt lat="42.313977" lon="78.465900"><ele>2637</ele></trkpt>
+<trkpt lat="42.314139" lon="78.466244"><ele>2626</ele></trkpt>
+<trkpt lat="42.314227" lon="78.466587"><ele>2620</ele></trkpt>
+<trkpt lat="42.314254" lon="78.466930"><ele>2616</ele></trkpt>
+<trkpt lat="42.314258" lon="78.467274"><ele>2606</ele></trkpt>
+<trkpt lat="42.314258" lon="78.467617"><ele>2594</ele></trkpt>
+<trkpt lat="42.314262" lon="78.467960"><ele>2583</ele></trkpt>
+<trkpt lat="42.314286" lon="78.468304"><ele>2571</ele></trkpt>
+<trkpt lat="42.314346" lon="78.468641"><ele>2563</ele></trkpt>
+<trkpt lat="42.314425" lon="78.468940"><ele>2561</ele></trkpt>
+<trkpt lat="42.314483" lon="78.469150"><ele>2557</ele></trkpt>
 <trkpt lat="42.314510" lon="78.469271"><ele>2555</ele></trkpt>
 <trkpt lat="42.315348" lon="78.470320"><ele>2548</ele></trkpt>
 <trkpt lat="42.315544" lon="78.471066"><ele>2541</ele></trkpt>

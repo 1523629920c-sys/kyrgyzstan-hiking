@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿克苏树木园</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿克苏树木园</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.4713" lon="78.5314"><ele>1875</ele><name>托科伊路口 / Tokoy, Ak-Suu</name><desc>Токой, Ак-Суу；350 路小巴附近。去温泉村的路上有指向树木园的岔路牌。</desc><type>车站</type></wpt>
 <wpt lat="42.4709833" lon="78.5307879"><ele>1875</ele><name>住宿点 / lodging</name><desc>Ganbar Guest Houses；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.471242" lon="78.531159"><ele>1875</ele><name>过桥：阿拉善 / Arashan</name><desc>Арашан；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.471905" lon="78.5305336"><ele>1878</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="42.47165" lon="78.531102"><ele>1875</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4651762" lon="78.5297058"><ele>1911</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.4595" lon="78.5202"><ele>2028</ele><name>护林员小屋路口 / forester's hut junction</name><desc>домик лесника；离开主林道，往西南走小一点的路。位置按攻略描述标出。</desc><type>休息</type></wpt>
 <wpt lat="42.4444" lon="78.4762"><ele>2458</ele><name>山脊最高处 / ridge top</name><desc>гребень；午饭的好地方，能看到滑雪场和普尔热瓦尔斯基峰，但没有树荫。</desc><type>休息</type></wpt>

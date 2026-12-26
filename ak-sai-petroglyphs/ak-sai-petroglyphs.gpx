@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿克赛岩画</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿克赛岩画</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.1354" lon="76.8368"><ele>1834</ele><name>阿克赛村 / Ak-Sai village</name><desc>Ак-Сай；南岸公路上的村子，小巴会停。</desc><type>车站</type></wpt>
+<wpt lat="42.1346434" lon="76.8382309"><ele>1834</ele><name>别什巴拉小店 / Besh Bala shop</name><desc>Беш бала；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="42.1365014" lon="76.8312015"><ele>1843</ele><name>阿克赛小店 / Ak-Say shop</name><desc>Дукон Ак-сай；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="42.1581" lon="76.7678"><ele>2375</ele><name>阿克赛岩画 / Ak-Sai Petroglyphs</name><desc>петроглифы Ак-Сай；最大的一块刻着六字真言，旁边有苏联时期的刻字。</desc><type>休息</type></wpt>
 <trk><name>阿克赛岩画 / Ak-Sai Petroglyphs</name><trkseg>
 <trkpt lat="42.135495" lon="76.836262"><ele>1834</ele></trkpt>
