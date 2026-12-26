@@ -160,7 +160,7 @@
   };
   const 可亮 = 行 => 造("ul", { class: "给司机" }, 行.map(([中, 文, 英]) => 造("li", null, 造("button", { type: "button", 点: () => 亮字(中, 文, 英) }, 造("span", null, 中, 英 ? 造("small", { lang: "en" }, 英) : null), 造("i", { lang: "ru" }, 文)))));
   /* 电话号码做成能直接拨的链接 */
-  const 电话 = 文 => 文.split(/(\+996[\d ]{9,}\d|\b1(?:12|03)\b)/).map((x, i) => i % 2 ? 造("a", { href: "tel:" + x.replace(/ /g, "") }, x) : x);
+  const 电话 = 文 => 文.split(/(\+996[\d ]{9,}\d|\+86 10 12308|\b1(?:12|03)\b)/).map((x, i) => i % 2 ? 造("a", { href: "tel:" + x.replace(/ /g, "") }, x) : x);
   const 实 = D.实数 || {}, 天字 = N.按段 ? "段" : "天";
   const T = N.交通 || {}, 一日 = D.分天.length === 1, 倍 = D.往返 && 一日 ? 2 : 1;
   const 总里 = 一日 ? D.全长 * 倍 : D.分天.reduce((v, t) => v + (t.里 ?? Math.abs(t.止 - t.起)), 0);
@@ -192,6 +192,7 @@
   ];
   const 装 = N.装备 || {}, 装备 = 公.装备[装.类 || (一日 ? "一日" : "多日")];
   const 交通块 = [
+    window.网站版 ? 造("p", null, 造("a", { href: "../prepare" + (location.protocol === "file:" ? "/index.html" : "/") }, "签证、边境许可、现金和电话卡怎么办，看行前准备")) : null,
     R && R.去 ? [造("h3", null, R.去.题), 造("p", null, R.去.说明), 表(["方式", "时间", "价格（单程）", "说明"], R.去.表.map(q => [q[0], q[1], q[2], [q[3], 源(q[4])]])), R.去.提醒 ? 造("p", { class: "先看" }, R.去.提醒, 源(R.去.源)) : null] : null,
     T.去 ? [造("h3", null, T.去.题 || "到徒步起点"), 段(T.去.文, T.去.源)] : null,
     T.回 ? [造("h3", null, T.回.题 || "从终点回来"), 段(T.回.文, T.回.源)] : null,
@@ -204,7 +205,9 @@
     条目(N.概况),
     N.先看 ? 造("div", { class: "先看" }, 造("h3", null, `先知道这${"零一两三四五"[N.先看.length]}件事`), 造("ul", null, N.先看.map(t => 造("li", null, t)))) : null,
     D.示意 ? null : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地和水源，地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。")),
-    离线块);
+    离线块,
+    (D.直 || []).length ? 造("div", { class: "先看" }, 造("h3", null, "有几段轨迹只画了直线"), 造("p", null, "地图上断开的红线，是开放街图里只画了大概走向的地方，真实小路会弯，也可能要绕开陡坡。走到这里看路迹和地形，不要照着轨迹直走。点一下看位置："),
+      造("p", { class: "直段" }, D.直.map(([a, b]) => 造("button", { type: "button", 点: () => { 看天(-1); 图.选中(null); 图.看(a, b); if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); } }, `第 ${a.toFixed(1)}–${b.toFixed(1)} 公里`)))) : null);
   const 沿途 = 点 => 点.length ? 造("ul", { class: "途中" + (D.示意 ? " 无里" : "") }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, D.示意 ? null : 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))) : null;
   /* 开放街图里自动标出的营地、泉眼：平时收成一行，免得把行程拉得太长 */
   const 收起 = 点 => {

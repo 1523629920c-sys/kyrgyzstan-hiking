@@ -23,7 +23,7 @@
   const 地区序 = [...new Set(L.map(r => r.地))];
   const 列 = 造("div", { class: "路线表" }), 计 = 造("p", { class: "计", role: "status" });
   const 行 = new Map(L.map(r => [r, 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 造("span", { class: "外" }, 造("span", { lang: "ru" }, r.俄), " / ", 造("span", { lang: "en" }, r.英))),
-    造("span", { class: "路数" }, 概项(r).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, r.月 ? 造("span", null, r.月) : null, r.边境 ? 造("span", { class: "紧" }, "要边境许可") : null, r.警 ? 造("span", { class: "紧" }, r.警) : null, r.示意 ? 造("span", { class: "紧" }, "示意线") : null, 造("span", { class: "已存", hidden: true }, "已存到手机")))]));
+    造("span", { class: "路数" }, 概项(r).filter(t => t !== r.难).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("b", null, r.难), r.月 ? 造("span", null, r.月) : null, r.边境 ? 造("span", { class: "紧" }, "要边境许可") : null, r.警 ? 造("span", { class: "紧" }, r.警) : null, r.示意 ? 造("span", { class: "紧" }, "示意线") : null, 造("span", { class: "已存", hidden: true }, "已存到手机")))]));
   行.forEach((e, r) => { const 亮 = v => () => { 国.亮 = v; 图.画(); }; e.addEventListener("pointerenter", 亮(r)); e.addEventListener("pointerleave", 亮(null)); e.addEventListener("focus", 亮(r)); e.addEventListener("blur", 亮(null)); });
   const 净 = s => s.toLowerCase().replace(/[ёöüөңү]/g, c => ({ ё: "е", ö: "o", ü: "u", ө: "о", ң: "н", ү: "у" }[c])).replace(/[\s\-–—ь']/g, "").replace(/к[оуе]/g, "ко").replace(/k[oue]/g, "ko").replace(/ng/g, "n");      // 湖名 Көл、Куль、Kul、Köl 拼法不一，搜哪种都能找到
   L.forEach(r => { r.搜 = 净([r.名, r.俄, r.英, r.地, r.别 || ""].join("|")); });
@@ -62,7 +62,8 @@
 
   document.getElementById("正文").replaceChildren(
     造("header", null, 造("h1", null, "吉尔吉斯徒步"), 造("p", { class: "外名" }, 造("span", { lang: "ru" }, "Пешие маршруты Кыргызстана"), 造("span", { lang: "en" }, "Hiking routes of Kyrgyzstan")),
-      造("p", { class: "短句" }, `${L.length} 条路线，每条都有可拖动的地图、走法和交通。地名附俄语和英语，方便看路牌和问路。`), 造("p", { class: "提示" }, "地图上的数字是那一带的路线数，点一下放大，点红点看路线。")),
+      造("p", { class: "短句" }, `${L.length} 条路线，每条都有可拖动的地图、走法和交通。地名附俄语和英语，方便看路牌和问路。`), 造("p", { class: "提示" }, "地图上的数字是那一带的路线数，点一下放大，点红点看路线。"),
+      造("p", null, 造("a", { class: "钮", href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"))),
     造("div", { class: "筛选" }, 造("label", { class: "搜", for: "搜" }, 造("span", null, "找路线"), 搜框),
       组钮("天数", "天", ["当天", "2–4 天", "5 天以上"]), 组钮("难度", "难", 难序), 组钮("地区", "地", 地区序), 造("label", { class: "勾" }, 边框, "只看不用边境许可的")),
     计, 列,

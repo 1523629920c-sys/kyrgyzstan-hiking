@@ -77,6 +77,8 @@
         粗线: 分块(数据.等高线.filter(l => l[0] % 粗距 === 0).flatMap(l => 解(l[1])))
       };
       this.段路 = 数据.分天.map(t => { const p = new Path2D(); this.截(Math.min(t.起, t.止), Math.max(t.起, t.止)).forEach((q, i) => i ? p.lineTo(q[0], q[1]) : p.moveTo(q[0], q[1])); return p; });
+      /* 直：开放街图里只画了大概走向的长直线，地图上显示成断开的线 */
+      this.直路 = new Path2D(); (数据.直 || []).forEach(([a, b]) => this.截(a, b).forEach((q, i) => i ? this.直路.lineTo(q[0], q[1]) : this.直路.moveTo(q[0], q[1])));
       this.全路 = new Path2D(); 数据.主线.forEach((q, i) => i ? this.全路.lineTo(q[0], q[1]) : this.全路.moveTo(q[0], q[1]));
 
       this.面 = document.createElement("canvas"); this.面.className = "图面"; this.面.setAttribute("aria-hidden", "true");
@@ -367,6 +369,7 @@
         c.strokeStyle = "#fff"; c.lineWidth = 8.6 / k; c.stroke(this.段路[this.天]);
         c.strokeStyle = 线红; c.lineWidth = 5 / k; c.stroke(this.段路[this.天]);
       }
+      if (this.d.直 && this.d.直.length) { c.lineCap = "butt"; c.setLineDash([5 / k, 8 / k]); c.strokeStyle = "#fff"; c.lineWidth = 5.4 / k; c.stroke(this.直路); c.lineCap = "round"; }
     }
     画箭头(c) {
       if (this.d.往返 || this.d.示意) return;

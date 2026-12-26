@@ -148,6 +148,12 @@ ol.来源{padding-left:1.6em;font-size:14px;line-height:1.7} ol.来源 li{margin
 ol.来源 li:target{background:var(--湖浅)}
 .尾{margin-top:40px;font-size:13px;color:var(--淡墨)}
 
+.直段{display:flex;flex-wrap:wrap;gap:8px;margin:0} .直段 button{min-height:36px;padding:3px 12px;border:1px solid var(--棕);background:var(--纸);font-size:14px;cursor:pointer} .直段 button:hover{background:var(--湖浅)}
+.路注 b{color:var(--墨)}
+/* 行前准备：一栏文字，不带地图 */
+.单栏{max-width:760px;margin:0 auto;padding:0 20px 80px;background:var(--纸)} .单栏 .站头{margin:0 -20px;padding:12px 20px} .单栏 h2{margin-top:52px;font-size:26px} .单栏 ul{padding-left:1.2em} .单栏 li{margin:6px 0}
+@media (min-width:800px){ .单栏{padding:0 48px 80px} .单栏 .站头{margin:0 -48px;padding:12px 48px} }
+
 @media (max-width:959px){
   .版面{display:block}
   .图栏{position:static;height:auto;display:block}

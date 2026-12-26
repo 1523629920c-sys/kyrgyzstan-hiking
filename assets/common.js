@@ -1,7 +1,7 @@
 /* 全站共用内容：来源库、问路用语、装备、各地区怎么到。路线里用代号引用来源。 */
 window.公共内容 = {
-  求助: "112 救援（МЧС），103 急救，102 警察。在伊塞克湖州可以打旅游警察 +996 705 00 91 02，能说英语和俄语，也能用 WhatsApp。没信号时，找最近的牧民或蒙古包营地帮忙。",
-  求助源: ["fcdo"],
+  求助: "112 救援（МЧС），103 急救，102 警察。在伊塞克湖州可以打旅游警察 +996 705 00 91 02，能说英语和俄语，也能用 WhatsApp。中国公民还可以打使馆 +996 555 581 664，奥什一带打总领馆 +996 220 943 818，外交部热线 +86 10 12308。没信号时，找最近的牧民或蒙古包营地帮忙。",
+  求助源: ["fcdo", "kg-emb"],
   常用话: [
     ["请送我到这里（指着地名）", "Отвезите меня, пожалуйста, сюда.", "Please take me here."],
     ["这辆小巴去那里吗？", "Эта маршрутка идёт туда?", "Does this minibus go there?"],
@@ -397,6 +397,41 @@ Object.assign(window.公共内容.来源, {
   "Nomad's Land: Alamedin gorge",
   "https://nomadsland.travel/en/before-you-go/kyrgyzstan/sights/alamedin-gorge",
   "本地旅行社"
+ ],
+ "evisa": [
+  "e-VISA of the Kyrgyz Republic",
+  "https://www.evisa.e-gov.kg/get_information.php?lng=en",
+  "吉尔吉斯官方电子签证网站，2026 年 12 月 26 日选“China”查询"
+ ],
+ "kg-emb": [
+  "中国驻吉尔吉斯斯坦大使馆：重要通知",
+  "https://kg.china-embassy.gov.cn/lsqws/lsfw/",
+  "2026 年 12 月 14 日的安全提醒"
+ ],
+ "kg-emb7": [
+  "中国驻吉尔吉斯斯坦大使馆：持美国等 3 年以上有效签证免签入吉的提醒",
+  "https://kg.china-embassy.gov.cn/chn/lsqws/lsfw/202406/t20240614_11436438.htm",
+  "2024 年 6 月"
+ ],
+ "kg-over": [
+  "中国驻吉尔吉斯斯坦大使馆：领事提醒",
+  "https://kg.china-embassy.gov.cn/lsqws/lsfw/202606/t20260616_11946403.htm",
+  "签证逾期的罚费，2026 年 6 月"
+ ],
+ "vk-visa": [
+  "Visit Kyrgyzstan: Visa & E-Visa Guide 2026",
+  "https://www.visitkyrgyzstan.org/visa/",
+  "旅游网站，签证费和审核时间"
+ ],
+ "nbkr": [
+  "Банки Кыргызстана: курсы НБ КР на 25 декабря 2026",
+  "https://banks.kg/news/nbkr-exchange-rates-for-25-december-2026",
+  "吉尔吉斯国家银行汇率"
+ ],
+ "o-esim": [
+  "Kaktus.media: Связь О! для иностранцев",
+  "https://kaktus.media/doc/549742_sviaz_o_dlia_inostrancev:_esim_onlayn_ili_sim_karta_po_pasporty_luboy_strany.html",
+  "运营商 O! 的推广文章，2026 年 7 月"
  ],
  "jyrgalan": [
   "Destination Jyrgalan",
