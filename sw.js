@@ -1,6 +1,6 @@
 /* 离线缓存。文件名后面带版本号（?v=）的，内容不会变：手机里有就直接用。网页本身先拿最新的，4 秒没回应或断网才用存下来的。
    共用文件随版本更新；打开过的路线和全国地图块存在 kghike-routes 里 */
-const 库 = "kghike-1de12c3ac8", 线库 = "kghike-routes", 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=7aa3a53f", "assets/kg.js?v=68d2c7b3", "assets/page.js?v=66cd50f6", "assets/common.js?v=4ce9625e", "assets/style.css?v=16a1b979", "assets/home.js?v=0ddd1d46", "assets/routes.js?v=ddaa594d", "assets/country.js?v=0dd9bea0", "assets/kg/base.webp?v=ecef66e7"], 共用 = new Set(文件.map(f => new URL(f, self.registration.scope).href));
+const 库 = "kghike-a00db9ce19", 线库 = "kghike-routes", 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=7aa3a53f", "assets/kg.js?v=68d2c7b3", "assets/page.js?v=66cd50f6", "assets/common.js?v=4ce9625e", "assets/style.css?v=16a1b979", "assets/home.js?v=0ddd1d46", "assets/routes.js?v=af8483e7", "assets/country.js?v=0dd9bea0", "assets/kg/base.webp?v=ecef66e7"], 共用 = new Set(文件.map(f => new URL(f, self.registration.scope).href));
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(库).then(c => c.addAll(文件.map(f => new Request(f, { cache: "reload" }))))); });
 /* 同一网址下还有别的项目，只清理自己的旧缓存 */
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("kghike-") && n !== 库 && n !== 线库).map(n => caches.delete(n)))).then(() => self.clients.claim())));
