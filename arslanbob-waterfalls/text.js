@@ -45,7 +45,7 @@ window.路线内容 = {
   "去": {
    "题": "到阿尔斯兰博布（Арстанбап）",
    "文": [
-    "先到贾拉拉巴德（Жалал-Абад）或奥什，坐车到公路边的巴扎尔科尔贡（Базар-Коргон），再换小巴或拼车进山，约 1 小时、60 索姆。村里白天常有车。"
+    "先到马纳斯（Манас，旧名贾拉拉巴德）或奥什，坐车到公路边的巴扎尔科尔贡（Базар-Коргон），再换小巴或拼车进山，约 1 小时、60 索姆。村里白天常有车。"
    ],
    "源": [
     "jon-arsl",
@@ -64,9 +64,9 @@ window.路线内容 = {
     "Bazar-Korgon"
    ],
    [
-    "贾拉拉巴德",
-    "Жалал-Абад",
-    "Jalal-Abad"
+    "马纳斯（旧名贾拉拉巴德）",
+    "Манас (Жалал-Абад)",
+    "Manas (Jalal-Abad)"
    ]
   ]
  },
@@ -136,3 +136,4 @@ window.路线内容 = {
   ]
  ]
 };
+window.奥什线路 = {"荐":"坐 13:30–14:00 的直达小巴，约 4 小时，住一晚，第二天走一整天，第三天早上回奥什。","费":"每人来回约 740 索姆（直达小巴 370 索姆，2025 年）。","提醒":["步道起点和终点都在村中心，下车走过去就到。"],"去":[{"干":"奥什–阿尔斯兰博布直达","注":"下午六点左右到村里，当晚住民宿。"}],"回":[{"干":"奥什–阿尔斯兰博布直达","反":1,"注":"走完当天住村里，第二天早上坐车。"}],"备":[{"题":"早上出发，分段坐车","步":[{"干":"奥什–马纳斯"},{"从":"马纳斯","到":"巴扎尔科尔贡","从点":[40.9298,73.0012],"到点":[41.0364,72.7375],"车":"小巴","时":"不到 1 小时","价":"约 50 索姆（2023 年）","文":"坐去巴扎尔科尔贡（Базар-Коргон）或经过那里的车，在那里换车。","源":["cv-trip"],"里":30,"估":0.48,"铺":30.3,"土":0.1,"线":"uayxFs`q|LpMI?tg@{AlwAfFjXbAhBjTt`AvM|fAzQbf@ph@tv@sO`TmEdKcNn|@wGxQaGbZoAvB?jDwYd`Ba@rFd@tS}BpZp@hk@tArWm@pI{EjWcZ~l@qJtYsFxEkStFsMhJ{hAzlAuXtg@y]jjBaF~HcYfY{InDqFJub@yH}H_AyGHy_@pJy~@bZaAfJA|JpA`_AaAjIuRrUkX~PmKzUmLl\\gEhC{QlDoPjPk_@dl@uJvJyQnWmHvOqNhL}CvHmErVuR~\\yClP_LtGmDxEpAfJwS|Kr@zE"},{"从":"巴扎尔科尔贡","到":"阿尔斯兰博布","从点":[41.0364,72.7375],"到点":[41.3372,72.9287],"车":"小巴","时":"约 1–2 小时","价":"约 80 索姆（2023 年）","文":"去阿尔斯兰博布的小巴和拼车白天常有，坐满就走。早上 7 点从奥什出发，中午就能到村里。","源":["cv-trip","jon-arsl"],"里":50,"估":0.92,"铺":49.7,"土":0.2,"线":"oxmyFsq}zLs@{EcKhFqKaI_XwLgFfJuJ}A}n@Sk~Av@mX^eJdAaGa@gL_]aiAaqE?yA|CiF[uDmm@y]}TeKqCmLyHyRqDeF_Pyl@gBeOaGeZkIyt@k@aTcDiMq@{HiImRiIyJcKkVuDaEk@oFcGoUuF_d@mNet@_Sgm@eOyRsNiLsKyTqZmh@mVqX}QiGmL_Hkd@g]kMuCsSqAsYkM{h@a`@gOqL}_@ma@aeBauB{m@_b@mWs[{^qTwFuKmNcKeCiIsCqD{BcA_Kl@oRuHsj@sh@}k@m{@oEgTaYmd@kJ_V{Z{o@qAeEGwEnFgK`EuQyEwo@gN}s@yPu[oJcMsBYuBvAuL|Qe@bAWxHmFhPqOhK{s@xRsQfJcQrJ}YnWkGxDot@nCaZaE_ILsH{B_GWi[rO{Gi@uFzAaGxD_AvAmBnJiFzEgA|CuFdZ]rWyDnLiDnEiK`CiRhRgEhSiRbj@kCdLlAdScAlQoRt]{CzBwEdWcQvOm^ng@uMxM"}]},{"题":"回程错过 6:50 的直达小巴","源":["cv-trip","jon-arsl"],"文":["从村里坐小巴到巴扎尔科尔贡，换车到马纳斯，再从马纳斯新汽车站坐小巴回奥什，约 4–5 小时。"]}],"总":{"去":{"里":179,"估":2.8,"土":0.4},"回":{"里":179,"估":2.8,"土":0.4}}};

@@ -45,7 +45,7 @@ window.路线内容 = {
   "去": {
    "题": "到阿尔克特村（Аркыт）",
    "文": [
-    "比什凯克和奥什每天各有一班小巴直达阿尔克特。从贾拉拉巴德也可以拼车，约 800 索姆、5 小时，早上 7:30 前到车站。",
+    "比什凯克和奥什每天各有一班小巴直达阿尔克特。从马纳斯（Манас，旧名贾拉拉巴德）也可以拼车，约 800 索姆、5 小时，早上 7:30 前到车站。",
     "村口就是保护区大门。旺季有小巴从大门开到湖边，来回整车 3,000 索姆，坐满约每人 250 索姆，上车前问清回程时间。"
    ],
    "源": [
@@ -66,9 +66,9 @@ window.路线内容 = {
     "Sary-Chelek Lake"
    ],
    [
-    "贾拉拉巴德",
-    "Жалал-Абад",
-    "Jalal-Abad"
+    "马纳斯（旧名贾拉拉巴德）",
+    "Манас (Жалал-Абад)",
+    "Manas (Jalal-Abad)"
    ]
   ]
  },
@@ -131,3 +131,4 @@ window.路线内容 = {
   ]
  ]
 };
+window.奥什线路 = {"荐":"坐早上 7:30 左右的直达小巴，约 7 小时到阿尔克特，住一晚，第二天坐车到湖边走半天，第三天早上 6:00 坐小巴回奥什。","季":"5 月到 10 月去。冬天还有没有车进湖，没查到。","费":"每人来回约 1,450 索姆（直达小巴两次约 1,200，加进湖约 250）。","提醒":["进保护区要买门票，外国人 400 索姆，收据留好。","回程小巴只有一班，前一晚一定要跟司机说好。"],"去":[{"干":"奥什–阿尔克特直达","注":"下午到村里，当晚住民宿。"},{"从":"阿尔克特","到":"萨雷切列克湖","从点":[41.8036,71.9584],"到点":[41.87303,71.97701],"车":"拼车","时":"约 30–40 分钟","价":"每人约 250 索姆来回，包整车约 3,000 索姆","文":"旺季有小巴从阿尔克特的保护区大门开到湖边，来回整车约 3,000 索姆，坐满每人约 250 索姆。人少时跟停在门口的司机讲价，或搭游客的车。约 15 公里土路。上车前说好回来的时间。","源":["ah-sary","jon-sary"],"里":15.2,"估":0.55,"铺":0.0,"土":15.2,"线":"ixc~FikevL_@jCaFoAmPCqR}A_IqD{C?{Fj@qElCcNfCiEtEcGtBuCc@cHqHqJeB{TnEq`@_EkGD_A^iIlNwJ~EgBtEeP`RaJjCwL~@{HeAiM~DkFfEwJfSgEjFiEjCqBtDgDp@mAuAAuBx@o@jBTbCwG_DcCgAgEdMaFnBaH}ClDcD\\sBmB_Fn@sJcA[fAx@bKY|@yFaQaAaJr@iArHtB|AuArBn@`DqA`DcHgCgFpCgCn@{Cp@kWhKSsBgCoFQ_@u@rDsAlBaH~CqFPyBoB{AqGDwFcJ_HoC{EqL~AmJw@oENgB~B_GfGeGPwAqG`CZiHuDmD{AkGKnF}@pAiVj@}LpCsTmHmF|ByBi@m@cB@wH}CoHoEaBoH~CV`E","离终":150}],"回":[{"从":"萨雷切列克湖","到":"阿尔克特","从点":[41.87303,71.97701],"到点":[41.8036,71.9584],"车":"拼车","时":"约 30–40 分钟","价":"一般已含在来回价里","文":"坐约好的车回村。下午五点以后湖边车就少了。","源":["ah-sary","jon-sary"],"里":15.2,"估":0.55,"铺":0.0,"土":15.2,"线":"omq~FqiivLWaEnH_DnE`B|CnHAvHl@bBxBh@lF}BrTlH|LqChVk@|@qAJoFzAjGtDlD[hHpGaCQvAgGdG_C~FOfBv@nE_BlJzEpL~GnCvFbJpGEnBzAQxB_DpFmB`HsDrA^t@nFPrBfCiKRq@jWo@zCqCfCfCfFaDbHaDpAsBo@}AtAsHuBs@hA`A`JxF`QX}@y@cKZgArJbA~Eo@rBlBbD]|CmDoB`HeM`FfAfE~CbCcCvGkBUy@n@@tBlAtAfDq@pBuDhEkCfEkFvJgSjFgEhM_EzHdAvL_A`JkCdPaRfBuEvJ_FhImN~@_@jGEp`@~DzToEpJdBbHpHtCb@bGuBhEuEbNgCpEmCzFk@zC?~HpDpR|AlPB`FnA^kC","离起":150},{"干":"奥什–阿尔克特直达","反":1}],"备":[{"题":"从马纳斯换车","源":["cv-trip","jon-arsl"],"文":["马纳斯汽车站 2023 年每天 10:00 有一班小巴到阿尔克特，约 4–5 小时、350 索姆；也有拼车，约 800 索姆。先从奥什坐 7:00 的小巴到马纳斯，正好接上。"]}],"总":{"去":{"里":313.2,"估":5.4,"土":38.5},"回":{"里":313.2,"估":5.4,"土":38.5}}};
