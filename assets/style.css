@@ -168,6 +168,19 @@ ol.来源{padding-left:1.6em;font-size:14px;line-height:1.7} ol.来源 li{margin
 ol.来源 li:target{background:var(--湖浅)}
 .尾{margin-top:40px;font-size:13px;color:var(--淡墨)}
 
+/* 从奥什来回：一步一张卡片 */
+.先看 p:last-child,.季 p:last-child{margin-bottom:0} .季 details{margin-top:4px} .季 summary{font-weight:600;cursor:pointer} .季 details p{margin:6px 0 0}
+.车程{margin:12px 0 0;padding:0;list-style:none} .车程>li{position:relative;padding:0 0 22px 44px} .车程>li::before{content:"";position:absolute;left:14px;top:4px;bottom:-4px;width:4px;background:#6a2c91} .车程>li:last-child::before{bottom:18px}
+#回到奥什+.车程>li::before{background:#e08a00} .车程>li.飞::before,.车程>li.步::before{background:repeating-linear-gradient(180deg,#6a2c91 0 9px,transparent 9px 16px)} #回到奥什+.车程>li.飞::before,#回到奥什+.车程>li.步::before{background:repeating-linear-gradient(180deg,#e08a00 0 9px,transparent 9px 16px)}
+.步头 .序{position:absolute;left:0;top:0;width:32px;height:32px;border:3px solid #6a2c91;border-radius:50%;background:var(--纸);font-weight:700;line-height:26px;text-align:center} #回到奥什+.车程 .序{border-color:#e08a00}
+.车程 h4{margin:0 0 6px;font:700 18px/1.5 var(--宋);padding-top:2px} .车程 h4 span{display:inline-block} .车程 h4 small{display:block;font:400 13px/1.5 var(--黑);color:var(--淡墨);overflow-wrap:anywhere}
+.步数{display:flex;flex-wrap:wrap;gap:2px 14px;margin:0 0 6px} .步数 span{font-weight:600} .车程 p{margin-bottom:8px} .车程 .提示{margin-bottom:8px} .车程 .钮{min-height:40px;padding:5px 14px;font-size:14px}
+.式们{margin:4px 0 10px;padding:0;list-style:none;border-bottom:1px solid var(--线)} .式们 li{padding:9px 0;border-top:1px solid var(--线)} .式们 .步数,.式们 p{margin:0}
+.荐{display:inline-block;margin-left:8px;padding:0 7px;background:#2c5f3f;color:#fff;font:600 12px/20px var(--黑);vertical-align:2px}
+.备{border-top:1px solid var(--线)} .备>summary{padding:12px 0;font-weight:600;cursor:pointer} .备+:not(.备){margin-top:18px} .备>p:last-child{margin-bottom:14px} .文栏 .备:last-child{border-bottom:1px solid var(--线)}
+.车例 i{display:inline-block;width:26px;height:4px;margin-right:6px;vertical-align:middle;background:#6a2c91!important} .车例 i.回{background:#e08a00!important} .车例 i.叠{height:7px;background:linear-gradient(#e08a00 0 2px,#6a2c91 2px 5px,#e08a00 5px)!important} .车例 i.虚{background:repeating-linear-gradient(90deg,#6a2c91 0 6px,transparent 6px 10px)!important}
+.地卡 span.车例{display:inline-block;margin-right:14px} .标样.样行车{height:7px;background:linear-gradient(#e08a00 0 2px,#6a2c91 2px 5px,#e08a00 5px)}
+
 .直段{display:flex;flex-wrap:wrap;gap:8px;margin:0} .直段 button{min-height:36px;padding:3px 12px;border:1px solid var(--棕);background:var(--纸);font-size:14px;cursor:pointer} .直段 button:hover{background:var(--湖浅)}
 .路注 b{color:var(--墨)}
 /* 行前准备：一栏文字，不带地图 */

@@ -36,6 +36,17 @@
   const 顺 = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
   const 公里处 = v => typeof v === "string" ? D.地点.find(p => p.名 === v).公里 : v === null ? D.全长 : v;
 
+  /* ---------- 从奥什来回：把公共干线和这条路线自己的步骤拼起来。没有数据的路线，奥 是空的 ---------- */
+  const 共 = window.奥什干线 || { 干: {}, 牌: {} }, 奥 = window.奥什线路 || null;
+  const 解折 = 文 => { const 出 = []; let i = 0, a = 0, o = 0; const 取 = () => { let 移 = 0, v = 0, b; do { b = 文.charCodeAt(i++) - 63; v |= (b & 31) << 移; 移 += 5; } while (b >= 32); return v & 1 ? ~(v >> 1) : v >> 1; }; while (i < 文.length) { a += 取(); o += 取(); 出.push([a / 1e5, o / 1e5]); } return 出; };
+  const 弧 = ([a, b], [c, d]) => Array.from({ length: 33 }, (_, i) => { const t = i / 32, 鼓 = 4 * t * (1 - t) * .12, k = Math.cos((a + c) / 2 * Math.PI / 180); return [a + (c - a) * t + (d - b) * k * 鼓, b + (d - b) * t - (c - a) / k * 鼓]; });
+  function 展步(q, 向) {
+    const g = q.干 ? 共.干[q.干] : q, 反 = !!q.反, s = { ...g, 向, 反, 干: q.干, 注: q.注, 式: g.式 || [[q.车, q.时, q.价, q.文, q.源]] };
+    if (反) Object.assign(s, { 从: g.到, 到: g.从, 从点: g.到点, 到点: g.从点, 离起: g.离终, 离终: g.离起, 经: (g.经 || []).slice().reverse() });
+    const 点 = g.飞 ? 弧(g.从点, g.到点) : 解折(g.线); s.段 = { 点: 反 ? 点.reverse() : 点, 向, 虚: g.飞 || g.步 }; return s;
+  }
+  const 车去 = 奥 ? 奥.去.map(q => 展步(q, "去")) : [], 车回 = 奥 ? 奥.回.map(q => 展步(q, "回")) : [], 车程 = 车去.concat(车回);
+
   /* ---------- 地图 ---------- */
   const 盒 = $("图盒");
   const 地卡 = 造("div", { class: "地卡", hidden: true, role: "status" });
@@ -56,7 +67,19 @@
       剖.指(p.公里, true);
     }
   });
-  盒.append(地卡); 图.装钮(() => { 看天(-1); 图.选中(null); 图.看全程(); }, async () => { 图.选中(null); if (!图.国) 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); 图.看全国(); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); } });
+  if (奥) 图.设行车(车程.map(s => s.段), [{ 名: "奥什", 点: [40.5173, 72.805] }, ...车程.flatMap(s => [{ 名: s.从, 点: s.从点 }, { 名: s.到, 点: s.到点 }]).filter((p, i, 全) => p.点 !== 车去[车去.length - 1].到点 && 全.findIndex(q => q.名 === p.名) === i)]);
+  盒.append(地卡); 图.装钮(() => { 看天(-1); 图.选中(null); 图.看全程(); }, async () => { 图.选中(null); if (!图.国) 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); 图.看全国(); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); } }, 奥 ? () => 看车(null) : null);
+  /* 在地图上看奥什来回的车路：s 是一步，null 是全程 */
+  async function 看车(s) {
+    if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(null); if (现天 >= 0) 看天(-1);
+    if (图.关层.has("行车")) [...盒.querySelectorAll(".层框 button")].find(b => b.querySelector(".样行车")).click();      /* 图层里关掉了，先打开 */
+    if (!图.国) { 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); return; } }
+    图.看车(s ? [s.段] : null); 地卡.hidden = false;
+    const 例 = (类, 字) => 造("span", { class: "车例" }, 造("i", { class: 类 }), 字);
+    地卡.replaceChildren(造("strong", null, s ? `${s.从} → ${s.到}` : "奥什到步道，来回的车路"),
+      ...(s ? [造("span", { class: "数" }, [s.式[0][0], 里字(s), s.式[0][1]].filter(Boolean).join("，"))] : [例("去", "从奥什去"), 例("回", "回奥什"), 例("叠", "去和回走同一条路"), 车程.some(q => q.段.虚) ? 例("虚", "飞机或步行") : ""]),
+      造("button", { type: "button", "aria-label": "关闭", 点: () => 图.选中(null) }, "×"));
+  }
 
   /* 全国底图和其他路线：页面先显示完，再悄悄下载；点“全国”时马上下载 */
   const 引入 = u => new Promise((好, 坏) => { const e = document.createElement("script"); e.src = u; e.onload = 好; e.onerror = () => { e.remove(); 坏(new Error(u)); }; document.head.append(e); });
@@ -257,12 +280,51 @@
     ["没做到的", "没有实地走过。桥、营地、班车和价格每年都可能变，出发前请在当地再问一次。"]
   ];
   const 装 = N.装备 || {}, 装备 = 公.装备[装.类 || (一日 ? "一日" : "多日")];
+  /* ---------- 奥什往返 ---------- */
+  function 时字(h) { const m = Math.max(5, Math.round(h * 60 / 5) * 5); return m < 60 ? `${m} 分钟` : `${Math.floor(m / 60)} 小时${m % 60 ? ` ${m % 60} 分` : ""}`; }
+  const 米字 = m => m < 1000 ? `${m} 米` : `${(m / 1000).toFixed(1)} 公里`;
+  function 里字(s) { return `${s.飞 || s.直 ? "直线" : ""}约 ${s.里} 公里`; }
+  const 外名 = 名 => (共.牌[名] || [])[0];
+  let 说过马纳斯 = false;
+  function 步卡(s, i) {
+    const 多 = s.式.length > 1, [车, 时, 价, 文, 源们] = s.式[0], 俄 = [s.从, s.到].map(外名);
+    const 马 = !说过马纳斯 && [s.从, s.到].some(n => n.startsWith("马纳斯")); if (马) 说过马纳斯 = true;
+    const 路面 = s.飞 || s.步 ? "" : [s.土 < 1 ? "全程铺装路" : s.铺 < 1 ? "全程土路或砂石路" : `铺装路 ${Math.round(s.铺)} 公里，土路或砂石路 ${s.土 < 10 ? s.土 : Math.round(s.土)} 公里`, `不停车约 ${时字(s.估)}`, (s.经 || []).length ? "经过" + s.经.join("、") : ""].filter(Boolean).join("；");
+    return 造("li", { class: s.飞 ? "飞" : s.步 ? "步" : null },
+      造("div", { class: "步头" }, 造("span", { class: "序", "aria-hidden": "true" }, i + 1), 造("h4", null, 造("span", null, s.从 + " →"), " ", 造("span", null, s.到), 俄[0] && 俄[1] ? 造("small", { lang: "ru" }, 俄.join(" → ")) : null)),
+      造("p", { class: "步数" }, [多 ? null : 造("b", null, 车), 造("span", null, 里字(s)), 多 || !时 ? null : 造("span", null, 时), 多 || !价 ? null : 造("span", null, 价)]),
+      多 ? 造("ul", { class: "式们" }, s.式.map((q, j) => 造("li", null, 造("div", { class: "步数" }, 造("b", null, q[0], j ? null : 造("em", { class: "荐" }, "推荐")), q[1] ? 造("span", null, q[1]) : null, 造("span", null, q[2], s.反 ? 源(q[4]) : null)), s.反 ? null : 造("p", null, q[3], 源(q[4]))))) : s.反 ? null : 文 ? 造("p", null, 文, 源(源们)) : null,
+      s.反 ? 造("p", null, s.返 || "回程的发车时间没有查到，请住处提前一天帮忙问好。", 多 ? null : 源(源们)) : null,
+      s.注 ? 造("p", { class: "住" }, s.注) : null,
+      s.离起 ? 造("p", null, `先走约 ${米字(s.离起)}到车路。`) : null, s.离终 ? 造("p", null, `车路只到附近，最后约 ${米字(s.离终)}要步行。`) : null,
+      马 ? 造("p", { class: "提示" }, "马纳斯（Манас）就是原来的贾拉拉巴德（Жалал-Абад），2025 年 9 月改名。别和比什凯克的玛纳斯机场弄混。") : null,
+      路面 ? 造("p", { class: "提示" }, 路面 + "。") : null,
+      造("button", { class: "钮", type: "button", 点: () => 看车(s) }, "在地图上看这一段"));
+  }
+  const 车列 = 步 => 造("ol", { class: "车程" }, 步.map(步卡));
+  function 奥什块() {
+    if (!奥) return null;
+    const 路季 = [...new Set(车程.map(s => s.季).filter(Boolean))].filter(t => !(奥.季 || "").includes(t)), 总字 = t => [t.里 ? `坐车约 ${Math.round(t.里)} 公里` + (t.土 >= 1 ? `，其中土路或砂石路约 ${Math.round(t.土)} 公里` : "") + `。不停车约 ${时字(t.估)}，等车和换车另算` : "", t.飞 ? `飞机约 ${t.飞} 公里（直线）` : "", t.步 ? `步行约 ${t.步} 公里` : ""].filter(Boolean).join("；") + "。";
+    return [
+      奥.季 || 路季.length ? 造("div", { class: "警告 季" }, 造("h3", null, "先看季节"), 奥.季 ? 造("p", null, 奥.季) : null, 奥.季 ? 路季.map(t => 造("details", null, 造("summary", null, "新路哪天开、哪天关"), 造("p", null, t))) : 路季.map(t => 造("p", null, t))) : null,
+      造("div", { class: "先看" }, 造("h3", null, "推荐走法"), 造("p", null, 奥.荐)),
+      条目([["去程", 总字(奥.总.去)], ["回程", 总字(奥.总.回)], ...(奥.费 ? [["大约花费", 奥.费]] : [])]),
+      造("p", null, 造("button", { class: "钮 主 看车", type: "button", 点: () => 看车(null) }, "在地图上看全程交通")),
+      造("h3", { id: "从奥什出发" }, "从奥什出发"), 车列(车去),
+      造("h3", { id: "回到奥什" }, "回到奥什"), 车列(车回),
+      (奥.备 || []).length ? [造("h3", null, "其他走法"), 奥.备.map(x => 造("details", { class: "备" }, 造("summary", null, x.题), x.步 ? 车列(x.步.map(q => 展步(q, "去"))) : null, x.文 ? 段(x.文, x.源) : x.源 ? 造("p", null, "以上参考", 源(x.源)) : null))] : null,
+      (奥.提醒 || []).length ? 造("div", { class: "先看" }, 造("h3", null, "路上要注意"), 造("ul", null, 奥.提醒.map(t => 造("li", null, t)))) : null];
+  }
+  /* 司机牌：干线上的车站和地名排前面，和原来的合在一起 */
+  const 牌们 = (() => { const 全 = 车程.flatMap(s => [s.从, ...(s.经 || []), s.到]).filter(外名).map(名 => [名, ...共.牌[名]]).concat(T.地名 || []), 有 = new Set(); return 全.filter(([中, 俄]) => !有.has(中) && !有.has(俄) && 有.add(中) && 有.add(俄)); })();
+  const 地区表 = R && R.去 ? [造("h3", null, R.去.题), 造("p", null, R.去.说明), 表(["方式", "时间", "价格（单程）", "说明"], R.去.表.map(q => [q[0], q[1], q[2], [q[3], 源(q[4])]])), R.去.提醒 ? 造("p", { class: "先看" }, R.去.提醒, 源(R.去.源)) : null] : null;
   const 交通块 = [
     window.网站版 ? 造("p", null, 造("a", { href: "../prepare" + (location.protocol === "file:" ? "/index.html" : "/") }, "签证、边境许可、现金和电话卡怎么办，看行前准备")) : null,
-    R && R.去 ? [造("h3", null, R.去.题), 造("p", null, R.去.说明), 表(["方式", "时间", "价格（单程）", "说明"], R.去.表.map(q => [q[0], q[1], q[2], [q[3], 源(q[4])]])), R.去.提醒 ? 造("p", { class: "先看" }, R.去.提醒, 源(R.去.源)) : null] : null,
+    奥 ? 奥什块() : 地区表,
     T.去 ? [造("h3", null, T.去.题 || "到徒步起点"), 段(T.去.文, T.去.源)] : null,
     T.回 ? [造("h3", null, T.回.题 || "从终点回来"), 段(T.回.文, T.回.源)] : null,
-    T.地名 ? [造("h3", null, "给司机看"), 造("p", null, "点一下放大成整屏，直接把手机递给司机。"), 可亮(T.地名)] : null];
+    牌们.length ? [造("h3", null, "给司机看"), 造("p", null, "点一下放大成整屏，直接把手机递给司机。"), 收长(牌们, 10, 可亮, "个地名")] : null,
+    奥 && 地区表 ? 造("details", { class: "备" }, 造("summary", null, "从比什凯克或其他城市来"), 地区表) : null];
 
   /* 清单太长时，后面的收起来 */
   function 收长(项, 限, 包, 位 = "处") { return 项.length <= 限 + 2 ? 包(项) : [包(项.slice(0, 限)), 造("details", { class: "还有" }, 造("summary", null, `还有 ${项.length - 限} ${位}，点开看全部`), 包(项.slice(限)))]; }

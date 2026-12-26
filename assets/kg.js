@@ -167,7 +167,7 @@
       if (this.本位) 写(this.本.名, ...this.本位, { ...式.点, 体: 式.点.体.replace("600", "700"), 距: 19 }, this.本.俄);
       const 里 = (x, y) => { if (!详) return false; const a = x * this.s + this.ox, b = y * this.s + this.oy; return a > 0 && b > 0 && a < 图.d.宽 && b < 图.d.高; };
       const 出 = ([中, x, y, 类, 级, 原, 高]) => {
-        if (级 > 限 || 里(x, y)) return; const [a, b] = this.屏(x, y); if (a < 0 || b < 0 || a > 图.w || b > 图.h) return;
+        if (级 > 限 || 里(x, y) || 图.车点?.some(q => q[2] === 中)) return; const [a, b] = this.屏(x, y); if (a < 0 || b < 0 || a > 图.w || b > 图.h) return;
         if (类 === "峰") 式.画峰(中, a, b, 高, 原); else if (类 === "口") 写(中, a, b, 式.口, 原); else 写(中, a, b, 类 === "水" ? 式.水 : 类 === "城" ? 式.城 : 类 === "国" ? 式.国 : 式.村, 原);
       };
       const 城 = q => q[3] === "城", C = this.C, 格了 = (x, y) => g >= 1.1 && this.格.get(Math.floor(x / 格边) + "_" + Math.floor(y / 格边))?.数;

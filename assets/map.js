@@ -28,10 +28,13 @@
   };
   /* 图层开关：[键, 名字, 图标类别, 哪些类别归它管] */
   const 图层 = [["营地", "露营地（图上标注）", "营地", ["营地"]], ["扎营", "平地（推算，可扎营）", "扎营", ["扎营"]], ["取水", "取水点和山泉", "取水", ["取水", "水源"]], ["过河", "过河处和桥", "过河", ["过河", "桥"]],
-    ["补给", "小店、餐馆、歇脚点", "补给", ["补给", "休息"]], ["公里", "沿路公里数", "", []], ["线名", "河和小路的名字", "", []]];
+    ["补给", "小店、餐馆、歇脚点", "补给", ["补给", "休息"]], ["公里", "沿路公里数", "", []], ["行车", "从奥什来回的车路", "", []], ["线名", "河和小路的名字", "", []]];
   const 层归 = {}; for (const [键, , , 类们] of 图层) for (const v of 类们) 层归[v] = 键;
   /* 缩得很小时，这些点画成小圆点，点得到，但不挤 */
   const 点色 = { 营地: "#2c5f3f", 扎营: "#fff", 取水: "#1f8fb0", 水源: "#0b6f86", 过河: "#b4560a", 桥: 墨, 补给: "#7a4a1c", 休息: "#7a4a1c" };
+
+  /* 从奥什来回的行车线：去是紫色，回是橙色。走同一条路时叠在一起，紫在中间、橙在两边 */
+  const 车色 = { 去: "#6a2c91", 回: "#e08a00" };
 
   function 解线(o, u) {
     const n = o.length >> 1, p = new Float32Array(o.length);
@@ -139,7 +142,7 @@
       this.原小 = this.小;                                        /* 小于它的六成，就换成全国底图来画 */
       if (this.国) { const f = this.国.国框, s = this.国.s; this.让 = 窄屏.matches ? 0 : 64;   /* 宽屏的按钮竖在右边，全国图往左让一点 */ this.国小 = Math.min((w - 56 - this.让) / (f[2] - f[0]), (h - 60) / (f[3] - f[1])) / s; this.小 = Math.min(this.小, this.国小 * .9); }
       if (!this.初) { this.初 = true; this.看全程(false); }
-      else if (this.跟随 === "国") this.看全国(false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
+      else if (this.跟随 === "国") this.看全国(false); else if (this.跟随 === "车") this.看车(undefined, false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
     }
     定(x, y, k) {
       this.k = 夹(k, this.小, this.大);
@@ -150,16 +153,51 @@
       this.画();
     }
     看(a, b, 动 = true) {
-      if (a > b) [a, b] = [b, a];
+      if (a > b) [a, b] = [b, a]; this.车亮 = null;
       const f = 外框(new Float32Array(this.截(a, b).flatMap(q => [q[0], q[1]])));
       const 边 = Math.min(76, this.w * .14);
       const k = Math.min((this.w - 2 * 边) / Math.max(20, f[2] - f[0]), (this.h - 2 * 边) / Math.max(20, f[3] - f[1]), 3.2 / this.尺);
       this.跟随 = [a, b];
       this.飞((f[0] + f[2]) / 2, (f[1] + f[3]) / 2, k, 动);
     }
+    /* ---------- 从奥什来回的行车线 ----------
+       段：[{ 点: [[纬,经],…], 向: "去"|"回", 虚: 飞机或步行 }]；站：[{ 名, 点: [纬,经] }] */
+    制车(段) {
+      return 段.map(s => {
+        const p = new Float32Array(s.点.length * 2), 路 = new Path2D();
+        s.点.forEach(([a, o], i) => { const x = p[2 * i] = this.经到x(o), y = p[2 * i + 1] = this.纬到y(a); i ? 路.lineTo(x, y) : 路.moveTo(x, y); });
+        return { 路, 框: 外框(p), 向: s.向, 虚: !!s.虚 };
+      });
+    }
+    设行车(段, 站) { this.车 = this.制车(段); this.车站 = 站.map(s => ({ 名: s.名, x: this.经到x(s.点[1]), y: this.纬到y(s.点[0]) })); this.车名 = new Set(站.map(s => s.名)); this.画(); }
+    /* 段：只看这几段，其余变淡；传 null 就看奥什到步道的全程 */
+    看车(段, 动 = true) {
+      if (段) this.车亮 = this.制车(段); else if (段 === null) this.车亮 = null;      /* 没传就保持现在亮的，换屏幕方向时用 */
+      const 框 = (this.车亮 || this.车).map(s => s.框); if (!this.车亮) 框.push(外框(new Float32Array(this.d.主线.flatMap(q => [q[0], q[1]]))));
+      const a = Math.min(...框.map(f => f[0])), b = Math.min(...框.map(f => f[1])), c = Math.max(...框.map(f => f[2])), d = Math.max(...框.map(f => f[3]));
+      const 边 = Math.min(76, this.w * .14), [顶, 底] = 窄屏.matches ? [40, Math.min(110, this.h * .24)] : [90, 0];      /* 给按钮和说明卡片让出地方：手机上按钮在上、卡片在下，宽屏卡片在左上 */
+      const k = 夹(Math.min((this.w - 2 * 边) / Math.max(20, c - a), (this.h - 2 * 边 - 顶 - 底) / Math.max(20, d - b), 1.6 / this.尺), this.小, this.大);
+      this.跟随 = "车"; this.飞((a + c) / 2, (b + d) / 2 + (底 - 顶) / 2 / k, k, 动);
+    }
+    画车(c, k) {
+      if (!this.车 || this.关层.has("行车")) return;
+      const 描 = (组, 色, 粗) => { for (const s of 组) { c.strokeStyle = 色 || 车色[s.向]; c.lineWidth = 粗 / k; c.setLineDash(s.虚 ? [9 / k, 8 / k] : []); c.stroke(s.路); } }, 去 = this.车.filter(s => s.向 === "去"), 回 = this.车.filter(s => s.向 === "回");
+      c.globalAlpha = this.车亮 ? .4 : 1; 描(this.车, "#fff", 9); 描(回, null, 6.4); 描(去, null, 3.4); c.globalAlpha = 1;
+      if (this.车亮) { 描(this.车亮, "#fff", 10); 描(this.车亮, null, 5.6); }
+      c.setLineDash([]);
+    }
+    /* 换车的地方画白圈；挤在一起的只留第一个（奥什排在最前） */
+    放车站(c) {
+      this.车点 = []; if (!this.车 || this.关层.has("行车")) return;
+      for (const s of this.车站) {
+        const [x, y] = this.屏(s.x, s.y); if (x < 24 || y < 24 || x > this.w - 24 || y > this.h - 24 || this.车点.some(q => Math.hypot(q[0] - x, q[1] - y) < 26)) continue;
+        c.beginPath(); c.arc(x, y, 5, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 2.5; c.strokeStyle = 车色.去; c.stroke();
+        this.车点.push([x, y, s.名]); this.占.push([x - 6, y - 6, x + 6, y + 6]);
+      }
+    }
     看全程(动 = true) { this.d.总图 ? this.看全国(动) : this.看(0, this.d.全长, 动); }
     看全国(动 = true) {
-      const n = this.国; if (!n) return; const f = n.国框;
+      const n = this.国; if (!n) return; const f = n.国框; this.车亮 = null;
       this.跟随 = "国"; this.飞((f[0] + f[2]) / 2 * n.s + n.ox + this.让 / 2 / this.国小, (f[1] + f[3]) / 2 * n.s + n.oy, this.国小, 动);
     }
     /* 接上全国底图和其他路线。接上以后才能缩到比这条路线更大的范围 */
@@ -288,7 +326,7 @@
       this.排序();
     }
     选中(i, 飞过去 = false) {
-      this.开 = i; if (this.国) this.国.亮 = null; if (i !== null && this.收层) this.收层();
+      this.开 = i; this.车亮 = null; if (this.国) this.国.亮 = null; if (i !== null && this.收层) this.收层();
       this.标.forEach((b, j) => b.classList.toggle("选中", j === i));
       if (i !== null && 飞过去) { const p = this.d.地点[i]; this.跟随 = null; this.飞(p.x, p.y, Math.max(this.k, 2.4 / this.尺)); }
       this.选.当选中 && this.选.当选中(i === null ? null : this.d.地点[i]);
@@ -359,11 +397,12 @@
       c.drawImage(m.布, m.x - m.w / 2 / m.k, m.y - m.h / 2 / m.k, m.w / m.k, m.h / m.k);
 
       if (this.国) this.国.画亮(c, k);
+      this.画车(c, k);
       if (!d.总图) this.画主线(c, k);
       c.setLineDash([]); c.setTransform(比, 0, 0, 比, 0, 0);
       this.占 = this.避让();
       if (this.详) this.画箭头(c);
-      if (this.国) this.国.放群(this.占); this.放标记(c); if (this.详) this.画公里(c); this.画字(c); this.画比例尺(c); this.画图框(c);
+      if (this.国) this.国.放群(this.占); this.放车站(c); this.放标记(c); if (this.详) this.画公里(c); this.画字(c); this.画比例尺(c); this.画图框(c);
       if (this.点 !== null) {
         const q = this.在(this.点), [x, y] = this.屏(q[0], q[1]);
         c.beginPath(); c.arc(x, y, 8, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 3.5; c.strokeStyle = 墨; c.stroke();
@@ -477,6 +516,7 @@
         水: { 体: `700 14px ${宋}`, 高: 18, 位: 中位, 色: 水蓝, 斜: true, 底: "rgba(233,247,249,.85)" }, 口: { 体: `500 12px ${黑}`, 高: 15, 位: 中位, 色: "#a01622", 副色: "#a01622", 边: 3 },
         城: { 体: `700 15px ${黑}`, 高: 19, 位: 中位, 色: 墨, 副色: "#4d625d" }, 村: { 体: `600 12px ${黑}`, 高: 16, 位: 中位, 色: "#2b413d", 副色: "#4d625d", 边: 3 }, 国: { 体: `600 13px ${宋}`, 高: 17, 位: 中位, 色: "#74857f", 副色: "#74857f", 边: 3 }
       };
+      for (const [x, y, 名] of this.车点) 写(名, x, y, { ...式.点, 距: 9 });
       if (!this.详) { this.国 && this.国.画名(写, 式); return; }
       const 细 = this.k * this.尺, 限 = 细 > 1.5 ? 3 : 细 > .75 ? 2 : 1;
       for (const [x, y, i] of this.已放) {
@@ -562,7 +602,7 @@
   }
   /* ---------- 地图上的按钮：放大、缩小、全程、全国、我在哪、满屏 ---------- */
   Object.assign(徒步地图.prototype, {
-    装钮(看全程, 看全国) {
+    装钮(看全程, 看全国, 看奥什) {
       const 钮 = (字, 名, 点, 类) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = 字; if (名) b.setAttribute("aria-label", 名); if (类) b.className = 类; b.addEventListener("click", 点); return b; };
       const 组 = (类, ...子) => { const e = document.createElement("div"); e.className = "图钮 " + 类; e.append(...子.filter(Boolean)); return e; };
       const 形 = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`, 开形 = 形('<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>'), 收形 = 形('<path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/>');
@@ -570,7 +610,7 @@
       this.满钮 = 钮(开形, "地图铺满屏幕", () => this.切满屏(), "图形钮"); this.满形 = [开形, 收形];
       this.说条 = document.createElement("div"); this.说条.className = "图说"; this.说条.hidden = true; this.说条.setAttribute("role", "status");
       const 署 = document.createElement("div"); 署.className = "图署"; 署.innerHTML = '地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">开放街图（OpenStreetMap）</a> 贡献者';
-      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字")), 组("下", this.d.总图 ? null : this.建层钮(钮), this.定位钮, this.满钮), 署, this.说条); if (this.层框) this.盒.append(this.层框);
+      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字"), 看奥什 && 钮("奥什", "看从奥什来回的车路", 看奥什, "字")), 组("下", this.d.总图 ? null : this.建层钮(钮), this.定位钮, this.满钮), 署, this.说条); if (this.层框) this.盒.append(this.层框);
       addEventListener("popstate", () => { if (this.满) this.设满屏(false); });
     },
     /* 图层开关，也当图例用 */
@@ -579,11 +619,12 @@
       const 钮层 = 钮("图层", "", () => 切(框.hidden), "字"), 切 = v => { 框.hidden = !v; 钮层.setAttribute("aria-expanded", v); if (v) this.选中(null); this.画(); };
       钮层.setAttribute("aria-expanded", "false"); this.收层 = () => { if (!框.hidden) 切(false); };
       for (const [键, 名, 形类, 类们] of 图层) {
-        const n = 类们.length ? this.d.地点.filter(p => 类们.includes(p.类)).length : 1; if (!n || 键 === "线名" && !(this.d.线名 || []).length) continue;
-        const b = 钮(`<span class="标样 ${形类 ? "类" + 形类 : "字样 样" + 键}">${形类 ? `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[形类]}</svg>` : 键 === "公里" ? "10" : "河"}</span><span>${名}</span><small>${类们.length ? n + " 处" : ""}</small>`, "", () => { const 开 = this.关层.has(键); this.设层(键, 开); b.setAttribute("aria-pressed", 开); });
+        const n = 类们.length ? this.d.地点.filter(p => 类们.includes(p.类)).length : 1; if (!n || 键 === "线名" && !(this.d.线名 || []).length || 键 === "行车" && !this.车) continue;
+        const b = 钮(`<span class="标样 ${形类 ? "类" + 形类 : "字样 样" + 键}">${形类 ? `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[形类]}</svg>` : 键 === "公里" ? "10" : 键 === "行车" ? "" : "河"}</span><span>${名}</span><small>${类们.length ? n + " 处" : ""}</small>`, "", () => { const 开 = this.关层.has(键); this.设层(键, 开); b.setAttribute("aria-pressed", 开); });
         b.setAttribute("aria-pressed", "true"); 框.append(b);
       }
       if ((this.d.推 || []).length) { const p = document.createElement("p"); p.innerHTML = '<i></i>断开的红线：图上没有小路，按地形推算'; 框.append(p); }
+      if (this.车) { const p = document.createElement("p"); p.className = "车例"; p.innerHTML = '<i class="去"></i>从奥什去<br><i class="回"></i>回奥什<br><i class="叠"></i>去和回走同一条路<br><i class="虚"></i>飞机或步行'; 框.append(p); }
       return 钮层;
     },
     说(话, 秒 = 5) { clearTimeout(this.说号); this.说条.textContent = 话; this.说条.hidden = !话; if (话 && 秒) this.说号 = setTimeout(() => { this.说条.hidden = true; this.画(); }, 秒 * 1000); this.画(); },

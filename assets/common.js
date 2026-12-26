@@ -45,11 +45,11 @@ window.公共内容 = {
     },
     南部: {
       去: { 题: "到奥什（Ош），再去山里",
-        说明: "南部路线以奥什为中转：往南去阿赖和列宁峰，往北经贾拉拉巴德去阿尔斯兰博布和萨雷切列克。",
+        说明: "南部路线以奥什为中转：往南去阿赖和列宁峰，往北经马纳斯（旧名贾拉拉巴德）去阿尔斯兰博布和萨雷切列克。",
         表: [
           ["比什凯克飞奥什", "约 45 分钟", "看航空公司", "班次多，最省时间。伊斯坦布尔、阿拉木图也有直飞奥什的航班", ["takali"]],
           ["比什凯克拼车到奥什", "约 11–12 小时", "约 1,200 索姆", "新汽车站，坐满就走。这条路没有大巴和小巴", ["jon-alay"]],
-          ["比什凯克拼车到贾拉拉巴德", "约 9–10 小时", "约 800 索姆", "去阿尔斯兰博布和萨雷切列克更顺路", ["jon-arsl"]],
+          ["比什凯克拼车到马纳斯（旧名贾拉拉巴德）", "约 9–10 小时", "约 800 索姆", "去阿尔斯兰博布和萨雷切列克更顺路", ["jon-arsl"]],
           ["奥什到萨雷莫戈尔（Сары-Могол）", "约 4 小时", "到站问价", "有小巴和拼车，一般上午发车", ["jon-alay", "takali"]]
         ],
         提醒: "村镇之间有小巴，但都不到步道起点，最后一段要提前包车。奥什的 CBT 和 Visit Alay 可以代订接送、蒙古包和向导。", 源: ["jon-alay"] },
@@ -531,5 +531,337 @@ Object.assign(window.公共内容.来源, {
   "OpenStreetMap: hiking relations by Expérience Outdoor",
   "https://www.openstreetmap.org/relation/19847461",
   "开放街图里的分段轨迹，从阿拉湖垭口一段开始"
+ ],
+ "cv-osh": [
+  "Caravanistan: Osh transport guide",
+  "https://caravanistan.com/kyrgyzstan/south/osh/transport/",
+  "2025 年 7 月更新"
+ ],
+ "cv-trip": [
+  "Caravanistan forum: Trip Report – South and Central Kyrgyzstan",
+  "https://caravanistan.com/forum/viewtopic.php?t=14881",
+  "旅行者实走记录"
+ ],
+ "cv-naryn": [
+  "Caravanistan forum: Osh Naryn transport",
+  "https://caravanistan.com/forum/viewtopic.php?t=24973",
+  "旅行者 2026 年 5–8 月实走记录"
+ ],
+ "cv-khujand": [
+  "Caravanistan forum: Osh to Khujand via Batken",
+  "https://caravanistan.com/forum/viewtopic.php?t=10437",
+  "2019 年实走，车号和上车方式"
+ ],
+ "ta-khujand": [
+  "Tripadvisor: Osh to Khujand public transport",
+  "https://www.tripadvisor.com.au/ShowTopic-g293963-i10646-k15293588-Public_Transport_Border_Crossing_Info_Osh_to_Khujand_Os-Tajikistan.html",
+  "2025 年票价，只看到搜索摘要"
+ ],
+ "va-osh": [
+  "Visit Alay: Minibus & Taxi schedule from Osh",
+  "https://visitalay.com/how-to-get-around-osh-city/",
+  "奥什 CBT 的发车时刻表，票价是老的，时间供参考"
+ ],
+ "topnews-osh": [
+  "TopNews.kg: Новые тарифы на междугородние направления (Ош)",
+  "https://topnews.kg/obschestvo/76433-taksi-v-gorode-osh-dorozhaet-novye-tarify-na-mezhdugorodnie-napravlenija.html",
+  "2025 年 11 月的拼车价目"
+ ],
+ "bwp-arsl": [
+  "Beyond Wild Places: Guide for Arslanbob",
+  "https://beyondwildplaces.com/guide-for-arslanbob-and-walnut-forest/",
+  "2025 年实走"
+ ],
+ "kaktus-ns": [
+  "Kaktus.media: Альтернативную дорогу Север – Юг открыли",
+  "https://kaktus.media/doc/547115_alternativnyu_dorogy_sever_ug_otkryli_dlia_proezda_no_s_ogranicheniiami.html",
+  "2026 年 6 月，交通部通报"
+ ],
+ "rt-2026": [
+  "roadstravel.ru: Путешествие на Памир, пик Ленина",
+  "https://roadstravel.ru/pik-lenina-na-mashine-kyrgyzstan-2026/",
+  "2026 年 9 月自驾走过新路"
+ ],
+ "akch-dot": [
+  "Akchabar: Asman Airlines subsidised flights",
+  "https://www.akchabar.kg/en/news/asman-airlines-rasshiryaet-set-dotatsionnikh-rejsov-po-kirgizstanu-ctdjafofigcpvxug",
+  "2026 年 1 月，国内航班和票价"
+ ],
+ "akch-tamchy": [
+  "Akchabar: Flights between Osh and Issyk-Kul",
+  "https://www.akchabar.kg/en/news/asman-airlines-vozobnovlyaet-rejsi-osh-issik-kul-bilet-stoit-65-tisyachi-somov-iijolgynnliajkht",
+  "2026 年 6 月 24 日"
+ ],
+ "24kg-tamchy": [
+  "24.kg: Asman Airlines resumes flights from Osh to Issyk-Kul",
+  "https://24.kg/english/379329_Asman_Airlines_resumes_regular_flights_from_Osh_to_Issyk-Kul/",
+  "2026 年 6 月 24 日"
+ ],
+ "bookit-oss": [
+  "Bookit.kg: Расписание рейсов Ош",
+  "https://app.bookit.kg/schedule/oss",
+  "机票网站的奥什航班时刻表，2026 年 12 月 27 日更新"
+ ],
+ "bookit-ikg": [
+  "Bookit.kg: Авиабилеты Ош – Каракол",
+  "https://bookit.kg/flight/oss/ikg",
+  "2026 年 12 月 26 日更新，每周 2 班，最低 5,300 索姆"
+ ],
+ "24kg-move": [
+  "24.kg: Перенос маршрутов в Бишкеке",
+  "https://24.kg/obschestvo/309585_perenos_marshrutov_vbishkeke_izmenenyi_punktyi_otpravleniya_mejdugorodnih_reysov/",
+  "2024 年 10 月，去奥什的车改在城西发"
+ ],
+ "kaktus-west": [
+  "Kaktus.media: Когда заработает новый Западный автовокзал",
+  "https://kaktus.media/doc/555685_japarov_rasskazal_kogda_zarabotaet_novyy_zapadnyy_avtovokzal.html",
+  "2026 年 10 月 26 日，计划 2027 年 3–4 月启用"
+ ],
+ "asman-site": [
+  "asmanairways.com: рейсы Asman Airlines",
+  "https://asmanairways.com/",
+  "2026 年 12 月 14 日查过的在售航班"
+ ],
+ "alaytg": [
+  "Alay Travel Guide: Tulpar-Kol Lake",
+  "https://alaytravelguide.com/tulpar-kol-lake/",
+  "当地旅行网站，2026 年 12 月查看"
+ ],
+ "wv-osh": [
+  "Wikivoyage: Osh",
+  "https://en.wikivoyage.org/wiki/Osh",
+  "维基导游，2026 年 12 月查看"
+ ],
+ "s-mtd": [
+  "Минтранс КР: Расписание рейсов автовокзалов",
+  "https://mtd.gov.kg/raspisanie-rejsov-avtovokzalov/",
+  "交通部公布的车站时刻表，2022 年 6 月，时间供参考，票价已经涨了"
+ ],
+ "s-wv-toktogul": [
+  "Wikivoyage: Toktogul",
+  "https://en.wikivoyage.org/wiki/Toktogul",
+  "托克托古尔车站的班次和票价，2026 年 6 月更新"
+ ],
+ "s-bwp-tulpar": [
+  "Beyond Wild Places: Travellers Pass from Tulpar Lake",
+  "https://beyondwildplaces.com/guide-to-hiking-to-travellers-pass-from-tulpar-lake/",
+  "旅行者实走，含进湖的车价"
+ ],
+ "s-jon-horse": [
+  "Journal of Nomads: Song Kul Horse Trek",
+  "https://www.journalofnomads.com/song-kul-horse-trek/",
+  "2026 年更新，含科奇科尔到克扎尔特的车价"
+ ],
+ "s-tt-song": [
+  "Tim Tense: Trek to Song-Kul from Kyzart Pass",
+  "https://www.tim-tense.com/trek-song-kul-from-kyzart-pass/",
+  "旅行者实走，含从颂湖下来的拼车价"
+ ],
+ "s-itwu": [
+  "Into the Wild Unknown: Trekking to Song-Kul Independently",
+  "https://intothewildunknown.com/trekking-to-song-kul-lake/",
+  "旅行者实走，含到步道口的车价"
+ ],
+ "s-kgn-kel": [
+  "KG Nomad: Kel-Suu Lake Practical Guide 2026",
+  "https://kgnomad.com/destinations/kel-suu/",
+  "吉尔吉斯本地作者，2026 年 7 月核对过价格"
+ ],
+ "s-tik-tash": [
+  "This is Kyrgyzstan: Tash Rabat Guide",
+  "https://thisis-kyrgyzstan.com/guides/tash-rabat-guide",
+  "2026 年版"
+ ],
+ "s-slow": [
+  "Slow Train Coming: Osh and the Alay Valley",
+  "http://slowtraincomingsalandrich.blogspot.com/2019/10/stalled-at-crossroads-osh-and-alay.html",
+  "旅行者 2019 年坐过达罗特科尔贡清早回奥什的车"
+ ],
+ "s-kg-chatkal": [
+  "Kyrgyzstan Guides: Chatkal Valley",
+  "https://kyrgyzstanguides.com/chatkal-valley/",
+  "恰特卡尔怎么进、什么季节去，2026 年 12 月查看"
+ ],
+ "s-cag-chatkal": [
+  "Central Asia Guide: Chatkal Valley",
+  "https://central-asia.guide/kyrgyzstan/destinations-kg/jalalabad/chatkal-valley/",
+  "两条进谷公路的情况，2026 年 12 月查看"
+ ],
+ "s-chapchyma": [
+  "Economist.kg: Перевал Чапчыма заблокирован",
+  "https://economist.kg/transport/2026/02/13/pierieval-chapchyma-zablokirovan-trassu-ala-buka-zhany-bazar-pieriekrylo-lavinoi-chieriez-polchasa-poslie-raschistki/",
+  "2026 年 2 月 13 日，雪崩封路"
+ ],
+ "s-kabar": [
+  "Кабар: Перевалы Кыргызстана: проезд открыт",
+  "https://ru.kabar.kg/news/perevaly-kyrgyzstana-proezd-otkryt-idet-ochistka/",
+  "2026 年 3 月 12 日，交通部通报"
+ ],
+ "s-epic": [
+  "Epic Expeditions: Asian Patagonia",
+  "https://epicexpeditions.co/blog/asian-patagonia-kyrgyzstan/",
+  "旅行社作者实走，2026 年更新，含许可和安全情况"
+ ],
+ "s-va-patagonia": [
+  "Visit Alay: Asian Patagonia Trek",
+  "https://visitalay.com/tour/asian-patagonia-trek/",
+  "奥什 CBT 的行程，奥什到村里按 7 小时安排"
+ ],
+ "s-vk-karavshin": [
+  "VK: Каравшин, или много букв о разном",
+  "https://vk.ru/@2367760-star2026-karavshin-ili-mnogo-bukv-o-raznom",
+  "登山队 2026 年 7 月实走，写了进山公路的现状"
+ ],
+ "s-too-propusk": [
+  "Too.kg: Пограничный пропуск в Кыргызстан 2026",
+  "https://tour.too.kg/propusk",
+  "代办机构，边境许可的范围和报价"
+ ],
+ "wv-bishkek": [
+  "Wikivoyage: Bishkek",
+  "https://en.wikivoyage.org/wiki/Bishkek",
+  "维基导游，机场公交票价更新到 2026 年夏"
+ ],
+ "vc-manas": [
+  "vc.ru: Как добраться из аэропорта Манас в центр Бишкека",
+  "https://vc.ru/travel/2817342-kak-dobratsya-iz-aeroporta-manas-v-bishkek",
+  "2026 年的打车价"
+ ],
+ "kaktus-st": [
+  "Kaktus.media: Изменены отправные точки междугородних маршрутов из Бишкека",
+  "https://kaktus.media/doc/512072_izmeneny_otpravnye_tochki_mejdygorodnih_marshrytov_iz_bishkeka.html",
+  "2024 年 10 月，两个车站的位置和公交"
+ ],
+ "cv-bishkek": [
+  "Caravanistan: Bishkek transport",
+  "https://caravanistan.com/kyrgyzstan/bishkek/transport/",
+  "旅行网站，2026 年 12 月查看"
+ ],
+ "cbt-bus": [
+  "CBT Naryn: Bus Schedules",
+  "https://www.cbt-naryn.com/bus.html",
+  "比什凯克和纳伦车站的票价表，2026 年 5 月"
+ ],
+ "dk-bus": [
+  "Destination Karakol: Transportation",
+  "https://destinationkarakol.com/plan-your-trip/transportation/",
+  "卡拉科尔旅游组织的班次和票价，2026 年 12 月查看"
+ ],
+ "mw-300": [
+  "MyWay: Karakol to Balykchy by Marshrutka #300",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-balykchy-by-marshrutka-300",
+  "2026 年 6 月更新"
+ ],
+ "mw-cho": [
+  "MyWay: Karakol to Cholpon-Ata by Marshrutka #300",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-cholpon-ata-by-marshrutka-300",
+  "2026 年 6 月更新"
+ ],
+ "mw-gobus": [
+  "MyWay: Bishkek to Karakol by GOBUS Night Bus",
+  "https://myway.kg/en/transport-guides/how-to-get-from-bishkek-to-karakol-by-gobus-night-bus",
+  "2026 年 6 月更新"
+ ],
+ "mw-582": [
+  "MyWay: Karakol to Kochkor by Marshrutka #582",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-kochkor-by-marshrutka-582",
+  "2026 年 6 月更新，含回程在巴雷克奇换车的办法"
+ ],
+ "mw-331": [
+  "MyWay: Karakol to Jyrgalan by Marshrutka #331",
+  "https://myway.kg/en/transport-guides/how-to-get-to-jyrgalan-village-from-karakol-shared-bus",
+  "2026 年 5 月更新"
+ ],
+ "mw-372": [
+  "MyWay: Karakol to Jeti-Oguz Resort",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-jeti-oguz-resort",
+  "2026 年 5 月更新"
+ ],
+ "mw-377": [
+  "MyWay: Karakol to Boz-Uchuk, Marshrutka #377",
+  "https://myway.kg/en/transport-guides/karakol-to-boz-uchuk-marshrutka-377-how-to",
+  "2026 年 6 月更新"
+ ],
+ "mw-387": [
+  "MyWay: Karakol to Kyzyl-Suu by Marshrutka",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-kyzyl-suu-by-marshrutka",
+  "2026 年 6 月更新，含公路施工提醒"
+ ],
+ "mw-315": [
+  "MyWay: Karakol to Bokonbayevo by Marshrutka #315",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-bokonbayevo-by-marshrutka-315",
+  "2026 年 6 月更新"
+ ],
+ "mw-335": [
+  "MyWay: Karakol to Bokonbayevo by Marshrutka #335",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-bokonbayevo-by-marshrutka-335",
+  "2026 年 6 月更新"
+ ],
+ "mw-skazka": [
+  "MyWay: Karakol to Fairy Tale Canyon by Marshrutka",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-fairytale-canyon-by-marshrutka",
+  "2026 年 7 月更新"
+ ],
+ "mw-arashan": [
+  "MyWay: Karakol to Altyn Arashan Shared 4x4 Shuttle",
+  "https://myway.kg/en/transport-guides/karakol-to-altyn-arashan-shared-4x4-shuttle",
+  "拼越野车，2026 年 7 月更新"
+ ],
+ "mw-ski": [
+  "MyWay: Karakol Ski Resort Shared Shuttle",
+  "https://myway.kg/en/transport-guides/karakol-to-karakol-ski-resort-shared-shuttle",
+  "只在滑雪季开的拼车，2026 年 11 月更新"
+ ],
+ "ilk-enil": [
+  "ilovekg: Enilchek, Road Trip from Karakol",
+  "https://ilovekg.com/en/routes/enilchek/",
+  "路况、检查站和手机信号，2026 年 12 月查看"
+ ],
+ "kabar-bed": [
+  "Кабар: На дороге Барскоон – Бедель",
+  "https://ru.kabar.kg/news/na-doroge-barskoon-bedel-proezd-k-kumtoru-obespechivaetsya-kruglosutochno/",
+  "2026 年 8 月，国家通讯社报道公路施工"
+ ],
+ "motohorek": [
+  "Motohorek: Водопад Барскоон",
+  "https://motohorek.life/2021/08/barskoon-waterfall/",
+  "2021 年的游记，写明检查站在瀑布上面"
+ ],
+ "pin-eki": [
+  "Pin Your Footsteps: Eki Naryn",
+  "https://www.pinyourfootsteps.com/eki-naryn-where-two-rivers-become-one/",
+  "旅行者实付的打车价，约 2025 年"
+ ],
+ "24kg-bus1": [
+  "24.kg: Маршрут экспресс-автобусов до парка «Ала-Арча» стал постоянным",
+  "https://24.kg/obschestvo/329351_vbishkeke_marshrut_ekspress-avtobusov_doparka_ala-archa_stal_postoyannyim_/",
+  "2025 年，1 路公交的起点和时间"
+ ],
+ "tb-ala": [
+  "Travelbelka: Ала-Арча 2026",
+  "https://travelbelka.ru/ekskursii/mesta/ala-archa/",
+  "2026 年 9 月的票价和园内巴士"
+ ],
+ "kabar-51": [
+  "Кабар: Автобусный маршрут №51 продлён до села Таш-Мойнок",
+  "https://ru.kabar.kg/news/v-bishkeke-prodlili-avtobusnyj-marshrut-51-do-sela-tash-mojnok/",
+  "2026 年 12 月 21 日"
+ ],
+ "kaktus-sub": [
+  "Kaktus.media: Поездки из Бишкека в пригород",
+  "https://kaktus.media/doc/555046_doroga_domoy_kak_kvest:_poezdki_iz_bishkeka_v_prigorod_prevratilis_v_ispytanie_video.html",
+  "2026 年 10 月，东郊小巴的线路和票价"
+ ],
+ "kaktus-chuy": [
+  "Kaktus.media: Сколько стоит добраться до Бишкека из Чуйской области",
+  "https://kaktus.media/doc/540124_skolko_stoit_dobratsia_do_bishkeka_iz_chyyskoy_oblasti._marshryty_i_ceny.html",
+  "2026 年 2 月，楚河州小巴票价"
+ ],
+ "ea-kono": [
+  "Eternal Arrival: How to Visit Konorchek Canyon",
+  "https://eternalarrival.com/how-to-visit-konorchek-canyon-from-bishkek-day-trip-or-independent/",
+  "2026 年的票价和包车价"
  ]
 });
+// 从奥什出发的公共干线，由 工具/合奥什.py 生成。公路 © OpenStreetMap contributors, ODbL
+window.奥什干线 = {"干":{"奥什–萨雷莫戈尔":{"从":"奥什老汽车站","到":"萨雷莫戈尔","从点":[40.5341,72.8111],"到点":[39.6763,72.8846],"式":[["小巴（маршрутка）","4–5 小时","800 索姆（2026 年）","老汽车站（Старый автовокзал）每天一班，约 14:00，坐满就走，提前 1 小时到。终点是达罗特科尔贡。上车点有两种标法：开放街图 2026 年 8 月标在 40.5341, 72.8111，注明就是这班车；2023 年的旅行者记在 40.5364, 72.7989，在阿利舍尔·纳沃伊街上。两处相差约 1 公里，先去前一个，找不到再去后一个。2025 年以前的攻略写 300–500 索姆，也有攻略写成新汽车站，以老汽车站为准，前一天请住处打电话确认",["osm","cv-osh","cv-trip"]],["拼车（такси）","3–4 小时","约 500–800 索姆一个座","也在老汽车站。当地旅行网站写 15:00–17:00 发车；2023 年有旅行者上午去，没等到人拼车。还有司机在城外的阿莱巴扎（Алай-база）等客，多在凌晨 3 点左右走",["cv-osh","alaytg"]],["包车","约 4 小时","4,000–6,000 索姆一车","请奥什 CBT、Destination Osh 或住处叫车。直接包到图尔帕尔湖是 70–80 美元一车，最多坐 7 人（2026 年查看）",["alaytg","cv-trip"]]],"返":"萨雷莫戈尔回奥什的小巴和拼车一般清早从村里走，前一晚请住处订位。","季":"","里":220,"估":3.29,"铺":219.7,"土":0.7,"线":"eykvF{zk{LsCFgKkcDfAqZ_H{b@sN{dBo@ee@oHcl@kYsxFvGia@fc@s|@jRa`AxoBazA|j@unBdBqtBoVi}ChDuYpm@ydAh|@k~@|bDsgBxiBgtAdrAuh@bbBe_Ahu@yO`gAse@jh@mH|rAyeArZwKz^gW~X{c@rLmZ~ReIlOqk@lz@wtAhRmm@hL{t@nLqUxIeb@hPoRfGm^vMsSdPeh@pTof@|j@eh@`c@op@z^aeAly@gwAjc@g{Atz@ilAlvA_s@jmAs~@|Fa[iCoVg@kj@bHuJrPaFhZwz@pb@qNjKeQy@uOaL{GcIYgDsEyA{YaKMmC{CfBgH~Iv@~GgDfKpY~JQe@uG_JuEVoVcCyRh^ilA_GgYhAya@uFqPcBmSiGmGiDsQrEk\\qB{PuSqc@iOqP_CgYkD_KpGoo@aB_e@kIuKeCu[gHwRoQgCaQgKso@in@{|@yJkUuSi[}B}ThCai@{Yci@{OgDsF_B}NlGkqAg[lbBcHfTlAx@mAy@bHgTjm@cbDxb@{f@n\\}Gx\\uOxn@sQrYeXfr@wPtY_BtY{Ohw@xQrVIlTxLdg@tFzFjI~Cn^zL~[nMlDlb@gDrr@m]xNfBlMkPnKZ~IbFvSwQ|TdEtQe@tf@{S~g@gH`o@e~@xRmjAdOyRjt@yG|OyNle@nUhKpAvb@iB|l@{QdUU~DcFbDiSnX{[nFmWbIyEvXeDfVbKdEa@zQyXnJkZtWyYzJ{Qle@bDnI`M~YzOh^ZxZcErs@~IbPaH`PqYnJt@d`@|PhR[vG{OnPsGdSG~\\pGnNrIxqAn~Aze@piDjFnRxUnFfMgEvv@tDbT~DnZvRfOfDdYoDvi@_[dX_Jjb@|Bxv@fb@t]lj@`ZbYtkA|]tv@vf@zj@`j@jHxMvHj_@dI`KlAxQ~q@~hAv^vc@z^xYv}@lUp]t`BrDx_@jDNv@cFcBsh@bmAj`CrW~}@vXz~A`JbLpz@z^v`@rz@fe@n}BNbc@nD~SC|oBnEfSnOvVpk@pzApsBzxC`h@pdAbiA`{@xnApe@tX`_@|K|`@nx@j}@pH|]Yxl@pRrf@kBf@}JaP~EpXmGdLjCgNeEaGl@xHeIlZbIrDfDbUdDlCuEG_EqOuD|@mAnBpFnBb@zMzMrFoMPsF_KaEj@rD`BdDtNnJI~a@vQbRrQxEpMtU|QwP}Cf[bPuBuQ`DfJjUfU`Ff\\zSoAhHyDrSiWdDk[wBsXnDeh@i@gW}CkHnAwr@iGwj@iAkk@aCyByFxGiAmChG_}@`@o|A|WcbBlg@m[d\\m^`BHs@`CrGi@j@hD|TaCdjBrsBh\\vnAuGf]}Ah\\vHtwAhHpoCvKjZxY|G`I``@cAlsAxFlc@dBzkA~Svn@jCjSuHd`Az@dk@`ZlzCaKdjGjq@vq[fHG","经":["古尔恰","萨雷塔什"]},"奥什–古尔恰":{"从":"奥什老汽车站","到":"古尔恰","从点":[40.5341,72.8111],"到点":[40.3113,73.4365],"式":[["拼车或小巴","约 1.5–2 小时","约 250 索姆","新、老汽车站都有，每 15–20 分钟一班",["topnews-osh","cv-osh","va-osh"]]],"返":"古尔恰汽车站（40.3113, 73.4365）白天随时有车回奥什。","季":"","里":82,"估":1.22,"铺":81.4,"土":0.1,"线":"eykvF{zk{LsCFgKkcDfAqZ_H{b@sN{dBo@ee@oHcl@kYsxFvGia@fc@s|@jRa`AxoBazA|j@unBdBqtBoVi}ChDuYpm@ydAh|@k~@|bDsgBxiBgtAdrAuh@bbBe_Ahu@yO`gAse@jh@mH|rAyeArZwKz^gW~X{c@rLmZ~ReIlOqk@lz@wtAhRmm@hL{t@nLqUxIeb@hPoRfGm^vMsSdPeh@pTof@|j@eh@`c@op@z^aeAly@gwAjc@g{Atz@ilAlvA_s@jmAs~@|Fa[iCoVg@kj@bHuJrPaFhZwz@pb@qNjKeQy@uOaL{GcIYgDsEyA{YaKMmC{CfBgH~Iv@~GgDfKpY~JQe@uG_JuEVoVcCyRh^ilA_GgYhAya@uFqPcBmSiGmGiDsQrEk\\qB{PwDkMo[}a@sDaLc@_QqD{LrGqj@}Aah@kIuKoBkYsGcSyReEaQgKso@in@{|@yJkUuSi[}B}ThCai@{Yci@{OgDsF_B}NlGkqAg[lbBcHfTlAx@","经":[]},"奥什–马纳斯":{"从":"奥什新汽车站","到":"马纳斯","从点":[40.562,72.7708],"到点":[40.9298,73.0012],"式":[["小巴","约 2 小时","220–500 索姆","新汽车站，第一班约 7:00，白天常有车。车到站后才在窗口卖票，要快。2025 年攻略写 220 索姆，2026 年 8 月有旅行者付 500 索姆",["cv-naryn","bwp-arsl"]],["拼车","约 1.5–2 小时","7 座 500、轿车 550 索姆","新汽车站，坐满就走，2025 年 11 月的价目",["topnews-osh"]]],"返":"马纳斯的新汽车站（40.9602, 72.9860）白天常有车去奥什，尽量 17:00 前走。","季":"","里":98,"估":1.43,"铺":98.2,"土":0.1,"线":"ifqvFq_d{Lf@zCqGy@}[saA{@yvAdH_hAc\\gTc~@wX_c@kWjb@mmAfY_sAvJuQxtBoNs\\}fDey@k{Bi`Ca}EyZ}fAyk@ujEmNg|A{@i`AyK{c@rCse@u@qImdA{_Baa@q_Bso@gn@a^wl@k@mYwe@qmAoKehA_HiUuXi`Bg\\agAgN}ZuWuW}Jsd@m|@smCue@}`AkXo_@wZJmOyLmvAgbF{t@}rAejA{bBma@mFkYsMiM}QuOwd@klArf@m{BPkGxJsCvt@sEtIaTmKwi@mBaKf^yLnViD~a@oJtWiFhe@qI`UsFzD}gB@sKyJyMiYdB{WmAeGwQyBmPfC{Kht@EnYjK|aB{AzKuHlI{nBbbA_OlQoGtOq_@tEyJtLs@rV`O`pA`EhT|JpP`^jhAtDfRjArm@oMz]oTxGkIfK_N`oAnF`e@_C`XuEnLgMxGqHhUoR|GvChFbLvBh@lDy[tJ_L[oK`IAd_@|Etq@uArf@|FnmB`HdMxDnlBjSpaBoRpwBaJoEaV_Xke@_Wad@sO{AwGo]uR_l@_@af@eP{UwAwlAFe~@uRsTeN_@pr@qMl@","经":[]},"马纳斯–卡扎尔曼":{"从":"马纳斯去卡扎尔曼上车点","到":"卡扎尔曼","从点":[40.9333,72.9987],"到点":[41.4034,74.0202],"式":[["拼车","约 4 小时","约 1,000 索姆一个座（2026 年 8 月）","不在汽车站发车，上车点在市区（40.9333, 72.9987）。车少，请卡扎尔曼的客栈或 CBT 提前一天订座，早上走",["cv-naryn","osm"]],["包车","3–4 小时","约 4,000 索姆一车（2026 年 8 月）","走新路过科克阿尔特隧道（Көк-Арт，3.9 公里），过路费小车 100 索姆，外国人 200 索姆",["cv-naryn","rt-2026"]]],"返":"从卡扎尔曼回来同样要请客栈提前一天订座，下午基本没车。","季":"这条新路（Север – Юг）2026 年是 6 月 1 日到 11 月、每天 6:00–20:00 放行，冬天关闭继续施工。2027 年哪天开还没有消息，出发前先问奥什 CBT 或看交通部通知。关闭时只能坐飞机，或绕比什凯克。","里":132,"估":1.97,"铺":131.0,"土":0.7,"线":"}wyxFwnp|LsAb@`AnGeD|@lBlX_l@`CmxAa^_U|h@_S]}|Bi}AkxAcc@cm@edBaTav@w}@omD_TapAwfBceCvdAwvAg}BmaCqzBauDc}A_dB{_@ij@u[ao@wg@g|Au[e|A{f@wtC{zA{~Fkb@u|B{Fe|A_JkhAoAusAqb@mI}C_GtLu[jKmKy@{BqGdGqBsHpP_ZlJgHcIzAiPnPgBwBtSgX`Tum@b]mk@vOab@pGkg@rBozBUoMmO{o@hBox@}Dm~@bMqoEbKu]iC_XiMgSz@oBfFtGuBsK`@sQkMal@cAw`@aBjBPnMsBNyB}v@yFaZsActBcUuhAsE__BkGi\\zDgnAcDiL|Bgi@aByy@}SiiBkZm_AiAiV}Ioc@iK_aAqZqeAiKyy@kPsVeMip@sFu{@uE}KjD}p@dFiHsA}\\mBoBkMdAkG{F`AmCxHm@jKaSoA_a@oOwf@mAwPjAySoWgXdV_EdBoF{Mkc@pBqZeC{]eHsCsIzEqEW}KyUwKwKhLgWyFsW|FgQkCkXyIaLuvDqeBoa@vDvNxc@uA|DiXiIaBrCvAnJiCzAq\\sNiEkIPkTqGyL{L{j@yHudA}EcNyEeb@yRymCvGgb@hBmVaAeOlDcOyCaTdU_h@cG}NrHkLvBob@aDgInGsLjG{}@sBqKpBuP{ByVd@}c@yIkw@kKi[eGg_@eHcBkm@dc@qSd[ebAh^}Xl[{p@xBmy@}h@{h@}s@if@uWwtBwZiv@wR{m@wW_eAmBobAgq@_r@oSmmAcLoPwRm[sO}d@wF}iApEwt@{`Aqm@ie@ibAgiCeToa@lZ}gAtc@kr@[is@","经":[]},"卡扎尔曼–科奇科尔":{"从":"卡扎尔曼","到":"科奇科尔","从点":[41.4034,74.0202],"到点":[42.2132,75.7541],"式":[["拼车","3–4 小时","约 1,500 索姆一个座（2026 年 8 月）","没有固定车站，请客栈提前订，一般 14:00 以后就没有了",["cv-naryn"]]],"返":"","季":"这条新路（Север – Юг）2026 年是 6 月 1 日到 11 月、每天 6:00–20:00 放行，冬天关闭继续施工。2027 年哪天开还没有消息，出发前先问奥什 CBT 或看交通部通知。关闭时只能坐飞机，或绕比什凯克。","里":246,"估":3.82,"铺":240.7,"土":5.4,"线":"eru{FecxbM}]uDuh@{X{IkJoQ`KuLzNe_@jPgXte@c[dHqPrNsu@tvAuNfz@oO|GyLnXqBd^ma@l[ee@qG_Z~M}Ix[dJne@wCxOMvT}Q|AgMpG{EjShEdPgC~HcFgAmHsMcNuFqUdNaHb]yNdUy@b]}FfH_ISyd@{[km@y@sQoGcChAkGzSeFTqD~GsUsAih@mj@uP|DuCiJuE`Niw@dBqM_P_DgNuNuH{Y}BgN{NwTuBoUhGql@xg@sKbB_b@xVgCo@iOoZsO}DaH`A{Xtf@_IgYkLuPkTcI{JhOsGz@wArH_JtHyDrOkX{i@{KgMcFyDaLbAgRhE}[b[qIr@yXjTqE~Ly`@nUkP{AmQwUkRtE}RbUae@||@mNtEuIfJcKYgCeEPwq@mCqDkIb}@yGPqL{My^vHgLfK_FpN{IzGgCbIcp@xUee@jXkPjc@oR[ui@~PuFfLwCfW}GfAmHgDsZCiIsZiBhCxB`P_CdEct@eDoc@e]}Re[sDia@kFgCgJoUcUe\\iEmNcC_c@{E_HsMkDoBoOiVco@c@{HtDoKgMt@{DgCJwPxHaU_@ig@aHuNdGcj@sAahAhGoNMgUzGgT}C{UnB_@tBbHxBeA_AoQpEmb@dJuVgBi@mGjJnD{KwAgg@`Awd@`Om_@dKiLpCe^AuZiJqNkCmUvE_o@gGqWrGsiAe@kOvBgPxIkUbV_]TiYvGmMcB}d@`Myk@hAk\\cFuLvIcSoAqVlCo^vJsPh\\iLfAs^dLsVu@_O{SgWsA_GSurA~Wox@m@cRwk@oq@cIc\\_D}^_CUgMdP}Bm@aEaRaB_]rB{f@yHsQ{@mk@bIeS`OeB|KeSeFoOmBem@rJq]a@qMaRwUsBiIkD_r@iDkK{TcUgo@_bAyAxAiAoMmBbBoBeGeAfDqFb@sEuG}Cx@n@eQoCm@qG}Sh@oRuUhNaO_I}}@eKmHeGmz@gZgb@n@oGwHyPsDkFcHmYsFgBoCTqXeSwp@mIwQ}NcLkNkSsOs_@om@gE{g@_Xwo@}RiI_M}Lgo@wZcRiUcCgEmD}L_t@{I{MsRmKgGwJ{BmXeXkMyRwUaSlAaIgFQmx@yEkVgN}ToSg@oVaYwW}n@sGml@wTc_AwL_aBid@k}Dik@y_AyqBq`Gwt@yjBsSXih@kyCaQoZsh@mnBsOqJ{a@{m@go@wOoDHs]nWy^dNuf@kNei@aaA_Ku`AcO{TiBy[y[}q@uJck@wA__@xC{sDkZuZ{v@mzA{i@wh@aK{Y}^yNf@{CpH@|C}D~RyeBzSqpArGwOlf@}n@~_@ex@vVelA`d@woA`Psv@lFylB_E_yAsL}^}NiXFma@fLue@hq@yeFHq{@lQcpFSku@sEuWsSqd@eRqQyPwG}HcK_Gqd@cl@qyAlZmjA|KmIpq@lf@p[lKcEmIdEbJs[cLqq@mf@}KlImZljAiHcMy^cZoMa[_Xa\\_YyPmS}Tmj@cv@aVcg@_WuV}Vyj@y\\}f@eeBmlBgK}[qd@yv@}e@adAaJyj@iZka@}NyHcQg\\uUmuAtAoX|GeOeFy_@gLwTcK{i@eKqOePwL_BqXeRaYHwHhTos@dL}z@gKy^_Ewv@Jko@yJwg@a@w^cToh@cSiw@mBoUdBkl@k]ojCuk@{hBig@muBoKgy@qVw_A}Ra~AgT_fAwWqiDiR}hAojAadDsRa^uo@wkEau@mrByFgb@LcYaNqz@ic@gtA{e@o~C}g@cdMtDql@v]asAlFkfAcJwpBwt@ktCnj@odGxMqg@qCexBpIws@iA}Gw`CwxDwh@mrDbKcD","经":["恰耶克","克扎尔特村"]},"奥什–科奇科尔包车":{"从":"奥什","到":"科奇科尔","从点":[40.5173,72.805],"到点":[42.2132,75.7541],"式":[["整车包到底","约 7–9 小时（按里程估）","没有查到公开价，请司机报价","多数人省事的办法：在奥什请 CBT 或司机一趟开到，中途不用换车",["kaktus-ns","rt-2026"]]],"返":"","季":"这条新路（Север – Юг）2026 年是 6 月 1 日到 11 月、每天 6:00–20:00 放行，冬天关闭继续施工。2027 年哪天开还没有消息，出发前先问奥什 CBT 或看交通部通知。关闭时只能坐飞机，或绕比什凯克。","里":474,"估":7.19,"铺":468.0,"土":6.1,"线":"cqhvFgxj{Lmo@pi@uNwq@ch@dLkOusFqxB_c@qa@muDgt@{lBi`Ca}EyZ}fAyk@ujEmNg|A{@i`AyK{c@rCse@u@qImdA{_Baa@q_Bso@gn@a^wl@k@mYwe@qmAoKehA_HiUuXi`Bg\\agAgN}ZuWuW}Jsd@m|@smCue@}`AkXo_@wZJmOyLmvAgbF{t@}rAejA{bBma@mFkYsMiM}QeP_e@{kAzf@m{BPkGxJsCvt@sEtIaTmKwi@mBaKf^yLnViD~a@oJtWiFhe@qI`UsFzD}gB@sKyJyMiYdB{WmAeGwQyBmPfC{Kht@EnYjK|aB{AzKuHlI{nBbbA_OlQoGtOq_@tEyJtLs@rV`O`pA`EhT|JpP`^jhAtDfRjArm@oMz]oTxGkIfK_N`oAnF`e@_C`XuEnLgMxGqHhUoR|GvChFbLvBh@lDy[tJ_L[oK`IAd_@|Etq@uArf@|FnmB`HdMxDnlBjSpaBoRpwBaJoEaV_Xke@_Wad@sO{AwGa\\gRmm@m@af@eP{UwAwlAFe~@uRsTeN_@pr@qMl@cDci@qyAmQqMtIu_@~p@ae@tdA_S]}|Bi}AkxAcc@cm@edBaTav@w}@omD_TapAwfBceCvdAwvAg}BmaCqzBauDc}A_dB{_@ij@u[ao@wg@g|Au[e|A{f@wtC{zA{~Fu`@wuBqHccB_JkhAoAusAqb@mI}CmHtLgZjKmKy@{BqGdGqBsHpP_ZlJgHcIzAiPnPgBwBtSgX`Tum@zj@afA|Igk@dC}hCaPot@hBox@}Dm~@bMqoEbKu]iC_XiMgSz@oBfFtGuBsK`@sQkMal@cAw`@aBjBPnMsBNyB}v@yFaZsActBcUuhAsE__BkGi\\zDgnAcDiL|Bgi@aByy@}SiiBkZm_AiAiV}Ioc@iK_aAqZqeAiKyy@kPsVeMip@sFu{@uE}KjD}p@dFiHsA}\\mBoBkMdAkG{F`AmCxHm@jKaSoA_a@oOwf@mAwPjAySoWgXdV_EdBoF{Mkc@pBqZeC{]eHsCePbE}KyUwKwKhLgWyFsW|FgQkCkXyIaLuvDqeBoa@vDvNxc@uA|DiXiIaBrCvAnJiCzAq\\sNiEkIPkTqGyL{L{j@yHudA}EcNyEeb@yRymCvGgb@hBmVaAeOlDcOyCaTdU_h@cG}NrHkLvBob@aDgInGsLjG{}@sBqKpBuP{ByVNyg@cIos@aVu~@uE?mn@bd@oQnYecA`_@}Xl[{p@xBmy@}h@{h@}s@if@uWwtBwZiv@wR{m@wW_eAmBobAgq@_r@oSmmAcLoPwRm[sO}d@wF}iApEwt@{`Aqm@ie@ibAgiCuSi`@KoFhZsaAtc@kr@f@gs@a`@wDuh@{X}HoJmQjJuMtOe_@jPgXte@c[dHsTrS_Vji@qZhg@uNfz@oO|GyLnXu@~XgChGa_@hXee@qG_Z~M}Ix[dJne@wCxOMvT}Q|AgMpG{EjShEdPgC~HcFgAmHsMcNuFqUdNaHb]yNdUy@b]}FfH_ISyd@{[km@y@sQoGcChAkGzSeFTqD~GsUsAih@mj@uP|DuCiJuE`Niw@dBqM_P_DgNuNuH{Y}BgN{NwTuBoUhGql@xg@sKbB_b@xVgCo@iOoZsO}DaH`A{Xtf@_IgYkLuPkTcI{JhOsGz@kSpb@qWoi@uTcSs]nG}[b[qIr@yXjTqE~Ly`@nUkP{AmQwUkRtE}RbUae@||@mNtEuIfJcKYgCeEPwq@mCqDkIb}@yGPqL{My^vHgLfK_FpN{IzGgCbIcp@xUee@jXkPjc@oR[ui@~PuFfLuD|Wkj@uA_Kw[iBhCxB`P_CdEct@eDa`@uY{QcVoCqGsDia@kFgCye@e_A_D}e@{E_HwL{BkC_QaUkk@sAgK|D{LmNl@wDcGl@sLxHaU_@ig@aHuNdGcj@sAahAhGoNMgUzGgT}C{UnB_@tBbHxBeA_AoQpEmb@dJuVgBi@mGjJnD{KwAgg@`Awd@`Om_@dKiLpCe^AuZiJqNkCmUvE_o@gGqWrGsiAY{QdMcd@bV_]TiYvGmMcB}d@`Myk@hAk\\cFuLvIcSoAqVlCo^vJsPh\\iLfAs^dLsVu@_O{SgWsA_GSurA~Wox@m@cRwk@oq@cIc\\_D}^_CUeOpPaG{SaB_]rB{f@oHaOgB{i@dJiW`OeBpKyQyE{PmBem@fKwb@oCoMgOsPsBiIyF_y@wWoZgo@_bAyAxAiAoMmBbBoBeGeAfDqFb@sEuGkCrA\\_RoCm@qG}SJeSwT~NaO_I}}@eKmHeGmz@gZgb@n@oGwHyPsDkFcHkZiGs@k\\eSwp@mIwQ}NcLkNkSsOs_@om@gE{g@_Xwo@}RiI_M}Lgo@wZcRiUcCgEmD}L_t@{I{MsRmKgGwJ{BmXeXkMyRwUaSlAaIgFQmx@yEkVgN}ToSg@oVaYeQ_]qE}PsGml@wTc_AwL_aBid@k}Dik@y_AyqBq`Gwt@yjBsSXih@kyCaQoZsh@mnBsOqJ{a@{m@go@wOoDHs]nWy^dNuf@kNei@aaA_Ku`AcO{TiBy[y[}q@uJck@wA__@xC{sDkZuZgMa[sh@k~@{i@wh@aK{Ya_@oOj@eCpH@|C}D~RyeBzSqpArGwOlf@}n@~_@ex@vVelA`d@woA`Psv@lFylB_E_yAsL}^}NiXFma@fLue@hq@yeFHq{@lQcpFSku@sEuWsSqd@eRqQyPwG}HcK_Gqd@cl@qyAlZmjA|KmIpq@lf@p[lKcEmIdEbJs[cLqq@mf@}KlImZljAiHcMy^cZoMa[_Xa\\_YyPmS}Tmj@cv@aVcg@_WuV}Vyj@y\\}f@eeBmlBgK}[qd@yv@}e@adAaJyj@iZka@}NyHcQg\\uUmuAtAoX|GeOeFy_@gLwTcK{i@eKqOePwL_BqXeRaYHwHhTos@dL}z@gKy^_Ewv@Jko@yJwg@a@w^cToh@cSiw@mBoUdBkl@k]ojCuk@{hBig@muBoKgy@qVw_A}Ra~AgT_fAwWqiDiR}hAojAadDsRa^uo@wkEau@mrByFgb@LcYaNqz@ic@gtA{e@o~C}g@cdMtDql@v]asAlFkfAcJwpBwt@ktCnj@odGxMqg@qCexBpIws@iA}Gw`CwxDwh@mrDbKcD","经":["马纳斯","卡扎尔曼","恰耶克","克扎尔特村"]},"奥什–比什凯克飞机":{"从":"奥什机场","到":"玛纳斯机场","从点":[40.6081,72.7864],"到点":[43.0541,74.4697],"式":[["飞机","约 45–60 分钟","3,600–5,500 索姆（2026 年）","每天有好几班，Asman、Aero Nomad、TezJet 等都飞，直接在航空公司网站或手机应用买。奥什市区到机场坐 107 或 142 路小巴约 25 分钟，打车 200–400 索姆",["akch-dot","cv-osh","wv-osh"]]],"返":"回程一样每天都有，徒步后留半天余量再订票。","季":"","飞":1,"里":306},"奥什–比什凯克公路":{"从":"奥什新汽车站","到":"比什凯克城西临时站","从点":[40.562,72.7708],"到点":[42.8811,74.45],"式":[["拼车","10–13 小时","7 座 2,000、轿车 2,500 索姆（2025 年 11 月）","新汽车站，或马萨利耶夫街和纳沃伊街路口（Deluxe 酒店前）。现在多在 Telegram 群里约，请住处前一晚帮忙订，上门接",["topnews-osh","cv-osh","24kg-move","kaktus-west"]]],"返":"去奥什的拼车不在比什凯克新汽车站，在城西科若木库尔村（Кожомкул）旁、“阿克库拉”（Ак-Кула）赛马场边的临时站，坐 13、40 路公交或 258 路小巴去，地图上是大概位置。现在多在 Telegram 群里约车，请住处前一晚帮忙订，上门接。新的西汽车站（Западный автовокзал）计划 2027 年 3–4 月启用，启用后要再确认。","季":"","里":663,"估":9.86,"铺":661.8,"土":1.5,"线":"ifqvFq_d{Lf@zCqGy@}[saA{@yvAdH_hAc\\gTc~@wX_c@kWjb@mmAfY_sAvJuQxtBoNy^cnD_w@etBi`Ca}EyZ}fAyk@ujEmNg|A{@i`AyK{c@rCse@u@qImdA{_Baa@q_Bso@gn@a^wl@k@mYwe@qmAoKehA_HiU{OgeAae@cbBgN}ZuWuW}Jsd@m|@smCue@}`AyXy_@iZTmOyLqxAofFwr@unAgfAm~AsHcGeXqAk[gM{NoSeP_e@{kAzf@m{BPkGxJsCvt@sEtIaTmKwi@mBaKf^yLnViD~a@oJtWiFhe@qI`UsFzD}gB@sKyJyMiYdB{WmAeGwQyBmPfC{Kht@EnYjK|aB{AzKuHlI{nBbbA_OlQmFxNs`@pFqLfSB`PpSpaBnLjTvc@r{AjArm@oMz]oTxGkIfK_N`oAnF`e@_C`XuEnLgMxGqHhUoR|GvChFbLvBh@lDy[tJ_L[oK`IAd_@|Etq@uArf@|FnmB`HdMxDnlBjSpaBqQhvB_KgDaV_Xke@_Wad@sO{AwGa\\gRmm@m@af@eP{UwAwlAFe~@uRsTeN_@pr@qMl@pMI{Ab`Cv]j}AzOfmAvOx_@ph@tv@aVf`@cNn|@iRtp@wYpeByBzv@fC|cAiG|a@ue@tgAsi@xX{hAzlAuXtg@y]jjBe`@fc@mQzDmu@oJ}eBzi@gnBndCytE|}BsdB~kBv@dpDgC~tA{[vgGnRlhDmTbg@bS~\\td@xnAba@dlBjh@hlAtXtxAfe@bjAnV~uCbLva@p@l_ClH|g@wBf}@cVro@{Krw@gWfjAqJxTaGzd@QnH`Njc@?`MsVfdAdAfk@wIhr@|Cf_@aFnt@s@puAc_A|_E}KnM{d@fI{SnUeUwDms@gBa\\yJoEtD}C~PtAlIpMxG`d@hOpVbAtQxHxSlUbQzVtB|[fa@dl@|Gh[jIvJv@nO`Op[jG~@bAhp@{Ejm@zBdWt@~bBiCdReJhWwBdb@jAp]uMfl@cDnr@bEx`AxIlf@qGjcAsFrT{j@bVkQdOer@pRuVdUez@f\\upCz[uoHsAcuAtGehBqBkz@_Ecc@}K_s@y_@uyBszAagEqs@in@a@a_Cv~A_cC`|@`Shl@{LjIkW{GsAhKuOiBk^eOeOoTqGmYgg@q^qe@kT{[qgAfAgDgAfDgd@ew@f@aD|H_@t@eCaMeUf@gE{R_RiS{DoXrMug@pBLuVkYqVwZ{Dej@hIo_@bQmXNa\\bHcFa@wKeNuEa@}t@dg@cOFul@i~@kAsLz@sp@gLyUeOeJ}_@qBgKeGsIjAyNkEmSLul@yLUqRsCqL|BmTwGgt@hG_s@_Kc]yJ_FgPzAeIkB{K{H_LeUee@kLmRpJmIv\\yVvHw_@ij@y@aTjBq]wHyZsJiJsTaBaMqGyHqNlEiWxJqPzB{e@bN}\\_AqMuWaV{g@cAiKaPyAiXpMyIrGuU\\gn@sb@wuAsPaAgHqKhHqUjAcTsDy^oIiQfMiRxNkEwC}KpFoRcAi`@nEaPkMaEaJmR_P}D`AmR{N]aIeYgYcFdB{WsKgTgOyiAhMwUk@oRzFeRgPsTaRkG{AmLi[nHgJiDqBcHvJaHjBiRmAiMmPmG_Pk^mf@sB_Imd@kQgL{Lf@xEoUoLuJcQ}|@qOsUgJwb@kXeZkAca@cSqVs[x@gFaN{[kYsFeI{Ha[yJ_l@kTcU_M_AmPgUgEaVlFag@aFqLn@kMkBgIqLdCqXwP_Iv@{JgDcOySsB}QcMwQgi@}YwYy\\ml@yQCyQlRy_@jMsq@lBqQk@qv@cJ{\\{Usa@oC}XkF{DqBsHQ{VzDug@iCk@mG~PsJyQgHdAiOkMUwL|J{OXyIiPq\\aCqTiD|@{CaDbBqAUaOeCug@cBh@_@mFfBYnD__@eCw\\fCcMeRwbAkAak@s\\{\\wGej@jBm_@qFkSmi@mg@wF}JeOa}@aIisAiFiSoL}PwDg^\\kQnMkq@_Ogc@zEy\\yKib@eWia@cDiRtEue@nKaM}A{YxIsWzF{c@e@{M~CeLl@ki@eEkOi\\yh@ic@qVmRq]qTalAyHgM@yIjEqKiKcL}C_h@aJaMsPqc@oUuTe^iS@o]{EwX{IeLyD_\\CsVqLoQCkq@lCiOtQcg@tTgPfCcGz@aSoBi_@}DP}EjYgL~BuKhLaPlE_J|TsFzD_D|PqRV}S|`@{KsAyPpMee@puAcKvLzBnBbMsP|BBwb@|oAyJlTiQbInBvAhRuIx@nDaSdPm`@pAaRiJiJ{P{JqdAaEaN}\\}q@ol@a{AeJuNi_@wX{b@c}@cFmVqOy_@s@eOaGuFeCqTwN{^q@oRwPePn@w^iL}Z}Iqg@{AgNlD}^iJe\\h\\ugA_CoYgIs_@xL_]wA_{@bYke@dO}JjEyLtPgH`LeVpZlDbCaW_UgKoAaI~MwLxTy@nDiHuLs[|Fw]fBs|AmD_Wi^ihIqZgeE~MowBtU{kKxMspBaD}ScNea@{S}Zia@rDgX|m@erA`wDwjAbpJsTxNkc@yG_QxBqH~IwMoDyGvAeCpPY~`@}F`QeZx\\cO~FafAvwAqUrj@oB~QgSraLuGrb@_Y~fAmEdJuQtHoF~KpAhaAiCvc@sLnm@|Pbn@yA|WcPfkAayBf}KbNbFwBdMgAe@HtGkLmEoBlAak@~tCmm@~pA}SpIsu@lHynAjZs~@lz@emArs@{IrQ{KnEuH`Rkj@}Neo@gD{\\jNaPQaYbFgOvKsQcE_K|EoE`OyUfEuHdMyOpCsHfPoSx@yTqQgInCeTsCyTjIgGtPyJhLgQ`BkIbTe[vOmBvG}IrG_FtTwe@p\\gSfHoBdKmIxJgEnRcVfMwLvSuQrQ_VpEoF|E{WgJsU`CeFpDgHlS{IdIuZzKaOtDsOiE}b@s@kOlGmNhOmO|CgJjLwTjDqXoG_u@fb@aM_Fg`Aq@eUcYaShQwRvHo_AeQcQgf@s@cj@oIkJ{K}b@eKiOsQmCaXmSwEkMgMuIoRaj@yL_{AqKwXfSk`BeEcT`Bah@aFgk@TeR{e@coBYiJrFaO~Dyd@kBwIkLsMwCeKjAsg@yAoS{K_T_Nki@Zm|@iDcMaNkSyXiGs\\ig@eb@oVmi@{t@uUcJsl@m@gQwKgr@yHiPoH_WnO{a@r@eOdEc_@wOsRk@oUsPoGyJqg@cNeKsGsNkZiD{`@{GgWlNqgApj@c_AmFcJvHmNrD_QlI{NvRkPmH}x@|Oeu@nAsl@`S}U`Im`@n]gn@|Gc\\lbAo|BbHsMnKcFfImg@pOuNrIuZ~MwaAhEucArRcd@HmU|TgvA~Cea@xGyQ~Mg~@Goa@lFiy@_@kc@ix@a{B}PceCrWuxCFo}Aph@iyKz}@owFn@kWwRanAaCkwBvSy|Eye@imI`AmVhZi{BmAwHgViZ}Z{r@y@u^kS_bBmEqOW_g@iFkp@cYqoAdCkg@cGi`AG_|@|Fso@|I}\\O_JgRut@}_@k|@qhC{jMmmB_dL{n@snBkFqHk\\uMcc@sCwZlOgg@hk@}SbIwPbNcQjC_C}AJaEnPuOiF_Gr@}HaBaCkPbRwEwKsF{BeNpBoQnQcJgHwRlEf@wY_LaEaBwEfE{KMaIcBcAwLtO}@jM_FxCzAxL_^fWTpMuGzHs@dOkSjPdBzFrMhLqUFrZtNkWRgLbGmIwXwLoEwXpIa}CbG{Y_KkR|BgLiUmEaCtEzXxDhEqHmCsF_JvFxQkD`La@yLaNcHnEnKqBjNaA{I}GwFoW{FOqa@yPMiEoPUwNkHwRxB{McIqDsF_`@oUoUExHjJpXHl]hDkKd@zT~DtRmC|u@iDyKqGvg@OhL`ErC{DhZvAdF}CqDLgKsJlUkKfGfEqHqP`F{Wre@al@~O}PbUaOxF{NoRkNwH{]yLqJ~@gYyf@mo@_Zwq@uh@mg@eGkI|Hgb@pEiM{RyCu]oFoAsOnCkHqT{NAyEiEsP_w@yFyHoC_N{NeOeUqh@mFkB{ExBs|@hAqOyDoKyV}FaEgK}\\qPsZ}[qQyRwBgFlFmH}@_LxGoJaCoUtD{WzHkRlMeWfFoSmE{PzAgKoPiWeA{LbIyFwMqN}D{\\zYeZKcDcCp@cO{EiVoTuAmCaPkUgYwMqIig@rSkV`TcT|A_r@_JoKmGwRiZod@gZud@ka@oZ}AiV}HoI`@wa@k`@uq@gJ_b@iUux@wGye@ia@q~@tBceC`_Akf@gJkmAh`@cyBrXstQ|W__A`HkQkeBaHeYuPurAsSgaAgSqd@`Buj@iRyvCzW}kCiEmaC|CodExn@uaIJg[qJkeAlG{jB{Eol@uZsnAwl@ehBma@}lDmTcqOsCib@eCydB}HshA_Tqx@aLchAoB{qBsPsbBq]eoIMsdCyBolAgMVsGjF_@aCyHnAWqMkKhA","经":["马纳斯","塔什库梅尔","卡拉库尔","托克托古尔"]},"奥什–塔姆奇飞机":{"从":"奥什机场","到":"塔姆奇机场","从点":[40.6081,72.7864],"到点":[42.5842,76.7079],"式":[["飞机（Asman Airlines）","约 1 小时","6,500 索姆（2026 年夏）","只有夏天飞。2026 年从 6 月 26 日起，每周一、三、五上午，只在 Asman 官网和手机应用按这个价卖。2027 年时间表还没出",["24kg-tamchy","akch-tamchy"]]],"返":"回程同一天飞，没有航班的日子改飞卡拉科尔或比什凯克。","季":"","飞":1,"里":393},"奥什–卡拉科尔飞机":{"从":"奥什机场","到":"卡拉科尔机场","从点":[40.6081,72.7864],"到点":[42.5026,78.4102],"式":[["飞机（Asman Airlines）","约 1 小时 20 分","最低 5,300 索姆（2026 年 12 月）","每周 2 班。2026 年 12 月的时刻表是周五、周日，12:40 从奥什起飞，个别周日改时间。夏天的时刻没有查到，先在机票网站或 Asman 手机应用里查",["bookit-oss","bookit-ikg"]]],"返":"回程也是周五、周日，10:40 从卡拉科尔起飞（2026 年 12 月时刻表）。先订好票，再安排徒步的日子。","季":"","飞":1,"里":513},"奥什–阿尔斯兰博布直达":{"从":"奥什新汽车站","到":"阿尔斯兰博布","从点":[40.562,72.7708],"到点":[41.3372,72.9287],"式":[["直达小巴","约 4 小时","370 索姆（2025 年）","新汽车站每天一班，13:30–14:00 之间坐满就走，提前 1 小时到窗口买票",["bwp-arsl","jon-arsl","va-osh"]]],"返":"直达小巴每天约 6:50 从阿尔斯兰博布市场开回奥什，容易坐满，早点到。","季":"","里":179,"估":2.83,"铺":178.2,"土":0.4,"线":"ifqvFq_d{Lf@zCqGy@}[saA{@yvAdH_hAc\\gTc~@wX_c@kWjb@mmAfY_sAvJuQxtBoNs\\}fDey@k{Bi`Ca}EyZ}fAyk@ujEmNg|A{@i`AyK{c@rCse@u@qImdA{_Baa@q_Bso@gn@a^wl@k@mYwe@qmAoKehA_HiUuXi`Bg\\agAgN}ZuWuW}Jsd@m|@smCue@}`AkXo_@wZJmOyLmvAgbF{t@}rAejA{bBma@mFkYsMiM}QeP_e@{kAzf@m{BPkGxJsCvt@sEtIaTmKwi@mBaKf^yLnViD~a@oJtWiFhe@qI`UsFzD}gB@sKyJyMiYdB{WmAeGwQyBmPfC{Kht@EnYjK|aB{AzKuHlI{nBbbA_OlQoGtOq_@tE{I|JqAjX`O`pA`EhT|JpP`^jhAtDfRjArm@oMz]oTxGkIfK_N`oAnF`e@_C`XuEnLgMxGqHhUoR|GvChFbLvBh@lDy[tJ_L[oK`IAd_@|Etq@uArf@|FnmB`HdMxDnlBjSpaBqQhvB_KgDaV_Xke@_Wad@sO{AwGa\\gRmm@m@af@eP{UwAwlAFe~@uRsTeN_@pr@qMl@pMI{Ab`Cv]j}AzOfmAvOx_@ph@tv@aVf`@cNn|@iRtp@wYpeByBzv@fC|cAiG|a@ue@tgAsi@xX{hAzlAuXtg@y]jjBe`@fc@mQzDmu@oJs_Bte@s@r`BuRrUkX~P{Xhs@cXvHoPjPigAdaBqNhLkJj`@uR~\\yClPmQnNpAfJwS|Kr@zEs@{EcKhFqd@yVgFfJsz@qBakCzBivAaoF`CyNkcA_j@}Rmg@_Pyl@iJkj@mQabBme@u{@s_@ewB_Sgm@y^c`@eg@g~@mVqXk_@iPkd@g]_b@gFsYkM{h@a`@ep@_o@aeBauB{m@_b@mWs[{^qTwFuKmNcKyG{N{NUoRuHsj@sh@}k@m{@oEgTaYmd@gf@{fAyA}KpL}]yEwo@gN}s@i\\yi@iF|@uL|QkHf\\qOhK{s@xRsQfJmt@|h@ot@nCuu@gIi[rO{Gi@wNtG_N`YuFdZ]rWyDnLiDnEiK`CiRhR}\\rkAHre@kWpa@wEdWg_A`gA","经":["马纳斯","巴扎尔科尔贡"]},"奥什–阿尔克特直达":{"从":"奥什新汽车站","到":"阿尔克特","从点":[40.562,72.7708],"到点":[41.8036,71.9584],"式":[["直达小巴","约 7–7.5 小时","约 600 索姆","新汽车站每天一班，约 7:30–7:45，有时提前走，7:00 前到。中途不停下吃饭，自己带水和干粮",["jon-sary","va-osh"]],["拼车","约 6 小时","约 1,000 索姆一个座","新汽车站，错过小巴时用",["jon-sary"]],["包车","约 6 小时","5,000–6,000 索姆一车","请奥什 CBT 安排",["jon-sary"]]],"返":"回奥什的小巴每天约 6:00 从村里主路上的小店门口开，约 7 小时。前一晚请民宿跟司机说好。","季":"","里":298,"估":4.83,"铺":274.1,"土":23.3,"线":"ifqvFq_d{Lf@zCqGy@}[saA{@yvAdH_hAc\\gTc~@wX_c@kWjb@mmAfY_sAvJuQxtBoNy^cnD_w@etBi`Ca}EyZ}fAyk@ujEmNg|A{@i`AyK{c@rCse@u@qImdA{_Baa@q_Bso@gn@a^wl@k@mYwe@qmAoKehA_HiU{OgeAae@cbBgN}ZuWuW}Jsd@m|@smCue@}`AyXy_@iZTmOyLqxAofFwr@unAgfAm~AsHcGeXqAk[gM{NoSeP_e@{kAzf@m{BPkGxJsCvt@sEtIaTmKwi@mBaKf^yLnViD~a@oJtWiFhe@qI`UsFzD}gB@sKyJyMiYdB{WmAeGwQyBmPfC{Kht@EnYjK|aB{AzKuHlI{nBbbA_OlQmFxNs`@pFqLfSB`PpSpaBnLjTvc@r{AjArm@oMz]oTxGkIfK_N`oAnF`e@_C`XuEnLgMxGqHhUoR|GvChFbLvBh@lDy[tJ_L[oK`IAd_@|Etq@uArf@|FnmB`HdMxDnlBjSpaBqQhvB_KgDaV_Xke@_Wad@sO{AwGa\\gRmm@m@af@eP{UwAwlAFe~@uRsTeN_@pr@qMl@pMI{Ab`Cv]j}AzOfmAvOx_@ph@tv@aVf`@cNn|@iRtp@wYpeByBzv@fC|cAiG|a@ue@tgAsi@xX{hAzlAuXtg@y]jjBe`@fc@mQzDmu@oJ}eBzi@gnBndCytE|}BsdB~kBv@dpDgC~tA{[vgGnRlhDmTbg@bS~\\td@xnAba@dlBjh@hlAtXtxAfe@bjAnV~uCbLva@p@l_ClH|g@wBf}@cVro@{Krw@gWfjAqJxTaGzd@QnH`Njc@?`MmAhMeT|u@dAfk@wIhr@|Cf_@aFnt@s@puAc_A|_E}KnM{d@fI{SnUeUwDms@gBa\\yJoEtD}C~PtAlIpMxG`d@hOpVbAtQxHxSlUbQzVtB|[fa@dl@|Gh[jIvJv@nO`Op[jG~@bAhp@{Ejm@zBdWt@~bBiCdReJhWwBdb@jAp]uMfl@cDnr@bEx`AxIlf@qGjcAiHhWei@lSkQdOer@pRuVdUez@f\\upCz[uoHsAcuAtGehBqBkz@_Ecc@}K_s@y_@uyBszAagEqs@in@a@a_Cv~AkhB|r@sYbH`Shl@{LjIkW{GsAhKuOiBk^eOeOoTqGmYgg@q^qe@kT{[qgAfAgDgAfDgd@ew@f@aD|H_@t@eCaMeUf@gEyWaTkNyBoXrMai@nBac@iXu[}BmGxFqHhReIln@kHdHoCzWf@|WiMbCiD~HiEdAmF{KwZmK_H\\qNqH_NlA{MbTwJ|q@_[xd@aEZuFsEmHkV}FcG{Xda@eNxKoIdAkUuIaAm`@cDeIgh@wAoI}CoKke@mv@oKcDiCqHwWcZeSs^{LyPvKwUhERvs@{NwBaLoJm[oCmJaQmKsIwJm^mp@ua@og@koAcOmToUgQkJi@kD_Fk@zHwFlHiOlBwDhFyBrPhF|XwGaEaA|NoD{JuRaGoCzPpAnTeI@UtP~LvWAt[}IrTiIwOChHdEnM}G|WNrZmFtIjJbq@rKrYiYxQm`@fJcF{CgLhByEoCsL^kDjOgOdXiKdG{MzAwQzTsN_FlDdI{@bIwRBgIoEoN~@i@pS{O`KnEtDyAxFeWtFyR_CI`M|DbLnHziAk@|e@tBdFgAbVgi@nPmAhL}Ni@yPoIasAzl@kOvaAy@jZaIvYcOxWZpXuDhEkPsF{C~@}@|HlGpMF`JwAbCePz@gHtL]zOqX|EgFlIgG_@mNlScIyFkFrCsHe@aMsJgEFuGn]m_Ab_BaQ`Tes@n^cCeJwGsGmRYmO|S_c@nOqK|JkDzMiq@tVkI~LeFbRfEbPqD`{@xD`DSdEuRvW_GfTuQxM_\\bb@g`ApiB_b@thA}f@jl@}p@nh@aSvDcb@xCus@aGoPrCuQw@_^sJkX~@s\\jHqQaAgLnFqOuCsz@ve@w|@~SuGtGgIWaGnE}Y_B{i@xJqNvLmTmA}M|Bm]hQcO`@eEw@^kC","经":["马纳斯","塔什库梅尔"]},"奥什–巴特肯":{"从":"奥什新汽车站","到":"巴特肯","从点":[40.562,72.7708],"到点":[40.0573,70.826],"式":[["小巴 537 路","约 4.5 小时","430 索姆（2025 年）","新汽车站，去巴特肯的车票直接向司机买，8:30 前后坐满就走；奥什 CBT 的时刻表写 7:00、9:00、10:00、12:00",["cv-khujand","va-osh","ta-khujand"]]],"返":"巴特肯汽车站（40.0573, 70.8260）上午有车回奥什，下午少，前一天去问清时间。","季":"","里":237,"估":3.5,"铺":236.7,"土":0.2,"线":"ifqvFq_d{L_AdLfpArtBvNlFxqBsw@pkAqo@hbBalArl@jmA|PnFdOrNjpA|]thAoQteAaJzRj@fw@lN`sBqf@`xAy@xMqDd]mTjh@}IfX~@|H|GrWnk@qUbuBGbPlBzF`NnFjIQhv@_HlV{KlpA|eAtRzHfXpH`XqDnb@~Yt[DtPqH|PjCxPfPtSnAzL`I|T~`@x\\tb@nSzLvi@bgA~H|VdBvn@hJpfAfThhA|W~x@pV~h@zQrNxn@||AhX`TjZx^lLxBfDpa@jc@peCrCv_@{FpXg@`s@sEr^q^nz@yJ`q@{EfaBy@thCpAng@kEz|AiNtqBbBzm@kMv_AgExEsg@vO}Xv`@mV`o@_Gfd@`BpdB{cArvHoCd}BhFlh@qG|jD|@tsC|n@v|DrKp{BjQhg@lD|d@sThgCyLry@u@n^pPnhAbg@duBnzAhbD|j@p|AtQtYnLfg@rMveApgAj_CdQdkA`@`MgHro@fPjn@nF`o@yH|sG~GhtAtKveAJfdAkAr|Ag_@`aFnjCnjLxDdEdFNvj@od@|PdA`lAxaCvtAzcDdfB|~@~RcFzMzBxHrHlSTpNxRjNjHzJjd@_Avh@vDxj@na@njBMnIcKh[lAd_@he@jRlOxV`k@~ReIzYo@xTtHxz@qBzAaO}NoSWs_AzR}iA}PeQxNa_AjRwP|WuRrtA_Z`g@D~bA{G|t@koAhrDoXhjAu|AzqNogDneMwLzLmeAhM_K|GuoG`aLsBlVzDt}GhMd{@BvK}ShgAal@lrBzGbzCi[hi@_Z|OyYp]|oCvhLl`BnoJdi@pwAd`@daBbHnn@jC~gAhLf}AcHnNqaAvb@wDtJqHdm@dHf|@vR`q@bBdZlGlKfNjk@lOhHdt@cEhLpFrVt^qGn`@bAf]vP|XhNtGhLQxUcJvREj]qUn}Aek@f[m@fMfFjn@fnAb^teAnQnx@tyAheJhFvKzGlDrk@rFxw@_KddMz~HbKxLvPjp@b\\hu@bYnKdb@r]r`Azc@lNt]rHzIrBe@","经":[]}},"牌":{"奥什":["Ош","Osh"],"奥什新汽车站":["Ош, новый автовокзал","Osh New Bus Station"],"奥什老汽车站":["Ош, старый автовокзал","Osh Old Bus Station"],"奥什机场":["Аэропорт Ош","Osh Airport"],"马纳斯":["Манас (Жалал-Абад)","Manas (Jalal-Abad)"],"马纳斯新汽车站":["Манас (Жалал-Абад), новый автовокзал","Manas (Jalal-Abad) New Bus Station"],"马纳斯去卡扎尔曼上车点":["Манас (Жалал-Абад), такси в Казарман","Taxis to Kazarman, Manas (Jalal-Abad)"],"卡扎尔曼":["Казарман","Kazarman"],"恰耶克":["Чаек","Chaek"],"克扎尔特村":["Кызарт","Kyzart village"],"科奇科尔":["Кочкор","Kochkor"],"纳伦":["Нарын","Naryn"],"纳伦汽车站":["Нарын, автовокзал","Naryn Bus Station"],"阿特巴希":["Ат-Башы","At-Bashy"],"巴雷克奇":["Балыкчы","Balykchy"],"塔姆奇机场":["Аэропорт Иссык-Куль (Тамчы)","Issyk-Kul Airport (Tamchy)"],"博孔巴耶沃":["Бөкөнбаев","Bokonbaevo"],"卡拉科尔":["Каракол","Karakol"],"卡拉科尔机场":["Аэропорт Каракол","Karakol Airport"],"比什凯克":["Бишкек","Bishkek"],"比什凯克新汽车站":["Бишкек автовокзал","Bishkek New Bus Station"],"比什凯克东汽车站":["Бишкек, восточный автовокзал","Bishkek East Bus Station"],"比什凯克城西临时站":["Бишкек, ипподром «Ак-Кула» (машины в Ош)","Bishkek, Ak-Kula hippodrome (cars to Osh)"],"玛纳斯机场":["Аэропорт Манас","Manas Airport"],"古尔恰":["Гүлчө","Gulcha"],"萨雷塔什":["Сары-Таш","Sary-Tash"],"萨雷莫戈尔":["Сары-Могол","Sary-Mogol"],"达罗特科尔贡":["Дароот-Коргон","Daroot-Korgon"],"巴扎尔科尔贡":["Базар-Коргон","Bazar-Korgon"],"阿尔斯兰博布":["Арсланбоб","Arslanbob"],"塔什库梅尔":["Таш-Көмүр","Tash-Komur"],"阿尔克特":["Аркыт","Arkyt"],"卡拉库尔":["Кара-Көл","Kara-Kol"],"托克托古尔":["Токтогул","Toktogul"],"克尔本":["Кербен","Kerben"],"阿拉布卡":["Ала-Бука","Ala-Buka"],"卡内什基亚":["Каныш-Кыя","Kanysh-Kyya"],"巴特肯":["Баткен","Batken"],"伊斯法纳":["Исфана","Isfana"]}};
