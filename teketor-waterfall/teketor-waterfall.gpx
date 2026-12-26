@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>捷克托尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>捷克托尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6046" lon="74.6623"><ele>1797</ele><name>阿拉梅金疗养院 / Teplye Klyuchi, Alamedin</name><desc>санаторий «Тёплые Ключи», Аламедин；公路尽头的温泉疗养院，步道从这里往南。</desc><type>车站</type></wpt>
+<wpt lat="42.602285" lon="74.661406"><ele>1779</ele><name>过桥：阿拉梅金 / Alamedin</name><desc>Аламүдүн；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.6018568" lon="74.6611734"><ele>1780</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.593501" lon="74.661678"><ele>1825</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.585858" lon="74.661293"><ele>1868</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.580249" lon="74.66001"><ele>1901</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5739418" lon="74.6597455"><ele>1926</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.572555" lon="74.659628"><ele>1938</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.565686" lon="74.661369"><ele>1992</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.564061" lon="74.659259"><ele>2012</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.56481" lon="74.65478"><ele>2099</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.564778" lon="74.654722"><ele>2099</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5643" lon="74.6545"><ele>2119</ele><name>捷克托尔瀑布 / Teketor Waterfall</name><desc>водопад Текетор；支谷尽头的瀑布。</desc><type>瀑布</type></wpt>
 <trk><name>捷克托尔瀑布 / Teketor Waterfall</name><trkseg>
 <trkpt lat="42.604590" lon="74.662311"><ele>1797</ele></trkpt>

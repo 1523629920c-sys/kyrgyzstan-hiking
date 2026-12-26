@@ -1,13 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>科尔乌科克湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>科尔乌科克湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.1811" lon="75.7712"><ele>1910</ele><name>伊萨克耶夫村 / Isakeev village</name><desc>Исакеев；科奇科尔南边的村子，路口有指向湖的牌子。</desc><type>车站</type></wpt>
+<wpt lat="42.167348" lon="75.778713"><ele>1961</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 240 米。附近是灌溉水库。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.149533" lon="75.794506"><ele>2114</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 280 米。附近是乌科克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.132243" lon="75.805519"><ele>2269</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.131879" lon="75.80566"><ele>2273</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.111765" lon="75.838828"><ele>2641</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.111765" lon="75.838828"><ele>2641</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.110633" lon="75.841807"><ele>2646</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.1099862" lon="75.8534591"><ele>2649</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.109196" lon="75.85665"><ele>2650</ele><name>河水：乌科克 / Ukok</name><desc>Үкөк；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.106865" lon="75.861491"><ele>2715</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.104888" lon="75.868006"><ele>2787</ele><name>过河：布克托尔 / Buktor</name><desc>Буктор；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.104889" lon="75.868006"><ele>2787</ele><name>溪水：布克托尔 / Buktor</name><desc>Буктор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.1051004" lon="75.8705045"><ele>2777</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.105327" lon="75.8787811"><ele>2844</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.10268" lon="75.885487"><ele>2910</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 280 米。附近是乌科克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.1001531" lon="75.902255"><ele>3102</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.0972288" lon="75.9082376"><ele>3051</ele><name>露营地 / camp site</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.0972288" lon="75.9082376"><ele>3051</ele><name>蒙古包营地 / Yurt camp</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.0913" lon="75.9105"><ele>3050</ele><name>科尔乌科克湖 / Köl-Ükök Lake</name><desc>Көл-Үкөк；夏天湖边有 CBT 蒙古包。往上还有第二个小湖和冰川。</desc><type>营地</type></wpt>
+<wpt lat="42.091463" lon="75.910588"><ele>3054</ele><name>湖水：科尔乌科克湖 / Köl-Ükök</name><desc>Көл-Үкөк；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>科尔乌科克湖 / Köl-Ükök Lake</name><trkseg>
 <trkpt lat="42.181456" lon="75.771428"><ele>1910</ele></trkpt>
 <trkpt lat="42.181381" lon="75.771946"><ele>1906</ele></trkpt>

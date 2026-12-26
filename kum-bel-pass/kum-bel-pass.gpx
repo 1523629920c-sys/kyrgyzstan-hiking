@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>库姆别尔垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>库姆别尔垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="40.2449" lon="73.32"><ele>2399</ele><name>奇伊尔奇克垭口 / Chyiyrchyk Pass</name><desc>перевал Чыйырчык；帕米尔公路上的第一个垭口，标高约 2,400 米。</desc><type>车站</type></wpt>
-<wpt lat="40.2454331" lon="73.3190111"><ele>2392</ele><name>观景点 / Chyiyrchyk Pass</name><desc>Чыйырчык ашуусу；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="40.1896468" lon="73.3394792"><ele>3078</ele><name>垭口 / Ak-Tor Pass</name><desc>Ак-Тор；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="40.2454331" lon="73.3190111"><ele>2392</ele><name>奇伊尔奇克垭口 / Chyiyrchyk Pass</name><desc>Чыйырчык ашуусу；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="40.240317" lon="73.322439"><ele>2407</ele><name>溪水：奇伊尔奇克 / Chyiyrchyk</name><desc>Чыйырчык；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.1896468" lon="73.3394792"><ele>3078</ele><name>阿克托尔垭口 / Ak-Tor Pass</name><desc>Ак-Тор；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.1678042" lon="73.3321341"><ele>3178</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.1665" lon="73.3294"><ele>3202</ele><name>库姆别尔垭口 / Kum-Bel Pass</name><desc>перевал Кум-Бель；标高约 3,150–3,200 米。</desc><type>垭口</type></wpt>
+<wpt lat="40.174828" lon="73.35168"><ele>2899</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.169017" lon="73.366641"><ele>2518</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.171607" lon="73.380482"><ele>2268</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.171571" lon="73.380897"><ele>2263</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.1721" lon="73.3812"><ele>2269</ele><name>萨雷奥伊牧场 / Sary-Oy jailoo</name><desc>джайлоо Сары-Ой；宽阔的夏牧场，有蒙古包，没有手机信号。</desc><type>营地</type></wpt>
 <trk><name>库姆别尔垭口 / Kum-Bel Pass Hike</name><trkseg>
 <trkpt lat="40.244928" lon="73.319991"><ele>2398</ele></trkpt>

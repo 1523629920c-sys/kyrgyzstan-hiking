@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>图尔纳雷湖和恰尔忠观景台</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>图尔纳雷湖和恰尔忠观景台</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2251</ele><name>吉尔加兰村 / Jyrgalan</name><desc>Жыргалаң；331 路小巴到这里。客栈、小卖部、旅游信息点都在村里。</desc><type>车站</type></wpt>
+<wpt lat="42.6081038" lon="79.0088065"><ele>2250</ele><name>多林卡小店 / Dolinka shop</name><desc>Долинка；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="42.6111086" lon="79.0073226"><ele>2237</ele><name>住宿点 / lodging</name><desc>Razzak Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.612437" lon="79.007617"><ele>2228</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.615505" lon="78.999017"><ele>2195</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.641793" lon="79.00563"><ele>2592</ele><name>湖水：图尔纳雷湖 / Turnaluu-Kol</name><desc>Турналу-Кол；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.6418" lon="79.0067"><ele>2592</ele><name>图尔纳雷湖 / Turnaluu Kol (Crane Lake)</name><desc>Турналуу-Көл；名字的意思是“鹤湖”。湖西头有几根大木头，可以坐着吃午饭。</desc><type>休息</type></wpt>
 <trk><name>图尔纳雷湖和恰尔忠观景台 / Turnaluu Kol &amp; Char Jon Panorama</name><trkseg>
 <trkpt lat="42.608595" lon="79.009580"><ele>2250</ele></trkpt>

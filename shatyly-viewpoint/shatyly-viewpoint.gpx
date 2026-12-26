@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>沙特勒观景台</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>沙特勒观景台</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.085" lon="77.1312"><ele>2473</ele><name>起点 / Boz-Salkyn valley road</name><desc>Боз-Салкын；博兹萨尔肯河谷的土路边，离博孔巴耶沃约 11.5 公里。</desc><type>车站</type></wpt>
-<wpt lat="42.0922577" lon="77.1303455"><ele>2532</ele><name>露营地 / camp site</name><desc>yurtcamp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.0922577" lon="77.1303455"><ele>2532</ele><name>蒙古包营地 / yurtcamp</name><desc>yurtcamp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.1" lon="77.1272"><ele>2596</ele><name>沙特勒观景台 / Shatyly Viewpoint</name><desc>Шатылы；波浪一样的山丘一直铺到湖边。日出时最好看。</desc><type>休息</type></wpt>
 <trk><name>沙特勒观景台 / Shatyly Panorama</name><trkseg>
 <trkpt lat="42.084986" lon="77.131214"><ele>2474</ele></trkpt>

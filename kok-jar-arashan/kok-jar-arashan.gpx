@@ -1,15 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>科克贾尔垭口–温泉村</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>科克贾尔垭口–温泉村</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.4093" lon="78.4652"><ele>2388</ele><name>卡拉科尔滑雪场 / Karakol Ski Base</name><desc>ГЛБ «Каракол»；夏天可以坐车上来，也有木屋。</desc><type>车站</type></wpt>
-<wpt lat="42.4072352" lon="78.4656353"><ele>2406</ele><name>住宿点 / lodging</name><desc>Шале；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.4072352" lon="78.4656353"><ele>2406</ele><name>木屋旅舍 / Chalet</name><desc>Шале；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.4083816" lon="78.4657033"><ele>2402</ele><name>餐馆 / cafe</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
+<wpt lat="42.4126687" lon="78.4658437"><ele>2278</ele><name>TooDo 度假村 / TooDoResort</name><desc>TooDoResort；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.412898" lon="78.465379"><ele>2280</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.405964" lon="78.473127"><ele>2390</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.393524" lon="78.499281"><ele>2782</ele><name>过河：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.393775" lon="78.498846"><ele>2777</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.3923" lon="78.502699"><ele>2818</ele><name>过河：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.391135" lon="78.502293"><ele>2824</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 120 米。附近是卡什卡苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.390707" lon="78.505752"><ele>2841</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.383487" lon="78.5204"><ele>3008</ele><name>河水：卡什卡苏 / Kashka-Suu</name><desc>Кашка Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.373891" lon="78.532848"><ele>3202</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 280 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.3656" lon="78.5538"><ele>3543</ele><name>大科克贾尔垭口 / Chon-Kok-Jar Pass</name><desc>перевал Чон-Кокджар；标高约 3,560 米，附近山脊最高约 3,630 米。</desc><type>垭口</type></wpt>
 <wpt lat="42.3911" lon="78.5911441"><ele>2378</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.390075" lon="78.590733"><ele>2379</ele><name>过河：阿拉善 / Arashan</name><desc>Арашан；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
 <wpt lat="42.3840097" lon="78.5948975"><ele>2442</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.3808614" lon="78.5973003"><ele>2498</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.3787848" lon="78.5984176"><ele>2494</ele><name>温泉 / hot spring</name><desc>Царевна-лягушка；开放街图标注的温泉。</desc><type>温泉</type></wpt>
-<wpt lat="42.3761708" lon="78.6081355"><ele>2510</ele><name>住宿点 / lodging</name><desc>Eco Yurt Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.3787848" lon="78.5984176"><ele>2494</ele><name>青蛙公主温泉 / Frog Princess hot spring</name><desc>Царевна-лягушка；开放街图标注的温泉。</desc><type>温泉</type></wpt>
+<wpt lat="42.3761708" lon="78.6081355"><ele>2510</ele><name>Eco 蒙古包营地 / Eco Yurt Camp</name><desc>Eco Yurt Camp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.3724" lon="78.6114"><ele>2514</ele><name>阿尔滕阿拉善 / Altyn-Arashan</name><desc>Алтын-Арашан；温泉村，有客栈、蒙古包和室内温泉。室内温泉要按时段预约。</desc><type>温泉</type></wpt>
+<wpt lat="42.3722184" lon="78.6124259"><ele>2517</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="42.372654" lon="78.611158"><ele>2513</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>科克贾尔垭口–温泉村 / Kok-Jar Pass to Altyn-Arashan</name><trkseg>
 <trkpt lat="42.409582" lon="78.465843"><ele>2390</ele></trkpt>
 <trkpt lat="42.410082" lon="78.465587"><ele>2384</ele></trkpt>

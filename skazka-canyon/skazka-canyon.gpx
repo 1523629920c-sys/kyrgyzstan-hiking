@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>童话峡谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>童话峡谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.1747" lon="77.3533"><ele>1613</ele><name>公路岔口 / highway turn-off</name><desc>поворот на Сказку；在南岸公路边下小巴，土路进去。</desc><type>车站</type></wpt>
-<wpt lat="42.1729563" lon="77.355096"><ele>1632</ele><name>露营地 / Royal Gate Yurt camp</name><desc>Юрточный лагерь Royal Gate；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.1729563" lon="77.355096"><ele>1632</ele><name>Royal Gate 蒙古包营地 / Royal Gate yurt camp</name><desc>Юрточный лагерь Royal Gate；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.168616" lon="77.352292"><ele>1639</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.1575" lon="77.3541"><ele>1729</ele><name>售票亭 / ticket kiosk</name><desc>касса；停车场旁边，现金买票。</desc><type>休息</type></wpt>
 <wpt lat="42.156727" lon="77.3538727"><ele>1736</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.1545805" lon="77.3532012"><ele>1791</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>

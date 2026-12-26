@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>索库卢克山谷和阿舒托尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>索库卢克山谷和阿舒托尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 3.9–6.9 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5326" lon="74.2766"><ele>1982</ele><name>索库卢克峡谷停车处 / Sokuluk Gorge parking</name><desc>ущелье Сокулук；别洛戈尔卡村再往里，土路旁。</desc><type>车站</type></wpt>
+<wpt lat="42.530433" lon="74.277038"><ele>1966</ele><name>河水：索库卢克 / Sokuluk</name><desc>Сокулук；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.529831" lon="74.277156"><ele>1970</ele><name>过桥：索库卢克 / Sokuluk</name><desc>Сокулук；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
+<wpt lat="42.523275" lon="74.281547"><ele>2011</ele><name>河水：索库卢克 / Sokuluk</name><desc>Сокулук；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5247987" lon="74.270532"><ele>2126</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.524527" lon="74.270841"><ele>2128</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.520802" lon="74.264652"><ele>2279</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.509227" lon="74.259057"><ele>2481</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.500957" lon="74.253727"><ele>2590</ele><name>溪水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4994" lon="74.2536"><ele>2603</ele><name>阿舒托尔瀑布 / Ashuu-Tor Waterfalls</name><desc>водопады Ашуу-Тор；上下两级，相隔不远。</desc><type>瀑布</type></wpt>
 <trk><name>索库卢克山谷和阿舒托尔瀑布 / Sokuluk Valley &amp; Ashuu-Tor Falls</name><trkseg>
 <trkpt lat="42.532614" lon="74.276649"><ele>1984</ele></trkpt>

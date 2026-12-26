@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>科克别尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>科克别尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2251</ele><name>吉尔加兰村 / Jyrgalan</name><desc>Жыргалаң；331 路小巴到这里。客栈、小卖部、旅游信息点都在村里。</desc><type>车站</type></wpt>
-<wpt lat="42.6080122" lon="79.0086384"><ele>2250</ele><name>住宿点 / lodging</name><desc>Dolinka lodge；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.6081038" lon="79.0088065"><ele>2250</ele><name>多林卡小店 / Dolinka shop</name><desc>Долинка；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="42.6092262" lon="79.0103754"><ele>2249</ele><name>吉尔加兰别伊马拉尔旅舍 / Beymaral Lodge Jyrgalan</name><desc>Беймарал Лодж Жыргалан；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.607645" lon="79.013858"><ele>2257</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.6087478" lon="79.0182327"><ele>2297</ele><name>住宿点 / lodging</name><desc>Syimyk Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
+<wpt lat="42.6093107" lon="79.0184088"><ele>2300</ele><name>餐馆 / Peak Lodge Restaurant</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
+<wpt lat="42.608486" lon="79.023731"><ele>2289</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.606" lon="79.029"><ele>2370</ele><name>老煤矿 / old coal mine</name><desc>старая шахта；苏联时期的煤矿。过了矿区，路就慢慢变成小路。</desc><type>休息</type></wpt>
-<wpt lat="42.6030325" lon="79.0621245"><ele>2582</ele><name>瀑布 / Kok-Bel</name><desc>Кок-Бель；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.611074" lon="79.034344"><ele>2326</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.610449" lon="79.04123"><ele>2347</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.61101" lon="79.04416"><ele>2357</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.606904" lon="79.062124"><ele>2519</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.6030325" lon="79.0621245"><ele>2582</ele><name>科克别尔瀑布 / Kok-Bel Waterfall</name><desc>Кок-Бель；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
 <wpt lat="42.6003" lon="79.064"><ele>2660</ele><name>科克别尔瀑布 / Kok-Bel Waterfall</name><desc>водопад Кок-Бель；春末和大雨后水最大，干季可能只剩细流。</desc><type>瀑布</type></wpt>
 <trk><name>科克别尔瀑布 / Kok-Bel Waterfall</name><trkseg>
 <trkpt lat="42.608595" lon="79.009580"><ele>2250</ele></trkpt>

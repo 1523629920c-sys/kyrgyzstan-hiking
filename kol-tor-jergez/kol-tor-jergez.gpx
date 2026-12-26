@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>吉尔格兹科尔托尔湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 5.7–6.5 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>吉尔格兹科尔托尔湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 5.7–9.4 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.519" lon="78.688"><ele>1942</ele><name>卡拉克孜营地 / Kara-Kyz yurt camp</name><desc>юрточный лагерь Кара-Кыз；起点附近的蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.520042" lon="78.687183"><ele>1934</ele><name>河水：杰尔格斯 / Jerges</name><desc>Джергес；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.5292173" lon="78.6802693"><ele>1862</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="42.487178" lon="78.697262"><ele>2427</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.481937" lon="78.684082"><ele>2848</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.474123" lon="78.681426"><ele>3044</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.468" lon="78.681"><ele>3081</ele><name>科尔托尔湖 / Kol-Tor Lake</name><desc>Кёль-Тёр；山坳里的小湖。</desc><type>休息</type></wpt>
 <trk><name>吉尔格兹科尔托尔湖 / Kol-Tor (Lower Jergez)</name><trkseg>
 <trkpt lat="42.518961" lon="78.687620"><ele>1945</ele></trkpt>
@@ -124,6 +129,32 @@
 <trkpt lat="42.494285" lon="78.701275"><ele>2269</ele></trkpt>
 <trkpt lat="42.494053" lon="78.701495"><ele>2271</ele></trkpt>
 <trkpt lat="42.493826" lon="78.702082"><ele>2269</ele></trkpt>
+<trkpt lat="42.493667" lon="78.702053"><ele>2273</ele></trkpt>
+<trkpt lat="42.493470" lon="78.701943"><ele>2278</ele></trkpt>
+<trkpt lat="42.493236" lon="78.701720"><ele>2283</ele></trkpt>
+<trkpt lat="42.492985" lon="78.701414"><ele>2285</ele></trkpt>
+<trkpt lat="42.492732" lon="78.701082"><ele>2292</ele></trkpt>
+<trkpt lat="42.492479" lon="78.700776"><ele>2301</ele></trkpt>
+<trkpt lat="42.492226" lon="78.700551"><ele>2307</ele></trkpt>
+<trkpt lat="42.491973" lon="78.700433"><ele>2312</ele></trkpt>
+<trkpt lat="42.491720" lon="78.700395"><ele>2316</ele></trkpt>
+<trkpt lat="42.491467" lon="78.700384"><ele>2318</ele></trkpt>
+<trkpt lat="42.491213" lon="78.700347"><ele>2321</ele></trkpt>
+<trkpt lat="42.490960" lon="78.700234"><ele>2327</ele></trkpt>
+<trkpt lat="42.490707" lon="78.700047"><ele>2336</ele></trkpt>
+<trkpt lat="42.490454" lon="78.699853"><ele>2343</ele></trkpt>
+<trkpt lat="42.490201" lon="78.699703"><ele>2347</ele></trkpt>
+<trkpt lat="42.489948" lon="78.699548"><ele>2350</ele></trkpt>
+<trkpt lat="42.489694" lon="78.699317"><ele>2358</ele></trkpt>
+<trkpt lat="42.489441" lon="78.699011"><ele>2367</ele></trkpt>
+<trkpt lat="42.489188" lon="78.698673"><ele>2373</ele></trkpt>
+<trkpt lat="42.488935" lon="78.698330"><ele>2380</ele></trkpt>
+<trkpt lat="42.488682" lon="78.697992"><ele>2384</ele></trkpt>
+<trkpt lat="42.488429" lon="78.697686"><ele>2391</ele></trkpt>
+<trkpt lat="42.488175" lon="78.697461"><ele>2398</ele></trkpt>
+<trkpt lat="42.487926" lon="78.697345"><ele>2404</ele></trkpt>
+<trkpt lat="42.487697" lon="78.697321"><ele>2411</ele></trkpt>
+<trkpt lat="42.487516" lon="78.697358"><ele>2415</ele></trkpt>
 <trkpt lat="42.487384" lon="78.697429"><ele>2418</ele></trkpt>
 <trkpt lat="42.487178" lon="78.697262"><ele>2427</ele></trkpt>
 <trkpt lat="42.486921" lon="78.697187"><ele>2434</ele></trkpt>
