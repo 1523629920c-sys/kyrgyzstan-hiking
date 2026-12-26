@@ -1,21 +1,5 @@
-/* 全站共用内容：来源库、问路用语、装备、各地区怎么到。路线里用代号引用来源。 */
+/* 全站共用内容：来源库、装备、各地区怎么到。路线里用代号引用来源。 */
 window.公共内容 = {
-  求助: "112 救援（МЧС），103 急救，102 警察。在伊塞克湖州可以打旅游警察 +996 705 00 91 02，能说英语和俄语，也能用 WhatsApp。中国公民还可以打使馆 +996 555 581 664，奥什一带打总领馆 +996 220 943 818，外交部热线 +86 10 12308。没信号时，找最近的牧民或蒙古包营地帮忙。",
-  求助源: ["fcdo", "kg-emb"],
-  常用话: [
-    ["请送我到这里（指着地名）", "Отвезите меня, пожалуйста, сюда.", "Please take me here."],
-    ["这辆小巴去那里吗？", "Эта маршрутка идёт туда?", "Does this minibus go there?"],
-    ["多少钱？", "Сколько стоит?", "How much is it?"],
-    ["末班车几点？", "Во сколько последняя маршрутка?", "What time is the last minibus?"],
-    ["请在这里停车", "Остановите здесь, пожалуйста.", "Please stop here."],
-    ["前面的路能走吗？桥还在吗？", "Тропа проходима? Мост цел?", "Is the trail passable? Is the bridge still there?"],
-    ["这里可以搭帐篷吗？", "Можно здесь поставить палатку?", "May I camp here?"],
-    ["哪里有干净的水？", "Где можно набрать чистой воды?", "Where can I get clean water?"],
-    ["请把狗拉住", "Придержите собаку, пожалуйста.", "Please hold your dog."],
-    ["我迷路了", "Я заблудился / заблудилась.", "I am lost."],
-    ["我有高原反应，要下山", "Мне плохо от высоты, нужно вниз.", "I have altitude sickness. I need to go down."],
-    ["有人受伤，请叫救援", "Человек ранен, вызовите спасателей: 112.", "Someone is injured. Please call rescue: 112."]
-  ],
   装备: {
     一日: { 必带: ["防风防雨外套", "保暖层和帽子", "抓地好的登山鞋", "1.5 升水和午餐", "手机离线地图和本页的轨迹文件", "防晒、头灯、充电宝", "索姆现金"] },
     多日: { 必带: ["防水外套和雨裤", "羽绒或抓绒、帽子、手套", "抓地好的登山鞋", "登山杖", "滤水器或净水片", "手机离线地图和本页的轨迹文件", "头灯、充电宝", "索姆现金"],
@@ -332,6 +316,16 @@ Object.assign(window.公共内容.来源, {
   "Takali: Alay Traverse",
   "https://iguana-blueberry-g5tf.squarespace.com/alay-traverse",
   "路线作者 2025、2026 年实走"
+ ],
+ "kt-patagonia": [
+  "Kyrgyzstan Tourism: Discovery of Asian Patagonia",
+  "https://kyrgyzstan-tourism.com/tours/discovery-asian-patagonia/",
+  "旅行社 10 天团的行程，2026 年 12 月查看"
+ ],
+ "st-aksu": [
+  "Stanford: Ak-Su and Kara-Su valleys, 2004",
+  "https://ai.stanford.edu/~latombe/mountain/photo/central-asia-04/aksu.htm",
+  "2004 年 8 天环线的照片记录，年代较早"
  ],
  "vk-karavshin": [
   "Visit Kyrgyzstan: Karavshin Gorge",

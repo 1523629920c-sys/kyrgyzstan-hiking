@@ -20,8 +20,18 @@
     垭口: '<path d="M3 18c3-1 4-11 6-11 1.500 0 1.800 5 3 5s1.500-5 3-5c2 0 3 10 6 11"/>',
     温泉: '<path d="M4.500 14.500c0 3 3.400 4.500 7.500 4.500s7.500-1.500 7.500-4.500M8 13c-1.300-2 1.300-3 0-5M12 12.500c-1.300-2.300 1.300-3.700 0-6.500M16 13c-1.300-2 1.300-3 0-5"/>',
     路线: '<path d="M6 19c0-4 5-3 5-6.500S6 9 8.500 6.500 15 5 18 4.500"/><circle cx="6" cy="19" r="1.300"/><circle cx="18.500" cy="4.500" r="1.300"/>',
-    休息: '<path d="M4 9.500h16M7.500 9.500 5.500 18M16.500 9.500l2 8.500M3 14h18"/>'
+    休息: '<path d="M4 9.5h16M7.5 9.5 5.5 18M16.5 9.5l2 8.5M3 14h18"/>',
+    取水: '<path d="M6.5 5h11l-1.4 14.500H7.900zM7.200 11.500c1.600-1.400 3.200 1.400 4.800 0s3.200 1.400 4.800 0"/>',
+    过河: '<path d="M3 14.500c2-1.800 4-1.800 6 0s4 1.800 6 0 4-1.800 6 0M3 19c2-1.800 4-1.800 6 0s4 1.800 6 0 4-1.800 6 0M12 3.500v6.500M9 7.300l3 2.900 3-2.900"/>',
+    扎营: '<path d="M12 5.500 4 18.500h16z" stroke-dasharray="3.200 2.900"/>',
+    补给: '<path d="M4 9.500h16l-1.800 9.500H5.800zM8 9.500l3-5M16 9.500l-3-5"/>'
   };
+  /* 图层开关：[键, 名字, 图标类别, 哪些类别归它管] */
+  const 图层 = [["营地", "露营地（图上标注）", "营地", ["营地"]], ["扎营", "平地（推算，可扎营）", "扎营", ["扎营"]], ["取水", "取水点和山泉", "取水", ["取水", "水源"]], ["过河", "过河处和桥", "过河", ["过河", "桥"]],
+    ["补给", "小店、餐馆、歇脚点", "补给", ["补给", "休息"]], ["公里", "沿路公里数", "", []], ["线名", "河和小路的名字", "", []]];
+  const 层归 = {}; for (const [键, , , 类们] of 图层) for (const v of 类们) 层归[v] = 键;
+  /* 缩得很小时，这些点画成小圆点，点得到，但不挤 */
+  const 点色 = { 营地: "#2c5f3f", 扎营: "#fff", 取水: "#1f8fb0", 水源: "#0b6f86", 过河: "#b4560a", 桥: 墨, 补给: "#7a4a1c", 休息: "#7a4a1c" };
 
   function 解线(o, u) {
     const n = o.length >> 1, p = new Float32Array(o.length);
@@ -65,7 +75,7 @@
   class 徒步地图 {
     constructor(容器, 数据, 底图路径, 选项 = {}) {
       this.d = 数据; this.盒 = 容器; this.选 = 选项;
-      this.天 = -1; this.点 = null; this.开 = null; this.帧 = 0;
+      this.天 = -1; this.点 = null; this.开 = null; this.帧 = 0; this.关层 = new Set(); this.圆点 = [];
       this.国 = null; this.详 = !数据.总图; this.我 = null;
       const 粗距 = 数据.粗距 || 500; this.尺 = 数据.尺 || 14.1 / 数据.米每像素;   /* 折算成每像素 14 米的底图 */
       const u = 数据.精度, 解 = a => a.map(o => 解线(o, u));
@@ -77,8 +87,8 @@
         粗线: 分块(数据.等高线.filter(l => l[0] % 粗距 === 0).flatMap(l => 解(l[1])))
       };
       this.段路 = 数据.分天.map(t => { const p = new Path2D(); this.截(Math.min(t.起, t.止), Math.max(t.起, t.止)).forEach((q, i) => i ? p.lineTo(q[0], q[1]) : p.moveTo(q[0], q[1])); return p; });
-      /* 直：开放街图里只画了大概走向的长直线，地图上显示成断开的线 */
-      this.直路 = new Path2D(); (数据.直 || []).forEach(([a, b]) => this.截(a, b).forEach((q, i) => i ? this.直路.lineTo(q[0], q[1]) : this.直路.moveTo(q[0], q[1])));
+      /* 推：图上没有小路、按地形推算的路段，画成断开的线 */
+      this.推路 = new Path2D(); (数据.推 || []).forEach(([a, b]) => this.截(a, b).forEach((q, i) => i ? this.推路.lineTo(q[0], q[1]) : this.推路.moveTo(q[0], q[1])));
       this.全路 = new Path2D(); 数据.主线.forEach((q, i) => i ? this.全路.lineTo(q[0], q[1]) : this.全路.moveTo(q[0], q[1]));
 
       this.面 = document.createElement("canvas"); this.面.className = "图面"; this.面.setAttribute("aria-hidden", "true");
@@ -207,7 +217,9 @@
         末 = 指.size === 2 ? 双() : null;
         if (指.size) return;
         this.盒.classList.remove("拖动中");
-        if (e.type === "pointerup" && 动过 < 5) { this.选中(null); if (e.pointerType !== "mouse") this.探(位(e), 26); }
+        if (e.type === "pointerup" && 动过 < 5) {
+          const p = 位(e), 近 = this.圆点.map(([x, y, i]) => [Math.hypot(x - p[0], y - p[1]), i]).filter(q => q[0] < (e.pointerType === "mouse" ? 9 : 16)).sort((a, b) => a[0] - b[0])[0];
+          this.收层 && this.收层(); if (近) return this.选中(近[1]); this.选中(null); this.探(位(e), e.pointerType === "mouse" ? 14 : 26, true); }
         else if (performance.now() - 时 < 60 && Math.hypot(...速) > .15 && 慢动()) {
           let t0 = performance.now(), [vx, vy] = 速;
           const 滑 = t => {
@@ -239,7 +251,7 @@
       });
     }
     /* 找离指针最近的路线位置 */
-    探(p, 容 = 18) {
+    探(p, 容 = 18, 点了 = false) {
       if (this.d.总图 || !this.详) return;
       const l = this.d.主线; let 最 = 容 * 容, 果 = null;
       for (let i = 1; i < l.length; i++) {
@@ -250,24 +262,33 @@
         if (d < 最) { 最 = d; 果 = l[i - 1][2] + t * (l[i][2] - l[i - 1][2]); }
       }
       this.报(果);
+      if (点了 && 果 !== null && (this.d.推 || []).some(([a, b]) => 果 >= a && 果 <= b)) this.选.当点推 && this.选.当点推(果);
     }
     报(公里) { this.设点(公里); this.选.当移动 && this.选.当移动(公里); }
     设点(公里) { if (this.点 !== 公里) { this.点 = 公里; this.画(); } }
-    设天(i) { this.天 = i; this.画(); }
+    设天(i) {
+      this.天 = i; const t = this.d.分天[i];
+      this.当天 = t ? new Set(this.d.地点.map((p, j) => p.公里 >= Math.min(t.起, t.止) - .06 && p.公里 <= Math.max(t.起, t.止) + .06 ? j : -1)) : null;
+      this.标.forEach((b, j) => b.classList.toggle("他天", !!this.当天 && !this.当天.has(j))); this.排序(); this.画();
+    }
+    设层(键, 开) { 开 ? this.关层.delete(键) : this.关层.add(键); this.画(); }
+    /* 谁先占地方：选中的天在前，再按级别 */
+    排序() { const 地 = this.d.地点, 外 = j => this.当天 && !this.当天.has(j) ? 1 : 0; this.序 = 地.map((p, i) => i).sort((a, b) => 外(a) - 外(b) || 地[a].级 - 地[b].级 || 地[a].公里 - 地[b].公里); }
 
     /* ---------- 地点标记 ---------- */
     建标记() {
       this.标 = this.d.地点.map((p, i) => {
         const b = document.createElement("button");
-        b.type = "button"; b.className = "标 类" + p.类; b.dataset.级 = p.级;
-        b.setAttribute("aria-label", `${[p.名, p.俄, p.英].filter(Boolean).join("，")}${this.d.示意 ? "" : `，第 ${p.公里} 公里`}，海拔 ${p.海拔} 米`);
+        b.type = "button"; b.className = "标 类" + p.类; b.hidden = true; b.dataset.级 = p.级;
+        b.setAttribute("aria-label", `${[p.名, p.俄, p.英].filter(Boolean).join("，")}，第 ${p.公里} 公里，海拔 ${p.海拔} 米`);
         b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[p.类]}</svg>`;
         b.addEventListener("click", () => this.选中(this.开 === i ? null : i));
         this.标层.append(b); return b;
       });
+      this.排序();
     }
     选中(i, 飞过去 = false) {
-      this.开 = i; if (this.国) this.国.亮 = null;
+      this.开 = i; if (this.国) this.国.亮 = null; if (i !== null && this.收层) this.收层();
       this.标.forEach((b, j) => b.classList.toggle("选中", j === i));
       if (i !== null && 飞过去) { const p = this.d.地点[i]; this.跟随 = null; this.飞(p.x, p.y, Math.max(this.k, 2.4 / this.尺)); }
       this.选.当选中 && this.选.当选中(i === null ? null : this.d.地点[i]);
@@ -342,7 +363,7 @@
       c.setLineDash([]); c.setTransform(比, 0, 0, 比, 0, 0);
       this.占 = this.避让();
       if (this.详) this.画箭头(c);
-      if (this.国) this.国.放群(this.占); this.放标记(); this.画字(c); this.画比例尺(c); this.画图框(c);
+      if (this.国) this.国.放群(this.占); this.放标记(c); if (this.详) this.画公里(c); this.画字(c); this.画比例尺(c); this.画图框(c);
       if (this.点 !== null) {
         const q = this.在(this.点), [x, y] = this.屏(q[0], q[1]);
         c.beginPath(); c.arc(x, y, 8, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 3.5; c.strokeStyle = 墨; c.stroke();
@@ -362,17 +383,16 @@
       /* 主线：白边红线；看某一天时，其余天变细变淡 */
       c.setLineDash([]);
       c.strokeStyle = "rgba(255,255,255,.92)"; c.lineWidth = 7.4 / k; c.stroke(this.全路);
-      if (this.d.示意) c.setLineDash([9 / k, 7 / k]);
       if (this.天 < 0) { c.strokeStyle = 线红; c.lineWidth = 4 / k; c.stroke(this.全路); }
       else {
         c.strokeStyle = "#dc8d8f"; c.lineWidth = 3 / k; c.stroke(this.全路);
         c.strokeStyle = "#fff"; c.lineWidth = 8.6 / k; c.stroke(this.段路[this.天]);
         c.strokeStyle = 线红; c.lineWidth = 5 / k; c.stroke(this.段路[this.天]);
       }
-      if (this.d.直 && this.d.直.length) { c.lineCap = "butt"; c.setLineDash([5 / k, 8 / k]); c.strokeStyle = "#fff"; c.lineWidth = 5.4 / k; c.stroke(this.直路); c.lineCap = "round"; }
+      if ((this.d.推 || []).length) { c.lineCap = "butt"; c.setLineDash([5 / k, 8 / k]); c.strokeStyle = "#fff"; c.lineWidth = 5.4 / k; c.stroke(this.推路); c.lineCap = "round"; }
     }
     画箭头(c) {
-      if (this.d.往返 || this.d.示意) return;
+      if (this.d.往返) return;
       const 段 = 150 / this.k * this.d.米每像素 / 1000;
       c.strokeStyle = "#fff"; c.lineWidth = 1.7; c.lineCap = c.lineJoin = "round";
       for (let g = 段 / 2; g < this.d.全长; g += 段) {
@@ -382,18 +402,45 @@
         c.beginPath(); c.moveTo(x + Math.cos(r + 2.4) * s, y + Math.sin(r + 2.4) * s); c.lineTo(x + Math.cos(r) * s * .8, y + Math.sin(r) * s * .8); c.lineTo(x + Math.cos(r - 2.4) * s, y + Math.sin(r - 2.4) * s); c.stroke();
       }
     }
-    放标记() {
-      const 细 = this.k * this.尺, 限 = 细 > 1.7 ? 3 : 细 > .72 ? 2 : 1, 边 = 24, 放 = [];
-      const 序 = this.d.地点.map((p, i) => i).sort((a, b) => (b === this.开) - (a === this.开) || this.d.地点[a].级 - this.d.地点[b].级);
-      for (const i of 序) {
-        const p = this.d.地点[i], b = this.标[i], [x, y] = this.屏(p.x, p.y);
-        const 显 = this.详 && (p.级 <= 限 || i === this.开) && x > 边 && y > 边 && x < this.w - 边 && y < this.h - 边 && !放.some(q => Math.hypot(q[0] - x, q[1] - y) < 25);
-        b.hidden = !显;
-        if (!显) continue;
+    /* 沿主线每隔几公里写一个数 */
+    画公里(c) {
+      if (this.d.总图 || this.关层.has("公里")) return;
+      const 每 = 1000 / this.d.米每像素 * this.k, 隔 = [1, 2, 5, 10, 20, 50, 100].find(v => v * 每 >= 46) || 100, 天 = this.d.分天[this.天];
+      c.font = `700 11px ${黑}`; c.textAlign = "center"; c.textBaseline = "middle";
+      for (let g = 隔; g < this.d.全长 - 隔 * .15; g += 隔) {
+        const q = this.在(g), [x, y] = this.屏(q[0], q[1]); if (x < 30 || y < 30 || x > this.w - 30 || y > this.h - 30) continue;
+        const 半 = c.measureText(g).width / 2 + 4, u = this.在(g - 12 / 每), v = this.在(g + 12 / 每), 长 = Math.hypot(v[0] - u[0], v[1] - u[1]) || 1, 法 = [-(v[1] - u[1]) / 长, (v[0] - u[0]) / 长];
+        const 位 = [1, -1].map(s => { const d = 9 + Math.abs(法[0]) * 半 + Math.abs(法[1]) * 8; return [x + 法[0] * d * s, y + 法[1] * d * s]; }).find(([a, b]) => !this.占.some(p => a - 半 - 1 < p[2] && a + 半 + 1 > p[0] && b - 9 < p[3] && b + 9 > p[1]) && !this.圆点.some(p => Math.abs(p[0] - a) < 半 + 5 && Math.abs(p[1] - b) < 12));
+        if (!位) continue; const [cx, cy] = 位;
+        c.globalAlpha = 天 && (g < Math.min(天.起, 天.止) || g > Math.max(天.起, 天.止)) ? .5 : 1;
+        c.beginPath(); c.moveTo(x, y); c.lineTo(cx, cy); c.lineWidth = 1.2; c.strokeStyle = 线红; c.stroke(); c.beginPath(); c.arc(x, y, 2, 0, 7); c.fillStyle = "#fff"; c.fill();
+        c.beginPath(); c.rect(cx - 半, cy - 7.5, 半 * 2, 15); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 1.2; c.strokeStyle = 线红; c.stroke(); c.fillStyle = "#8f1420"; c.fillText(g, cx, cy + .5);
+        this.占.push([cx - 半, cy - 8, cx + 半, cy + 8]);
+      }
+      c.globalAlpha = 1;
+    }
+    /* 放得够大才显示带图标的标记；小的时候只画圆点。选中某一天时，那一天的点提前显示 */
+    放标记(c) {
+      const 细 = this.k * this.尺, 级限 = v => v > .95 ? 4 : v > .42 ? 3 : v > .25 ? 2 : 1, 限 = 级限(细), 天限 = this.当天 ? Math.max(限, 级限(细 * 2)) : 限, 边 = 24, 放 = [], 地 = this.d.地点;
+      this.圆点 = [];
+      const 看 = i => {
+        const p = 地[i], b = this.标[i], x = (p.x - this.x) * this.k + this.w / 2, y = (p.y - this.y) * this.k + this.h / 2, 开 = i === this.开;
+        const 在内 = this.详 && x > 边 && y > 边 && x < this.w - 边 && y < this.h - 边 && (开 || !this.关层.has(层归[p.类]));
+        const 显 = 在内 && (开 || p.级 <= (this.当天 && this.当天.has(i) ? 天限 : 限) && !放.some(q => Math.abs(q[0] - x) < 25 && Math.abs(q[1] - y) < 25 && Math.hypot(q[0] - x, q[1] - y) < 25));
+        if (b.hidden === 显) b.hidden = !显;
+        if (!显) { if (在内 && 点色[p.类] && x > 30 && y > 30) this.圆点.push([x, y, i]); return; }
         放.push([x, y, i]); b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
         this.占.push([x - 14, y - 14, x + 14, y + 14]);
+      };
+      if (this.开 !== null) 看(this.开);
+      for (const i of this.序) if (i !== this.开) 看(i);
+      const 小 = 细 < .12 ? 2.6 : 细 < .25 ? 3.2 : 4, 画过 = [];
+      this.圆点 = this.圆点.filter(([x, y]) => { if (画过.some(q => Math.abs(q[0] - x) < 小 * 2 && Math.abs(q[1] - y) < 小 * 2) || 放.some(q => Math.hypot(q[0] - x, q[1] - y) < 14)) return false; 画过.push([x, y]); return true; });
+      for (const [x, y, i] of this.圆点) {
+        const 类 = 地[i].类; c.globalAlpha = this.当天 && !this.当天.has(i) ? .4 : 1;
+        c.beginPath(); c.arc(x, y, 小, 0, 7); c.fillStyle = 点色[类]; c.fill(); c.lineWidth = 类 === "扎营" ? 1.8 : 1.2; c.strokeStyle = 类 === "扎营" ? "#2c5f3f" : "#fff"; c.stroke();
       }
-      this.已放 = 放;
+      c.globalAlpha = 1; this.已放 = 放;
     }
     画字(c) {
       const 撞 = f => this.占.some(g => f[0] < g[2] && f[2] > g[0] && f[1] < g[3] && f[3] > g[1]);
@@ -434,7 +481,7 @@
       const 细 = this.k * this.尺, 限 = 细 > 1.5 ? 3 : 细 > .75 ? 2 : 1;
       for (const [x, y, i] of this.已放) {
         const p = this.d.地点[i];
-        if (p.类 === "水源" && i !== this.开) continue;
+        if ((/^(水源|取水|扎营|过河|桥|补给)$/.test(p.类) && p.自 || p.自 && 细 < 1.2) && i !== this.开 || p.类 === "水源" && i !== this.开) continue;
         写(p.名, x, y, { 体: `600 ${p.级 === 1 ? 14 : 13}px ${黑}`, 高: 17, 位: 四周, 距: 17, 色: 墨, 副色: "#4d625d", 边: 4 }, p.级 === 1 || 细 > 1.2 ? p.俄 : "");
       }
       for (const [n, x, y, t, 级, 原] of this.d.地名) {
@@ -449,6 +496,7 @@
         画峰(n, ...this.屏(x, y), 高, 原, 细 > .75);
       }
       if (this.国) this.国.画名(写, 式);
+      this.画线名(c, 细, 撞);
       if (细 > 1.1) {
         c.font = `500 11px ${黑}`; c.textAlign = "center"; c.textBaseline = "middle";
         for (const [x, y, r, L] of this.d.等高注记) {
@@ -457,6 +505,29 @@
           c.save(); c.translate(sx, sy); c.rotate(r); c.lineWidth = 3; c.strokeStyle = "rgba(246,244,236,.9)"; c.strokeText(L, 0, 0); c.fillStyle = `rgb(${棕})`; c.fillText(L, 0, 0); c.restore();
           this.占.push([sx - 60, sy - 60, sx + 60, sy + 60]);
         }
+      }
+    }
+    /* 河、溪、小路的名字顺着线写；同名的隔远一点再写 */
+    画线名(c, 细, 撞) {
+      if (this.关层.has("线名")) return; const 写过 = [];
+      /* 离主线太近的名字往外挪，别压在红线上：先记下每个名字到主线最近一点的方向 */
+      this.名偏 ||= (this.d.线名 || []).map(([, x, y]) => { let 近 = 1e9, 果 = [0, 0]; for (const q of this.d.主线) { const d = Math.hypot(x - q[0], y - q[1]); if (d < 近) { 近 = d; 果 = [x - q[0], y - q[1]]; } } return 果; });
+      for (const [号, [名, x, y, 角, 种]] of (this.d.线名 || []).entries()) {
+        if (细 < (种 === "河" ? .45 : 种 === "路" ? .9 : 1.1)) continue;
+        const [sx, sy] = this.屏(x, y); if (sx < 40 || sy < 40 || sx > this.w - 40 || sy > this.h - 40) continue;
+        if (写过.some(q => q[0] === 名 && Math.hypot(q[1] - sx, q[2] - sy) < 240)) continue;
+        c.font = 种 === "路" ? `600 11px ${黑}` : `700 ${种 === "河" ? 13 : 12}px ${宋}`;
+        let a = 角; while (a > Math.PI / 2) a -= Math.PI; while (a < -Math.PI / 2) a += Math.PI;
+        const w = c.measureText(名).width / 2 + 2, bx = Math.abs(Math.cos(a)) * w + Math.abs(Math.sin(a)) * 8, by = Math.abs(Math.sin(a)) * w + Math.abs(Math.cos(a)) * 8, 法 = [-Math.sin(a), Math.cos(a)], 向 = this.名偏[号], 近 = Math.hypot(...向) * this.k, 侧 = 法[0] * 向[0] + 法[1] * 向[1] < 0 ? -1 : 1;
+        let f = null, cx = 0, cy = 0;
+        for (const 退 of 近 < 16 ? [16 - 近, -16 - 近] : [0, 11, -11]) { for (const 顺 of [0, 44, -44]) {
+          cx = sx + 法[0] * 退 * 侧 + Math.cos(a) * 顺; cy = sy + 法[1] * 退 * 侧 + Math.sin(a) * 顺; const g = [cx - bx, cy - by, cx + bx, cy + by];
+          if (g[0] > 22 && g[1] > 22 && g[2] < this.w - 22 && g[3] < this.h - 22 && !撞(g)) { f = g; break; }
+        } if (f) break; }
+        if (!f) continue;
+        c.save(); c.translate(cx, cy); c.rotate(a); if (种 !== "路") c.transform(1, 0, -.2, 1, 0, 0); c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round"; c.lineWidth = 3;
+        c.strokeStyle = 种 === "路" ? "rgba(250,248,240,.92)" : "rgba(233,247,249,.88)"; c.strokeText(名, 0, 0); c.fillStyle = 种 === "路" ? "#6b3d7a" : 水蓝; c.fillText(名, 0, 0); c.restore();
+        this.占.push(f); 写过.push([名, sx, sy]);
       }
     }
     画比例尺(c) {
@@ -499,8 +570,21 @@
       this.满钮 = 钮(开形, "地图铺满屏幕", () => this.切满屏(), "图形钮"); this.满形 = [开形, 收形];
       this.说条 = document.createElement("div"); this.说条.className = "图说"; this.说条.hidden = true; this.说条.setAttribute("role", "status");
       const 署 = document.createElement("div"); 署.className = "图署"; 署.innerHTML = '地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">开放街图（OpenStreetMap）</a> 贡献者';
-      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字")), 组("下", this.定位钮, this.满钮), 署, this.说条);
+      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字")), 组("下", this.d.总图 ? null : this.建层钮(钮), this.定位钮, this.满钮), 署, this.说条); if (this.层框) this.盒.append(this.层框);
       addEventListener("popstate", () => { if (this.满) this.设满屏(false); });
+    },
+    /* 图层开关，也当图例用 */
+    建层钮(钮) {
+      const 框 = this.层框 = document.createElement("div"); 框.className = "层框"; 框.hidden = true; 框.setAttribute("role", "group"); 框.setAttribute("aria-label", "地图上显示什么");
+      const 钮层 = 钮("图层", "", () => 切(框.hidden), "字"), 切 = v => { 框.hidden = !v; 钮层.setAttribute("aria-expanded", v); if (v) this.选中(null); this.画(); };
+      钮层.setAttribute("aria-expanded", "false"); this.收层 = () => { if (!框.hidden) 切(false); };
+      for (const [键, 名, 形类, 类们] of 图层) {
+        const n = 类们.length ? this.d.地点.filter(p => 类们.includes(p.类)).length : 1; if (!n || 键 === "线名" && !(this.d.线名 || []).length) continue;
+        const b = 钮(`<span class="标样 ${形类 ? "类" + 形类 : "字样 样" + 键}">${形类 ? `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[形类]}</svg>` : 键 === "公里" ? "10" : "河"}</span><span>${名}</span><small>${类们.length ? n + " 处" : ""}</small>`, "", () => { const 开 = this.关层.has(键); this.设层(键, 开); b.setAttribute("aria-pressed", 开); });
+        b.setAttribute("aria-pressed", "true"); 框.append(b);
+      }
+      if ((this.d.推 || []).length) { const p = document.createElement("p"); p.innerHTML = '<i></i>断开的红线：图上没有小路，按地形推算'; 框.append(p); }
+      return 钮层;
     },
     说(话, 秒 = 5) { clearTimeout(this.说号); this.说条.textContent = 话; this.说条.hidden = !话; if (话 && 秒) this.说号 = setTimeout(() => { this.说条.hidden = true; this.画(); }, 秒 * 1000); this.画(); },
     /* 手机的“返回”先退出满屏，不会直接离开这一页 */

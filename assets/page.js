@@ -41,10 +41,17 @@
   const 地卡 = 造("div", { class: "地卡", hidden: true, role: "status" });
   const 图 = new window.徒步地图(盒, D, window.路线目录 + D.底图, {
     当移动: k => 剖.指(k, false),
+    /* 点在推算的路段上：说明这里没有路 */
+    当点推: k => {
+      const 在 = ([a, b]) => k >= a && k <= b, 直 = (D.直段 || []).find(在), 推 = D.推.find(在), 字 = q => `第 ${(+q[0]).toFixed(1)}–${(+q[1]).toFixed(1)} 公里`;
+      地卡.hidden = false; 地卡.replaceChildren(造("strong", null, 直 ? "这里没有路，只表示大致方向" : "图上没有小路，走向是推算的"), 造("span", { class: "数" }, 字(直 || 推)),
+        造("p", null, 直 ? `${直[2]}。线接近笔直，不是真有这样一条路，不要照着线走，到了现场看地形和路迹。` : "按山谷和坡度算出来的，没有实地走过。到了现场看路迹和地形，不要照着线直走。"),
+        造("button", { type: "button", "aria-label": "关闭", 点: () => 图.选中(null) }, "×"));
+    },
     当选中: p => {
       地卡.hidden = !p; 地卡.replaceChildren();
       if (!p) return;
-      地卡.append(造("strong", null, p.名), 外(p.俄, p.英), 造("span", { class: "数" }, (D.示意 ? "" : `第 ${p.公里} 公里，`) + `海拔 ${D.示意 ? "约 " : ""}${数(p.海拔)} 米` + (!D.示意 && p.偏 > 120 ? `，离主路约 ${Math.round(p.偏 / 10) * 10} 米` : "")), 造("p", null, p.注),
+      地卡.append(造("strong", null, p.名), ...[外(p.俄, p.英)].filter(Boolean), 造("span", { class: "数" }, `第 ${p.公里} 公里，海拔 ${数(p.海拔)} 米` + (p.偏 > 120 ? `，离主路约 ${Math.round(p.偏 / 10) * 10} 米` : "")), 造("p", null, p.注),
         造("button", { type: "button", "aria-label": "关闭", 点: () => 图.选中(null) }, "×"));
       剖.指(p.公里, true);
     }
@@ -61,11 +68,11 @@
       写附近();
     }).catch(e => { 全国事 = null; throw e; });
   }
-  const 去地点 = p => { if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(D.地点.indexOf(p), true); };
+  const 去地点 = p => { if (现天 >= 0 && !图.当天.has(D.地点.indexOf(p))) 看天(-1); if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(D.地点.indexOf(p), true); };
 
   /* ---------- 海拔剖面 ---------- */
   const 剖 = (() => {
-    const 框 = $("剖面"); 框.hidden = !!D.无剖面; 框.parentNode.classList.toggle("无剖", !!D.无剖面); const 读 = 造("div", { class: "剖读", hidden: true }), 高 = D.剖面.海拔, 步 = D.剖面.步长;
+    const 框 = $("剖面"); const 读 = 造("div", { class: "剖读", hidden: true }), 高 = D.剖面.海拔, 步 = D.剖面.步长;
     const 在 = k => { const i = Math.min(k / 步, 高.length - 1), a = Math.floor(i), b = Math.min(a + 1, 高.length - 1); return 高[a] + (高[b] - 高[a]) * (i - a); };
     const 底 = Math.floor((Math.min(...高) - 60) / 200) * 200, 顶 = Math.ceil((Math.max(...高) + 60) / 200) * 200;
     let v, X, Y, 针, 点, 亮, W = 0, H = 0, 天 = -1;
@@ -92,7 +99,7 @@
         if (D.分天.length === 1 || (D.往返 && t.起 > t.止)) return;
         if (i) S("line", { x1: X(t.起), x2: X(t.起), y1: 8, y2: h - B, stroke: "#17302c", "stroke-width": 1, "stroke-dasharray": "2 3" }, v);
         const 字 = S("text", { x: (X(t.起) + X(t.止)) / 2, y: 18, "text-anchor": "middle", class: "天名" }, v);
-        字.textContent = X(t.止) - X(t.起) < 54 ? i + 1 : `第 ${i + 1} ${N.按段 ? "段" : "天"}`;
+        if (X(t.止) - X(t.起) < 12) 字.setAttribute("visibility", "hidden"); 字.textContent = X(t.止) - X(t.起) < 54 ? i + 1 : `第 ${i + 1} 天`;
         字.addEventListener("click", () => { 看天(i); 图.看(t.起, t.止); });
       });
       S("path", { d: 线(0, D.全长), fill: "none", stroke: "#0b6f86", "stroke-width": 2, "stroke-linejoin": "round" }, v);
@@ -137,12 +144,71 @@
   function 看天(i) { 现天 = i; 图.设天(i); 剖.亮天(i); 天块.forEach((e, j) => e.classList.toggle("在看", j === i)); }
   const 飞天 = i => { 看天(i); 图.选中(null); 图.看(D.分天[i].起, D.分天[i].止); };
 
+  /* ---------- 每天的数字 ---------- */
+  const 推段 = D.推 || [], 段字 = ([a, b]) => `第 ${(+a).toFixed(1)}–${(+b).toFixed(1)} 公里`;
+  const 到图 = () => { if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); };
+  const 看段 = (a, b) => { 看天(-1); 图.选中(null); 图.看(a, b); 到图(); };
+  const 路面名 = { 小: "小路", 土: "土路", 乡: "乡村公路", 公: "公路", 推: "图上没有小路，按地形推算" };
+  const 半时 = h => h < 1 ? `${Math.max(10, Math.round(h * 6) * 10)} 分钟` : `${Math.round(h * 2) / 2} 小时`, 分字 = m => m < 60 ? `${m} 分钟` : `${Math.floor(m / 60)} 小时${m % 60 ? ` ${m % 60} 分` : ""}`;
+  /* 中文和外文之间空一格 */
+  const 接 = (...子) => 子.filter(Boolean).reduce((a, b) => a + (/[\u0400-\u04ffA-Za-z0-9]$/.test(a) && /^[\u4e00-\u9fff]/.test(b) || /[\u4e00-\u9fff]$/.test(a) && /^[\u0400-\u04ffA-Za-z0-9]/.test(b) ? " " : "") + b, "");
+  const 水边 = (名, 近) => 近 && 名 ? 接(名, 近 === "湖" ? (/湖$/.test(名) ? "边" : "湖边") : (/河$/.test(名) ? "边" : "河边")) : "";
+  /* 过夜的地方：短名（写进标题）和一句说明 */
+  function 夜(t) {
+    const s = t.宿 || {}, 名 = s.名 || s.俄 || "", 边 = 水边(名, s.近);
+    if (s.类 === "名" || s.类 === "村") return { 短: 名, 句: s.类 === "村" ? 接(名, /村$/.test(名) ? "。能不能借宿，到了要问。" : "村。能不能借宿，到了要问。") : 接(名, "。") };
+    if (s.类 === "营") return { 短: 边 || 名, 句: 接("图上标注的", s.标 || "露营地", 边 ? "，在" : "", 边, "。") };
+    if (s.类 === "平") return { 短: 边 || 名, 句: 接("按地形推算的一块平地", 边 ? "，在" : "", 边, "。没有实地看过，到了先看地面平不平、会不会涨水或落石。") };
+    return { 短: 边 || 名, 句: 接("附近没有找到标注的营地，也没有推算出合适的平地", 边 ? "，位置在" : "", 边, "。要自己提前或多走一段找地方。", s.水 ? `离最近的常年水直线约 ${Math.round(s.水 / 10) * 10} 米。` : "图上附近没有常年水，要提前背够过夜的水。") };
+  }
+  /* 手写的一天没写住处时，用当天终点附近标着的营地或平地 */
+  function 夜处(i) {
+    const s = D.分天[i]; if (s.宿) return 夜(s).句;
+    const 近 = D.地点.filter(p => (p.类 === "营地" || p.类 === "扎营") && Math.abs(p.公里 - s.止) < 1.5).sort((a, b) => (a.类 === "扎营") - (b.类 === "扎营") || Math.abs(a.公里 - s.止) - Math.abs(b.公里 - s.止))[0];
+    return 近 ? `当天终点附近有${近.类 === "扎营" ? "一块按地形推算的平地" : 接("", 近.名)}，在第 ${近.公里.toFixed(1)} 公里。` : `当天走到第 ${s.止.toFixed(1)} 公里，附近图上没有标营地。`;
+  }
+  function 自题(i) {
+    const t = D.分天[i], 末 = i === D.分天.length - 1, 起 = i ? 夜(D.分天[i - 1]).短 : 水边(t.始, t.始近) || t.始 || "", 夜止 = 夜(t).短, 止 = 末 && (!t.宿 || t.宿.类 === "无") ? "" : 夜止, a = t.起.toFixed(1), b = t.止.toFixed(1);
+    if (!起 && !止) return `第 ${a} 公里到第 ${b} 公里`;
+    if (起 === 止) return 接(`第 ${a} 到 ${b} 公里，`, 起);
+    return 接(起 || `第 ${a} 公里`, "到", 止 || (末 ? "终点" : `第 ${b} 公里`));
+  }
+  /* 一天的数字：往返且只有一天的，D.分天 是单程，这里换成来回 */
+  function 日数(i) {
+    const s = D.分天[i], 双 = 倍 === 2, 升 = 双 ? s.升 + s.降 : s.升, 降 = 双 ? s.升 + s.降 : s.降, 里 = 双 ? s.里 * 2 : s.里, t = N.行程[i] || {};
+    return { 里, 升, 降, 双, 时: t.用时 ? String(t.用时).replace(/（.*?）/g, "") : "约 " + 半时(双 ? 里 / 4 + 升 / 450 : s.时), 估: !t.用时 || /估|推算/.test(t.用时) };
+  }
+  function 数格(i) {
+    const s = D.分天[i], d = 日数(i), 格 = (名, 值, 位, 类) => 造("div", { class: 类 }, 造("dt", null, 名), 造("dd", null, 造("b", null, 值), 位 ? " " + 位 : null));
+    return 造("dl", { class: "数格" }, 格(d.双 ? "来回距离" : "距离", 公里字(d.里), "公里"), 格("上升", 数(d.升), "米"), 格("下降", 数(d.降), "米"),
+      格("最高点", 数(s.高), "米"), 格(d.双 ? "起点海拔" : "起点海拔", 数(s.起高), "米"), 格(d.双 ? "折返点海拔" : "终点海拔", 数(s.止高), "米"), 格("用时", d.时, d.估 ? "（推算，不含休息）" : "", "宽"));
+  }
+  function 日况(i, 过夜) {
+    const s = D.分天[i], 双 = 倍 === 2, 路项 = Object.entries(s.路 || {}).filter(([, v]) => v >= .05).map(([k, v]) => [k, +(双 ? v * 2 : v).toFixed(1)]), 干 = s.干;
+    // 四舍五入差的一点补到最长的那项，加起来就等于当天距离；差得多的是当天去了再回，同一段只算了一次，要写明
+    const 差 = +(+(双 ? s.里 * 2 : s.里).toFixed(1) - 路项.reduce((a, [, v]) => a + v, 0)).toFixed(1), 重 = 差 > .5; if (路项.length && !重) 路项.reduce((a, b) => b[1] > a[1] ? b : a)[1] += 差;
+    const 路 = 路项.map(([k, v]) => `${路面名[k] || k} ${v.toFixed(1)} 公里`).join("；") + (重 ? "。去了再原路回来的路段只算了一次" : "");
+    let 干字 = "没有超过 500 米的无水路段";
+    if (干) { const 到头 = 双 && 干[1] >= D.全长 - .15, 长 = (干[1] - 干[0]) * (到头 ? 2 : 1); 干字 = [`最长 ${长.toFixed(1)} 公里没有水：`, 造("button", { type: "button", class: "链", 点: () => 看段(干[0], 干[1]) }, s.起 > s.止 ? `第 ${干[1].toFixed(1)} 到 ${干[0].toFixed(1)} 公里` : `第 ${干[0].toFixed(1)} 到 ${干[1].toFixed(1)} 公里`), 到头 ? "，走到头再折回来都没有" : ""]; }
+    const 河 = [s.河 ? `${s.河} 处没有桥，或图上没标桥` : "", s.桥 ? `${s.桥} 处有桥` : ""].filter(Boolean).join("；") || "图上没有要过的河";
+    return 造("dl", { class: "日况" }, [["路面", 路 || "图上没有写"], ["取水", [s.水 ? `${s.水} 处。` : "图上没有找到取水点。", 干字]], ["过河", 河 + (双 && (s.河 || s.桥) ? "。来回各过一次" : "")], 过夜 ? ["过夜", 过夜] : null].filter(Boolean).map(([a, b]) => 造("div", null, 造("dt", null, a), 造("dd", null, b))));
+  }
+  const 站名 = n => { const m = /^过(桥|河)(：(.+))?$/.exec(n || ""); return !m ? n : m[1] === "桥" ? (m[3] ? 接(m[3], "上的桥") : "一座桥") : m[3] ? 接(m[3], "过河处") : "过河处"; };
+  /* 逐段路书 */
+  function 路书(i, 展开) {
+    const s = D.分天[i], 行 = s.程 || []; if (!行.length) return null; let 前 = s.起;
+    return 造("details", { class: "路书", open: 展开 }, 造("summary", null, `逐段怎么走（${行.length} 小段）`), 倍 === 2 ? 造("p", { class: "提示" }, "下面是去程，回程反过来走，上升和下降对调。") : null,
+      造("ol", null, 行.map(([名, 到, 里, 升, 降, 分, 面, 水], j) => { const 从 = 前; 前 = 到; const 名字 = 站名(名) || (i === D.分天.length - 1 ? (倍 === 2 ? "折返点" : "终点") : "当天终点");
+        return 造("li", null, 造("button", { type: "button", 点: () => { 看天(i); 图.选中(null); 图.看(从, 到); 到图(); } }, 造("span", { class: "到" }, 造("b", null, "到" + (/^[\u4e00-\u9fff]/.test(名字) ? "" : " ") + 名字), 造("span", null, `第 ${到.toFixed(1)} 公里`)),
+          造("span", { class: "细" }, [`${里.toFixed(1)} 公里`, `上升 ${升} 米`, `下降 ${降} 米`, `约 ${分字(分)}`, 路面名[面] || 面].map(x => 造("span", null, x)), 造("span", { class: 水 ? "有水" : "没水" }, 水 ? "有水" : "没有水")))); })));
+  }
+
   /* ---------- 轨迹文件 ---------- */
   async function 下轨迹() {
     const 净 = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     const 高 = k => { const a = D.剖面.海拔; return a[Math.min(a.length - 1, Math.round(k / D.剖面.步长))]; };
     const x = ['<?xml version="1.0" encoding="UTF-8"?>', '<gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">',
-      `<metadata><name>${净(D.名称 + (D.英名 ? " / " + D.英名 : ""))}</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>`];
+      `<metadata><name>${净(D.名称 + (D.英名 ? " / " + D.英名 : ""))}</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。${推段.length ? "这些地方图上没有小路，是按地形推算的：" + 推段.map(段字).join("，") + "。" : ""}取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>`];
     for (const p of D.地点) { const [a, b] = 图.经纬(p.x, p.y); x.push(`<wpt lat="${a.toFixed(6)}" lon="${b.toFixed(6)}"><ele>${p.海拔}</ele><name>${净(p.名 + (p.英 ? " / " + p.英 : ""))}</name><desc>${净([p.俄, p.注].filter(Boolean).join("；"))}</desc></wpt>`); }
     x.push(`<trk><name>${净(D.名称 + (D.英名 ? " / " + D.英名 : ""))}</name><trkseg>`);
     for (const q of D.主线) { const [a, b] = 图.经纬(q[0], q[1]); x.push(`<trkpt lat="${a.toFixed(6)}" lon="${b.toFixed(6)}"><ele>${高(q[2])}</ele></trkpt>`); }
@@ -161,7 +227,6 @@
   const 可亮 = 行 => 造("ul", { class: "给司机" }, 行.map(([中, 文, 英]) => 造("li", null, 造("button", { type: "button", 点: () => 亮字(中, 文, 英) }, 造("span", null, 中, 英 ? 造("small", { lang: "en" }, 英) : null), 造("i", { lang: "ru" }, 文)))));
   /* 电话号码做成能直接拨的链接 */
   const 电话 = 文 => 文.split(/(\+996[\d ]{9,}\d|\+86 10 12308|\b1(?:12|03)\b)/).map((x, i) => i % 2 ? 造("a", { href: "tel:" + x.replace(/ /g, "") }, x) : x);
-  const 实 = D.实数 || {}, 天字 = N.按段 ? "段" : "天";
   const T = N.交通 || {}, 一日 = D.分天.length === 1, 倍 = D.往返 && 一日 ? 2 : 1;
   const 总里 = 一日 ? D.全长 * 倍 : D.分天.reduce((v, t) => v + (t.里 ?? Math.abs(t.止 - t.起)), 0);
   const 公里字 = v => v >= 100 ? Math.round(v) : v.toFixed(1), 约 = v => v > 300 ? Math.round(v / 50) * 50 : Math.round(v / 10) * 10;
@@ -180,13 +245,14 @@
   }
 
   /* 线路从哪来、有多准：按地图数据自动写 */
-  const 路名 = { path: "小路", footway: "小路", bridleway: "小路", steps: "小路", track: "土路", unclassified: "乡村公路", service: "乡村公路", residential: "村镇街道", tertiary: "公路", secondary: "公路", primary: "公路", trunk: "公路", 溪: "沿溪谷（图上没有小路）" };
+  const 路名 = { path: "小路", footway: "小路", bridleway: "小路", steps: "小路", track: "土路", unclassified: "乡村公路", service: "乡村公路", residential: "村镇街道", tertiary: "公路", secondary: "公路", primary: "公路", trunk: "公路", 溪: "图上没有小路、按地形推算", 推: "图上没有小路、按地形推算" };
   const 路况 = {}; for (const [k, v] of Object.entries(D.路类 || {})) { const n = 路名[k] || "其他"; 路况[n] = (路况[n] || 0) + v; }
   const 路况字 = Object.entries(路况).filter(([, v]) => v > .05).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v.toFixed(1)} 公里`).join("、");
   const 可信 = [
-    ["路线走向", D.示意 ? "这是示意线：把公开资料里提到的村镇、垭口和湖泊连起来，不是官方轨迹。只能看大致走向，不能拿来导航。"
-      : (路况字 ? `按公开资料里的起终点和途经点，沿开放街图（OpenStreetMap）的路连成：${路况字}。` : "来自开放街图（OpenStreetMap）里已经标好的整条步道。") + (D.补直 > 0 ? `图上断开的地方共约 ${D.补直 < 100 ? D.补直 : Math.round(D.补直 / 10) * 10} 米，用直线补上。` : "")],
-    D.示意 ? ["里程和海拔", (D.无剖面 ? "因为是示意线，这里不画海拔剖面。" : "因为是示意线，地图下面的海拔剖面只表示大致高低。") + "页面里的里程和爬升来自资料，不是量出来的。"] : ["里程和海拔", "里程按地图线形量，海拔用公开高程数据算。手表记录常会多出一成左右，安排时间要留余量。"],
+ ["路线走向", (路况字 ? `按公开资料里的起终点和途经点，沿开放街图（OpenStreetMap）的路连成：${路况字}。` : "来自开放街图（OpenStreetMap）里已经标好的整条步道。") + (推段.length ? "推算的地方在地图上是断开的红线，真实走法可能不同。" : "")],
+    ["里程和海拔", "里程按地图线形量，海拔用公开高程数据算。手表记录常会多出一成左右，安排时间要留余量。"],
+    ["推算的用时", "按每小时走 4 公里、每上升 450 米加 1 小时算，不含休息、过河和等天气。"],
+    ["取水、过河和平地", "取水点和过河处按开放街图里的河、溪、泉眼算出，可扎营的平地按坡度和离水远近算出，都没有实地看过。小溪到夏末可能干。"],
     ...(N.可信度 || []),
     ["没做到的", "没有实地走过。桥、营地、班车和价格每年都可能变，出发前请在当地再问一次。"]
   ];
@@ -198,53 +264,70 @@
     T.回 ? [造("h3", null, T.回.题 || "从终点回来"), 段(T.回.文, T.回.源)] : null,
     T.地名 ? [造("h3", null, "给司机看"), 造("p", null, "点一下放大成整屏，直接把手机递给司机。"), 可亮(T.地名)] : null];
 
+  /* 清单太长时，后面的收起来 */
+  function 收长(项, 限, 包, 位 = "处") { return 项.length <= 限 + 2 ? 包(项) : [包(项.slice(0, 限)), 造("details", { class: "还有" }, 造("summary", null, `还有 ${项.length - 限} ${位}，点开看全部`), 包(项.slice(限)))]; }
   const 头部 = 造("header", null, 造("h1", { class: /[^\s：–（）]{9,}/.test(N.名称 || D.名称) ? "可断" : null }, (N.名称 || D.名称).replace(/第 (\d+) 段/, "第\u00a0$1\u00a0段")), 造("p", { class: "外名" }, D.俄名 ? 造("span", { lang: "ru" }, D.俄名) : null, D.英名 ? 造("span", { lang: "en" }, D.英名) : null),
     造("p", { class: "短句" }, N.短句),
-    造("p", { class: "总数" }, N.总数 || (D.示意 ? (实.公里 ? `约 ${数(实.公里)} 公里${实.升 ? `，累计爬升约 ${数(实.升)} 米` : ""}（资料数字）` : "里程以当地资料为准") : 0) || `${倍 === 2 ? "往返 " : ""}${总里 < 20 ? +总里.toFixed(1) : Math.round(总里)} 公里，${一日 ? (N.时长 || "当天走完") : N.按段 ? `分 ${D.分天.length} 段，要走 ${N.按段}` : `走 ${D.分天.length} 天`}，累计爬升约 ${数(约(倍 === 2 ? D.总升 + D.总降 : D.分天.reduce((v, t) => v + t.升, 0)))} 米`),
+    造("p", { class: "总数" }, N.总数 || `${倍 === 2 ? "往返 " : ""}${总里 < 20 ? +总里.toFixed(1) : Math.round(总里)} 公里，${一日 ? (N.时长 || "当天走完") : `${D.推分天 ? "推算分成" : "走"} ${D.分天.length} 天`}，累计爬升约 ${数(约(倍 === 2 ? D.总升 + D.总降 : D.分天.reduce((v, t) => v + t.升, 0)))} 米`),
     N.警告 ? 造("div", { class: "警告", role: "note" }, 造("h3", null, N.警告.题), 段(N.警告.文, N.警告.源)) : null,
     条目(N.概况),
     N.先看 ? 造("div", { class: "先看" }, 造("h3", null, `先知道这${"零一两三四五"[N.先看.length]}件事`), 造("ul", null, N.先看.map(t => 造("li", null, t)))) : null,
-    D.示意 ? null : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地和水源，地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。")),
+    D.不给轨迹 ? 造("div", { class: "先看" }, 造("h3", null, "这条路线不提供轨迹文件"), 造("p", null, D.不给轨迹)) : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地、取水点和过河处，" + (推段.length ? "文件里写明了哪几段是推算的，" : "") + "地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。")),
     离线块,
-    (D.直 || []).length ? 造("div", { class: "先看" }, 造("h3", null, "有几段轨迹只画了直线"), 造("p", null, "地图上断开的红线，是开放街图里只画了大概走向的地方，真实小路会弯，也可能要绕开陡坡。走到这里看路迹和地形，不要照着轨迹直走。点一下看位置："),
-      造("p", { class: "直段" }, D.直.map(([a, b]) => 造("button", { type: "button", 点: () => { 看天(-1); 图.选中(null); 图.看(a, b); if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); } }, `第 ${a.toFixed(1)}–${b.toFixed(1)} 公里`)))) : null);
-  const 沿途 = 点 => 点.length ? 造("ul", { class: "途中" + (D.示意 ? " 无里" : "") }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, D.示意 ? null : 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))) : null;
-  /* 开放街图里自动标出的营地、泉眼：平时收成一行，免得把行程拉得太长 */
+ 推段.length ? 造("div", { class: "先看" }, 造("h3", null, "这几段图上没有小路，按地形推算"), 造("p", null, "地图上断开的红线，是照着山谷和坡度算出来的走向，没有实地验证过。走到这里看路迹和地形，不要照着线直走。点一下看位置："), 收长(推段.map(q => 造("button", { type: "button", 点: () => 看段(...q) }, 段字(q))), 8, 段 => 造("p", { class: "直段" }, 段), "段"),
+      (D.直段 || []).length ? 造("p", null, `其中这几段看上去接近笔直：${D.直段.map(q => 段字(q) + "（" + q[2] + "）").join("；")}。这里没有路，线只表示大致方向。`) : null) : null);
+  const 沿途 = 点 => 点.length ? 造("ul", { class: "途中" }, 点.map(p => 造("li", { class: p.自 ? "自" : null }, 造("button", { type: "button", 点: () => 去地点(p) }, 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, p.名.includes("：") && p.俄 && p.名.includes(p.俄) ? null : 外(p.俄, p.英), p.自 ? null : 造("small", null, p.注)))))) : null;
+  /* 自动标出的营地、取水点、过河处：平时收成一行，免得把行程拉得太长 */
   const 收起 = 点 => {
     if (点.length < 3) return 沿途(点);
-    const 计 = {}; for (const p of 点) { const n = { 营地: /住宿|客栈|宾馆/.test(p.名) ? "住宿点" : "营地", 水源: "山泉", 休息: "观景或歇脚点" }[p.类] || p.类; 计[n] = (计[n] || 0) + 1; }
+    const 计 = {}; for (const p of 点) { const n = { 营地: /住宿|客栈|宾馆/.test(p.名) ? "住宿点" : "营地", 水源: "山泉", 休息: "观景或歇脚点", 取水: "取水点", 过河: "没有桥的过河处", 扎营: "推算的平地", 补给: "小店或餐馆" }[p.类] || p.类; 计[n] = (计[n] || 0) + 1; }
     return 造("details", { class: "还有" }, 造("summary", null, "地图上还标了 " + Object.entries(计).map(([n, k]) => `${k} 个${n}`).join("、")), 沿途(点));
   };
+  const 大段 = N.分段 || [];
+  /* ---------- 露营、取水和过河：带公里数的清单 ---------- */
+  function 营水栏() {
+    const 全 = D.地点.slice().sort((a, b) => a.公里 - b.公里), 挑 = (...类) => 全.filter(p => 类.includes(p.类)), 况字 = { 桥: "图上标了桥，可能被洪水冲掉", 涉: "没有桥，图上标了要涉水", 车: "车路过河，图上没标桥", 无: "图上没标桥，可能要涉水", 推: "这一段走向是推算的，过河位置不准" }, 水字 = { 泉: "泉眼", 溪: "路边小溪", 湖: "湖水", 河: "大河，水浑时找旁边清的支流", 季: "季节性小溪，夏末可能干" };
+    const 单 = (点, 注) => 点.length ? 收长(点.map(p => 造("li", null, 造("button", { type: "button", 点: () => 去地点(p) }, 造("span", { class: "里" }, p.公里.toFixed(1) + " 公里"), 符(p.类), 造("span", null, p.名, p.俄 && !p.名.includes(p.俄) ? 造("span", { class: "外", lang: "ru" }, p.俄) : null, 造("small", null, [注(p).replace(/。$/, ""), `海拔\u00a0${数(p.海拔)}\u00a0米`, p.偏 > 120 ? `离主路约\u00a0${Math.round(p.偏 / 10) * 10}\u00a0米` : ""].filter(Boolean).join("，")))))), 8, 项 => 造("ul", { class: "途中 清" }, 项)) : null;
+    const 营 = 挑("营地"), 平 = 挑("扎营"), 水 = 挑("取水", "水源"), 河 = 挑("过河", "桥"), 店 = 挑("补给"), 干 = D.干, 长 = 干 ? (干[1] - 干[0]) * (D.往返 && 干[1] >= D.全长 - .15 ? 2 : 1) : 0;
+    return 栏("营水", "露营、取水和过河", 造("p", null, "点一行就在地图上看位置。公里数从起点算起" + (D.往返 ? "，是单程的" : "") + "。取水点、过河处和推算的平地都来自地图数据，没有实地看过。"),
+      造("p", { class: "先看" }, 干 ? [造("b", null, `全程最长的无水段约 ${长.toFixed(1)} 公里：`), 造("button", { type: "button", class: "链", 点: () => 看段(...干) }, `第 ${干[0].toFixed(1)} 到 ${干[1].toFixed(1)} 公里`), D.往返 && 干[1] >= D.全长 - .15 ? "，走到头再折回来都没有水。" : "。", "进这一段之前把水装满。"] : "全程没有超过 500 米的无水路段。"),
+      营.length ? [造("h3", null, `图上标注的露营地（${营.length} 处）`), 造("p", null, "来自开放街图和攻略，包括蒙古包营地、客栈和小屋。"), 单(营, p => p.自 ? "开放街图标注" : p.注)] : null,
+      平.length ? [造("h3", null, `推算的平地（${平.length} 处）`), 造("p", null, "按坡度和离水远近算出来的，不是现成的营地。到了先看地面平不平、会不会涨水或落石。"), 单(平, p => (/坡约.*?米/.exec(p.注) || ["按地形推算"])[0])] : null,
+      营.length || 平.length ? 造("p", { class: "住" }, "国家公园和自然保护区里，只能在允许的地方扎营。进门时先问检查站。") : null,
+      水.length ? [造("h3", null, `取水点（${水.length} 处）`), 造("p", null, "都要过滤或烧开再喝。"), 单(水, p => p.种 ? 水字[p.种] : "泉眼")] : 造("p", null, "图上没有找到取水点，要从起点背够水。"),
+      河.length ? [造("h3", null, `过河处和桥（${河.length} 处）`), 造("p", null, "早上水小，下午雪水多。水急或过膝就不要硬过。"), 单(河, p => 况字[p.况] || p.注)] : null,
+      店.length ? [造("h3", null, `小店和餐馆（${店.length} 处）`), 单(店, () => "开放街图标注，营业时间到了要问")] : null);
+  }
   const 段落 = [
-    栏("行程", 一日 ? "怎么走" : N.按段 ? "分段走法" : "分日行程", N.行程.map((t, i) => {
-      const s = D.分天[i], 低 = Math.min(s.起, s.止), 高 = Math.max(s.起, s.止), 倒 = s.起 > s.止, 末 = i === N.行程.length - 1;
+    栏("行程", 一日 ? "怎么走" : "分日行程", D.推分天 ? 造("p", { class: "先看" }, "每天怎么分是推算的，没有实地走过：按里程、爬升和附近能过夜的地方，用地图数据算出来。体力、天气和补给不同，可以自己改。") : null, N.行程.map((t, i) => {
+      const s = D.分天[i], 低 = Math.min(s.起, s.止), 高 = Math.max(s.起, s.止), 倒 = s.起 > s.止, 末 = i === N.行程.length - 1, 题 = t.题 || 自题(i), 文 = t.文 || [];
       const 点 = 倒 && !t.列点 ? [] : D.地点.filter(p => p.公里 >= 低 - .05 && (p.公里 < 高 - .01 || 高 > D.全长 - .1 || (p.类 === "营地" && !p.自 && p.公里 - 高 < .2))).filter(p => !(i && !倒 && p.公里 - 低 < .2 && p.类 === "营地"));
-      const 升 = 倍 === 2 ? s.升 + s.降 : s.升, 降 = 倍 === 2 ? s.升 + s.降 : s.降;
-      const e = 造("article", { class: "天", "aria-label": 一日 ? "怎么走" : `第 ${i + 1} ${天字}` },
-        造("div", { class: "天头" }, 一日 ? null : 造("span", null, `第 ${i + 1} ${天字}`), 造("h3", null, t.题)),
-        D.示意 ? 造("ul", { class: "天数" }, 一日 && 实.公里 ? [造("li", null, 造("b", null, 数(实.公里)), " 公里"), 实.升 ? 造("li", null, "上升 ", 造("b", null, 数(实.升)), " 米") : null, 实.降 ? 造("li", null, "下降 ", 造("b", null, 数(实.降)), " 米") : null] : t.公里 ? 造("li", null, 造("b", null, 数(t.公里)), " 公里") : null, t.实用时 ? 造("li", null, t.用时) : null)
-        : 造("ul", { class: "天数" }, 造("li", null, 倍 === 2 ? "往返 " : null, 造("b", null, 公里字(一日 ? D.全长 * 倍 : s.里 ?? 高 - 低)), " 公里"), 造("li", null, "上升 ", 造("b", null, 数(升)), " 米"), 造("li", null, "下降 ", 造("b", null, 数(降)), " 米"), t.用时 ? 造("li", null, t.用时) : null),
-        t.文.map((x, j) => 造("p", null, x, j === t.文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 一日 ? "" : 末 ? "到了之后：" : "过夜：", t.住, 源(t.源)) : null,
-        造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); $("地图").scrollIntoView({ behavior: 顺 }); } }, 一日 ? "看地图" : `在地图上看这一${天字}`),
-        沿途(点.filter(p => !p.自)), 收起(点.filter(p => p.自)));
-      天块.push(e); return e;
+      const 头 = 大段.find(q => q.起天 === i), 级 = 大段.length ? "h4" : "h3";
+      const e = 造("article", { class: "天", "aria-label": 一日 ? "怎么走" : `第 ${i + 1} 天` },
+        造("div", { class: "天头" }, 一日 ? null : 造("span", null, `第 ${i + 1} 天`), 造(级, null, 题)),
+        数格(i), 日况(i, t.住 || 一日 || (末 && !(s.宿 && s.宿.类 !== "无")) ? null : 夜处(i)),
+        文.map((x, j) => 造("p", null, x, j === 文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 一日 ? "" : 末 ? "到了之后：" : "过夜：", t.住, 源(t.源)) : null,
+        造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); $("地图").scrollIntoView({ behavior: 顺 }); } }, 一日 ? "看地图" : "在地图上看这一天"),
+        路书(i, D.分天.length <= 4), 沿途(点.filter(p => !p.自)), 收起(点.filter(p => p.自)));
+      天块.push(e);
+      return 头 ? [造("div", { class: "大段" }, 大段.length > 1 ? 造("span", null, `第 ${大段.indexOf(头) + 1} 大段，共 ${大段.length} 段`) : null, 造("h3", null, 头.题), 头.用时 ? 造("p", { class: "提示" }, "资料里的用时：" + 头.用时) : null, (头.文 || []).map((x, j, 全) => 造("p", null, x, j === 全.length - 1 && !头.住 ? 源(头.源) : null)), 头.住 ? 造("p", { class: "住" }, "过夜：", 头.住, 源(头.源)) : null), e] : e;
     }), (N.变体 || []).map(v => [造("h3", null, v.题), 造("p", null, v.文, 源(v.源)),
       v.段 ? 表(["", "路段", "里程"], v.段.map(([题, a, b], i) => [`第 ${i + 1} 天`, 题, Math.abs(公里处(b) - 公里处(a)).toFixed(1) + " 公里"])) : null])),
 
     栏("交通", "怎么去，怎么回", 交通块),
 
+    营水栏(),
+
     栏("住宿", "住宿和用水", N.住宿 ? [N.住宿.说明 ? 造("p", null, N.住宿.说明, N.住宿.表 ? null : 源(N.住宿.源)) : null, N.住宿.表 ? 表(["地点", "住什么", "开放时间"], N.住宿.表) : null, N.住宿.价 ? 造("p", null, N.住宿.价) : null, N.住宿.提醒 ? 段(N.住宿.提醒, N.住宿.源) : null] : null,
       N.水 ? [造("h3", null, "喝水"), 造("p", null, N.水.文, 源(N.水.源))] : null),
 
     栏("花费", "花费和装备", N.花费 ? [表(["项目", "价格", "说明"], N.花费.表), N.花费.说明 ? 造("p", null, N.花费.说明, 源(N.花费.源)) : null] : null,
-      造("h3", null, "必带装备"), 造("ul", { class: "清单" }, (装.必带 || 装备.必带).concat(装.另带 || []).map(x => 造("li", null, D.示意 ? x.replace("和本页的轨迹文件", "") : x))),
+      造("h3", null, "必带装备"), 造("ul", { class: "清单" }, (装.必带 || 装备.必带).concat(装.另带 || []).map(x => 造("li", null, D.不给轨迹 ? x.replace("和本页的轨迹文件", "") : x))),
       (装.露营加 || 装备.露营加) && !装.不露营 ? [造("h3", null, "自己露营再加"), 造("ul", { class: "清单" }, (装.露营加 || 装备.露营加).map(x => 造("li", null, x)))] : null,
       R && R.租 ? 造("p", null, R.租.文, 源(R.租.源)) : null),
 
-    栏("风险", "风险和撤退", 条目(N.风险), N.风险源 ? 造("p", null, "以上参考", 源(N.风险源)) : null, 造("h3", null, "走不下去怎么办"),
-      条目([...(N.撤退 || []), ["紧急电话", 公.求助]].map(([a, b, c]) => [a, 电话(b), c])), 造("p", null, "以上参考", 源([...(N.撤退源 || []), ...公.求助源]))),
-
-    栏("问路", "问路和求助", 造("p", null, "山里和小城多说吉尔吉斯语和俄语，会英语的人不多。点一句，放大给对方看。"), 可亮(公.常用话)),
+    栏("风险", "风险和撤退", 条目(N.风险), N.风险源 ? 造("p", null, "以上参考", 源(N.风险源)) : null, (N.撤退 || []).length ? [造("h3", null, "走不下去怎么办"),
+      条目(N.撤退.map(([a, b, c]) => [a, 电话(b), c])), (N.撤退源 || []).length ? 造("p", null, "以上参考", 源(N.撤退源)) : null] : null),
 
     栏("来源", "这份资料有多可靠", 条目(可信), 造("h3", null, "来源"),
       造("ol", { class: "来源" }, 用过.map((k, i) => 造("li", { id: "来源" + (i + 1) }, 造("a", { href: 公.来源[k][1], target: "_blank", rel: "noopener" }, 公.来源[k][0]), 造("span", null, "，" + 公.来源[k][2])))),
@@ -261,7 +344,7 @@
 
   $("正文").replaceChildren(
     造("nav", { class: "站头", "aria-label": "本页内容" }, window.网站版 ? 造("a", { class: "回", href: window.网站版.首页 }, "全部路线") : 造("b", null, "吉尔吉斯徒步"),
-      [["行程", 一日 ? "走法" : "行程"], ["交通", "交通"], ["住宿", "住宿"], ["花费", "花费"], ["风险", "风险"], ["问路", "问路"], ["来源", "来源"]].map(([a, b]) => 造("a", { href: "#" + a }, b))),
+      [["行程", 一日 ? "走法" : "行程"], ["营水", "露营取水"], ["交通", "交通"], ["住宿", "住宿"], ["花费", "花费"], ["风险", "风险"], ["来源", "来源"]].map(([a, b]) => 造("a", { href: "#" + a }, b))),
     头部, ...段落);
   /* 手机上往下读的时候，右下角留一个回到地图的按钮 */
   const 回图 = 造("button", { class: "回图", type: "button", hidden: true, 点: () => $("地图").scrollIntoView({ behavior: 顺 }) }, "回到地图"); document.body.append(回图);

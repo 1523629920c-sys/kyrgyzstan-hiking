@@ -108,7 +108,7 @@
     画线(c, k) {
       const g = k * this.s; c.save(); c.transform(this.s, 0, 0, this.s, this.ox, this.oy); c.lineJoin = c.lineCap = "round";
       c.strokeStyle = "rgba(23,48,44,.72)"; c.lineWidth = 1.5 / g; c.setLineDash([7 / g, 3 / g, 1.5 / g, 3 / g]); for (const p of this.界) c.stroke(p);
-      const 画 = (r, 色, 粗) => { c.strokeStyle = 色; c.lineWidth = 粗 / g; c.setLineDash(r.示意 && 色 !== "#fff" ? [5 / g, 4 / g] : []); c.stroke(r.路); }, 见 = this.其.filter(r => !r.藏), 粗 = g < .2 ? 1.5 : 2.3;
+      const 画 = (r, 色, 粗) => { c.strokeStyle = 色; c.lineWidth = 粗 / g; c.setLineDash([]); c.stroke(r.路); }, 见 = this.其.filter(r => !r.藏), 粗 = g < .2 ? 1.5 : 2.3;
       for (const r of 见) 画(r, "#fff", 粗 + 2); for (const r of 见) 画(r, this.本 ? "#d9565f" : "#cf1f2e", 粗);
       c.setLineDash([]); c.restore();
     }
