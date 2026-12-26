@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>别洛戈尔卡瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>别洛戈尔卡瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 0.5–1.1 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5326" lon="74.2766"><ele>1982</ele><name>索库卢克峡谷停车处 / Sokuluk Gorge parking</name><desc>ущелье Сокулук；别洛戈尔卡村再往里，土路旁。</desc><type>车站</type></wpt>
 <wpt lat="42.5137925" lon="74.2938735"><ele>2138</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5107" lon="74.297"><ele>2281</ele><name>别洛戈尔卡瀑布 / Belogorka Waterfall</name><desc>водопад Белогорка；高约 60 米。</desc><type>瀑布</type></wpt>

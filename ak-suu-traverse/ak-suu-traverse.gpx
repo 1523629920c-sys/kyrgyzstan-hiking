@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿克苏横穿线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿克苏横穿线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 25.4–26.4 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2252</ele><name>吉尔加兰村 / Jyrgalan village</name><desc>Жыргалаң；起点，海拔约 2,250 米，有民宿和装备出租。</desc><type>车站</type></wpt>
 <wpt lat="42.6049811" lon="79.0061475"><ele>2263</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.4921386" lon="78.9692819"><ele>3469</ele><name>垭口 / Terim Tor Bulak</name><desc>Терим-Тер-Булак；开放街图标注的垭口。</desc><type>垭口</type></wpt>

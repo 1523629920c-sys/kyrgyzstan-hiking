@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>博兹乌丘克湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>博兹乌丘克湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 26.0–27.0 公里，第 43.3–43.9 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6084" lon="79.0097"><ele>2251</ele><name>吉尔加兰村 / Jyrgalan</name><desc>Жыргалаң；331 路小巴到这里。客栈、小卖部、旅游信息点都在村里。</desc><type>车站</type></wpt>
 <wpt lat="42.6049811" lon="79.0061475"><ele>2266</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.5568" lon="79.0106"><ele>2599</ele><name>埃基恰特营地 / Eki-Chat</name><desc>Эки-Чат；两条山谷汇合处的夏牧场，夏天有蒙古包营地。</desc><type>营地</type></wpt>

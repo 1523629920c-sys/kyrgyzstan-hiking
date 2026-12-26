@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿赖高地环线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿赖高地环线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 0.1–0.6 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="39.8054" lon="72.8545"><ele>3713</ele><name>山谷起点 / trailhead north of Sary-Mogol</name><desc>начало тропы, к северу от Сары-Могола；萨雷莫戈尔村东北约 16 公里，要包车来。</desc><type>车站</type></wpt>
 <wpt lat="39.8071" lon="72.8478"><ele>3599</ele><name>别什科尔湖 / Besh-Kol Lakes</name><desc>озёра Беш-Көл；上垭口途中的一串小湖。位置取湖群附近。</desc><type>休息</type></wpt>
 <wpt lat="39.8171005" lon="72.8192174"><ele>3979</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>

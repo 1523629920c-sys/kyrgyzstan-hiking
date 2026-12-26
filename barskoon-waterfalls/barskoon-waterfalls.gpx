@@ -3,10 +3,11 @@
 <metadata><name>巴尔斯科恩瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.0095" lon="77.6143"><ele>2324</ele><name>停车处 / parking, Gagarin monument</name><desc>памятник Гагарину；公路边的停车处，附近有加加林纪念碑和蒙古包营地。</desc><type>车站</type></wpt>
 <wpt lat="42.0107517" lon="77.612901"><ele>2332</ele><name>露营地 / On waterfall</name><desc>У водопадов；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="42.009974" lon="77.6080945"><ele>2469</ele><name>瀑布 / Chasha Manasa</name><desc>Чаша Манаса；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
 <wpt lat="42.007028" lon="77.6103279"><ele>2431</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.0060586" lon="77.6091901"><ele>2512</ele><name>瀑布 / Tears of the Snow Leopard</name><desc>Слёзы барса；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.0061" lon="77.6092"><ele>2509</ele><name>“雪豹之泪”瀑布 / Tears of the Snow Leopard</name><desc>Слёзы барса；最有名的一级，约 24 米高，多数人走到这里。</desc><type>瀑布</type></wpt>
 <wpt lat="42.0023131" lon="77.6034859"><ele>2868</ele><name>观景点 / Good view on Barskoon</name><desc>Видно Барскоон；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="41.9987" lon="77.6027"><ele>3070</ele><name>巴尔斯科恩瀑布 / Barskoon Waterfall</name><desc>Барскоонский водопад；主瀑布约 24 米高，继续往上还有一级。</desc><type>瀑布</type></wpt>
+<wpt lat="41.9987" lon="77.6027"><ele>3070</ele><name>上瀑布 / Barskoon (upper fall)</name><desc>Барскоон；开放街图上标着“Барскоон”的那一级，这条线的最高处。</desc><type>瀑布</type></wpt>
 <trk><name>巴尔斯科恩瀑布 / Barskoon Waterfalls</name><trkseg>
 <trkpt lat="42.009521" lon="77.614288"><ele>2323</ele></trkpt>
 <trkpt lat="42.009457" lon="77.614399"><ele>2324</ele></trkpt>

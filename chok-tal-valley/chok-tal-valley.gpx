@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>乔克塔尔山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>乔克塔尔山谷</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 6.5–7.2 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.6805" lon="76.6885"><ele>2645</ele><name>夏牧场路边 / Chok-Tal jailoo</name><desc>джайлоо Чоктал；从乔克塔尔村开车上来，路短但颠。</desc><type>车站</type></wpt>
 <wpt lat="42.7385" lon="76.7095"><ele>3424</ele><name>第一个湖 / lower lake</name><desc>озеро в ущелье Чоктал；再往上翻一段碎石坡还有第二个更大的湖。</desc><type>休息</type></wpt>
 <trk><name>乔克塔尔山谷 / Chok-Tal Valley</name><trkseg>

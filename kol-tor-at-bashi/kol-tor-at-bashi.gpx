@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>阿特巴希科尔托尔湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>阿特巴希科尔托尔湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 1.5–1.9 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="41.3433" lon="76.6287"><ele>2969</ele><name>车路尽头 / end of the road</name><desc>конец дороги；河谷路尽头一带，小路从这里往北到湖口。</desc><type>车站</type></wpt>
 <wpt lat="41.3526843" lon="76.6287374"><ele>3013</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.36" lon="76.628"><ele>3062</ele><name>科尔托尔湖 / Kol-Tor Lake</name><desc>озеро Көл-Төр；约 3,080 米，湖口有一小片营地。</desc><type>营地</type></wpt>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>厄尔德克双湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>厄尔德克双湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 0.5–1.3 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.3849" lon="78.417"><ele>2636</ele><name>森林入口 / trail start</name><desc>начало тропы；地图上名为“Yrdyk Lake”的小路从这里开始。下面还有林道，车能开多近要问当地人。</desc><type>休息</type></wpt>
 <wpt lat="42.3426" lon="78.4115"><ele>3339</ele><name>东湖 / Yrdyk east lake</name><desc>Ырдык, восточное озеро；两个湖里靠东的一个。西边约 1.5 公里还有一个更大的湖。</desc><type>营地</type></wpt>
 <trk><name>厄尔德克双湖 / Yrdyk Lakes</name><trkseg>

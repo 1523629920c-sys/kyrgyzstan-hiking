@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
-<metadata><name>沙姆希–颂湖牧场大穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<metadata><name>沙姆希–颂湖牧场大穿越</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。下面这些地方只画了直线，不要照着直走：第 29.2–30.6 公里，第 88.2–89.1 公里。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5876" lon="75.3845"><ele>1869</ele><name>沙姆希峡谷 / Shamshy Gorge</name><desc>ущелье Шамшы；比什凯克以东的峡谷，车能开到这里。</desc><type>车站</type></wpt>
 <wpt lat="42.4303015" lon="75.3213356"><ele>3566</ele><name>观景点 / Chamshy-Bel pass (3560m)</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.1530121" lon="75.0474741"><ele>3550</ele><name>垭口 / Kum-Bel</name><desc>Кум-Бел；开放街图标注的垭口。</desc><type>垭口</type></wpt>
