@@ -10,7 +10,7 @@
 <wpt lat="41.580827" lon="72.691976"><ele>1105</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.568028" lon="72.68669"><ele>1173</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.552738" lon="72.684067"><ele>1281</ele><name>过桥：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
-<wpt lat="41.545866" lon="72.685585"><ele>1357</ele><name>过河：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.546" lon="72.6857"><ele>1355</ele><name>卡拉库尔河桥 / Kara-Kol river bridge</name><desc>мост через Кара-Кёль；车路在这里有桥，走桥过河。</desc><type>桥</type></wpt>
 <wpt lat="41.545979" lon="72.685614"><ele>1353</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.534514" lon="72.679673"><ele>1445</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.531697" lon="72.700068"><ele>1657</ele><name>河水：卡拉库尔 / Kara-Kul</name><desc>Кара-Куль；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -20,20 +20,20 @@
 <wpt lat="41.504078" lon="72.700138"><ele>2169</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 50 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.488906" lon="72.707348"><ele>2329</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 130 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.484845" lon="72.704541"><ele>2395</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.453252" lon="72.714644"><ele>2599</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.453252" lon="72.714644"><ele>2599</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.453104" lon="72.714447"><ele>2596</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.41807" lon="72.785644"><ele>2340</ele><name>过河</name><desc>这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.41807" lon="72.785644"><ele>2340</ele><name>过河</name><desc>这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.417911" lon="72.786192"><ele>2337</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.417114" lon="72.788029"><ele>2348</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 70 米。附近是迈卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.42132" lon="72.804423"><ele>2377</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.423241" lon="72.830348"><ele>2504</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.426226" lon="72.848051"><ele>2621</ele><name>过河：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.426226" lon="72.848051"><ele>2621</ele><name>过河：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；这里是大河，不要涉水，走最近的桥。图上没有桥，小路画到河边不代表能走过去。</desc><type>过河</type></wpt>
 <wpt lat="41.427849" lon="72.851178"><ele>2621</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.429133" lon="72.860056"><ele>2680</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="41.430469" lon="72.867509"><ele>2841</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.429133" lon="72.860056"><ele>2680</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="41.430469" lon="72.867509"><ele>2841</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.4375" lon="72.8786"><ele>2838</ele><name>圣湖一带 / Holy Lake (Mazar-Kol)</name><desc>Мазар-Көл；当地人朝拜的湖，不能下水。开放街图上叫科尔库潘（Колкупан）。</desc><type>休息</type></wpt>
 <wpt lat="41.43283" lon="72.872761"><ele>2852</ele><name>湖水：圣湖（科尔库潘） / Kolkupan (Holy Lake)</name><desc>озеро Колкупан (Кутманкуль)；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.431397" lon="72.871572"><ele>2848</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.431397" lon="72.871572"><ele>2848</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.426011" lon="72.847133"><ele>2616</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.343626" lon="72.842864"><ele>2186</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.336722" lon="72.852636"><ele>2005</ele><name>溪水：灌溉渠 / Irrigation channel</name><desc>Irrigation channel；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -41,7 +41,7 @@
 <wpt lat="41.337865" lon="72.899158"><ele>1566</ele><name>过桥：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.338224" lon="72.906038"><ele>1532</ele><name>过桥：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.33822" lon="72.906006"><ele>1532</ele><name>河水：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.337492" lon="72.909739"><ele>1513</ele><name>过河：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.337492" lon="72.909739"><ele>1513</ele><name>过河：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.3393566" lon="72.9181554"><ele>1505</ele><name>CBT 3 号民宿 / CBT guest house 3</name><desc>CBT guest house 3；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="41.3373173" lon="72.9241256"><ele>1494</ele><name>迷你超市 / Mini Market </name><desc>Mini Market ；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="41.337229" lon="72.924303"><ele>1492</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

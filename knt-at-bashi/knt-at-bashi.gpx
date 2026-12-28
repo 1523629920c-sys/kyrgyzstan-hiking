@@ -3,18 +3,18 @@
 <metadata><name>游牧步道第 9 段：阿特巴希</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 7.5–7.9 公里，第 11.7–28.5 公里，第 28.9–44.1 公里，第 54.5–54.8 公里，第 55.9–56.4 公里，第 59.3–59.4 公里，第 59.9–61.8 公里，第 67.1–69.7 公里，第 70.1–87.3 公里，第 88.8–90.5 公里，第 95.5–95.6 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="40.8231" lon="75.2887"><ele>3115</ele><name>塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；丝绸之路上的石头驿站，周围有蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="40.83009575" lon="75.29766165000001"><ele>3067</ele><name>露营地 / camp site</name><desc>Sabyrbek Guest House；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="40.831725" lon="75.298936"><ele>3056</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.831725" lon="75.298936"><ele>3056</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.831399" lon="75.299081"><ele>3057</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.830334" lon="75.30368"><ele>3073</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.830334" lon="75.30368"><ele>3073</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="40.82611" lon="75.328604"><ele>3129</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.827981" lon="75.33136"><ele>3185</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.827981" lon="75.33136"><ele>3185</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="40.8380384" lon="75.3508116"><ele>3525</ele><name>东别利若尔垭口 / Beljol East Pass</name><desc>Бельджол восточный；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.9439111" lon="75.491565"><ele>3037</ele><name>贾尔吉兹基亚垭口 / Jalgizkiya Pass</name><desc>Джалгизкия；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.969052" lon="75.538928"><ele>2886</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.970472" lon="75.546047"><ele>2798</ele><name>过河：奥尔托克尔秋别克 / Orto-Keltubek</name><desc>Орто-Кельтубек；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 11 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.970472" lon="75.546047"><ele>2798</ele><name>过河：奥尔托克尔秋别克 / Orto-Keltubek</name><desc>Орто-Кельтубек；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="40.974509" lon="75.540542"><ele>2727</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.022521" lon="75.530834"><ele>2389</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 290 米。附近是卡拉科约恩。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.025188" lon="75.530361"><ele>2358</ele><name>过河：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.025188" lon="75.530361"><ele>2358</ele><name>过河：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.02511" lon="75.530114"><ele>2358</ele><name>河水：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.0356" lon="75.5311"><ele>2379</ele><name>卡兹别克村 / Kazybek</name><desc>Казыбек；有商店、医院和民宿。</desc><type>休息</type></wpt>
 <wpt lat="41.0372572" lon="75.5376915"><ele>2369</ele><name>小店 / shop</name><desc>Магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
@@ -22,18 +22,18 @@
 <wpt lat="41.0943" lon="75.5882"><ele>2242</ele><name>卡拉布伦村 / Kara-Bulun</name><desc>Кара-Булун；有商店。</desc><type>休息</type></wpt>
 <wpt lat="41.1291598" lon="75.6825233"><ele>2110</ele><name>饮水点 / drinking water</name><desc>питьевая вода；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.126047" lon="75.713825"><ele>2082</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 1 度，离水约 230 米。附近是卡拉科约恩。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.124874" lon="75.717013"><ele>2082</ele><name>过河：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.124874" lon="75.717013"><ele>2082</ele><name>过河：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.124913" lon="75.717123"><ele>2081</ele><name>河水：卡拉科约恩 / Kara-Koyon</name><desc>Кара-Коён；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.1185" lon="75.7331"><ele>2089</ele><name>捷列克苏村 / Terek-Suu</name><desc>Терек-Суу；有商店。</desc><type>休息</type></wpt>
 <wpt lat="41.10432" lon="75.750904"><ele>2165</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 290 米。附近是捷列克苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.099476" lon="75.755978"><ele>2199</ele><name>过河：捷列克苏 / Terek-Suu</name><desc>Терек-Суу；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 5 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.099476" lon="75.755978"><ele>2199</ele><name>过河：捷列克苏 / Terek-Suu</name><desc>Терек-Суу；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.098119" lon="75.756364"><ele>2209</ele><name>河水：捷列克苏 / Terek-Suu</name><desc>Терек-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.078928" lon="75.825827"><ele>2494</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 7 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.078928" lon="75.825827"><ele>2494</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.081336" lon="75.824125"><ele>2451</ele><name>河水：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.102467" lon="75.818577"><ele>2226</ele><name>河水：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.10387" lon="75.819898"><ele>2214</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.10387" lon="75.819898"><ele>2214</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.120616" lon="75.814419"><ele>2140</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 40 米。附近是阿恰凯恩德。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.124188" lon="75.813217"><ele>2130</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.124188" lon="75.813217"><ele>2130</ele><name>过河：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.124059" lon="75.813278"><ele>2131</ele><name>河水：阿恰凯恩德 / Acha-Kaindy</name><desc>Ача-Каинды；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.161753" lon="75.803201"><ele>2044</ele><name>河水：阿特巴希河 / At-Bashy River</name><desc>Ат башы дарыясы；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.1693" lon="75.8088"><ele>2056</ele><name>阿特巴希 / At-Bashy</name><desc>Ат-Башы；区中心，有超市、集市、气罐和民宿。</desc><type>车站</type></wpt>

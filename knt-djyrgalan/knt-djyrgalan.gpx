@@ -12,48 +12,49 @@
 <wpt lat="42.393671" lon="78.722363"><ele>2760</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 80 米。附近是阿克苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.3908906" lon="78.7370331"><ele>2810</ele><name>蒙古包营地 / Yurtcamp</name><desc>Yurtcamp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.394305" lon="78.757537"><ele>3053</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.400873" lon="78.77362"><ele>3161</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.400873" lon="78.77362"><ele>3161</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.400873" lon="78.773619"><ele>3161</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.401024" lon="78.775578"><ele>3159</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 100 米。附近是艾兰内什垭口。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.4053" lon="78.7735"><ele>3325</ele><name>艾兰内什垭口 / Ailanysh Pass</name><desc>перевал Айланыш；约 3,670 米，这一段最高。</desc><type>垭口</type></wpt>
+<wpt lat="42.401024" lon="78.775578"><ele>3159</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 100 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.411749" lon="78.780467"><ele>3521</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.4156" lon="78.7898"><ele>3666</ele><name>艾兰内什垭口 / Ailanysh Pass</name><desc>перевал Айланыш；标高 3,671 米，这一段最高。</desc><type>垭口</type></wpt>
 <wpt lat="42.421809" lon="78.800297"><ele>3481</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 110 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.423301" lon="78.80154"><ele>3460</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.423301" lon="78.80154"><ele>3460</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.423301" lon="78.801541"><ele>3460</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.431782" lon="78.816824"><ele>3195</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.431782" lon="78.816824"><ele>3195</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.432063" lon="78.816672"><ele>3193</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.434227" lon="78.81609"><ele>3180</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 40 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.44706" lon="78.835733"><ele>3226</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.44706" lon="78.835733"><ele>3226</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.44706" lon="78.835733"><ele>3226</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.455306" lon="78.849448"><ele>3256</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.455306" lon="78.849448"><ele>3256</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.455306" lon="78.849448"><ele>3256</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.453735" lon="78.850422"><ele>3260</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.449" lon="78.8649"><ele>3374</ele><name>博兹乌丘克湖 / Boz-Uchuk Lakes</name><desc>озёра Боз-Учук；两个湖，离步道约 0.7 公里。</desc><type>休息</type></wpt>
 <wpt lat="42.455712" lon="78.860267"><ele>3235</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.464119" lon="78.860035"><ele>3187</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 70 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.468631" lon="78.858288"><ele>3114</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.468631" lon="78.858288"><ele>3114</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.468631" lon="78.858288"><ele>3114</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.475781" lon="78.865423"><ele>3275</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.479314" lon="78.874111"><ele>3335</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是博兹乌丘克湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.4812" lon="78.8761"><ele>3361</ele><name>博兹乌丘克湖 / Boz-Uchuk Lakes</name><desc>озёра Боз-Учук</desc><type>休息</type></wpt>
-<wpt lat="42.487068" lon="78.88617"><ele>3203</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.479314" lon="78.874111"><ele>3335</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是博兹乌丘克垭口。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.4812" lon="78.8761"><ele>3361</ele><name>博兹乌丘克垭口 / Boz-Uchuk Ashuu</name><desc>перевал Боз-Учук-Ашуу；标高 3,362 米。</desc><type>垭口</type></wpt>
+<wpt lat="42.487068" lon="78.88617"><ele>3203</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.485137" lon="78.892994"><ele>3155</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 130 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.486437" lon="78.894709"><ele>3131</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.487502" lon="78.922881"><ele>2793</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.489762" lon="78.93102"><ele>2654</ele><name>过河：图尔根阿克苏 / Turgen-Ak-Suu</name><desc>Түргөн-Ак-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.489762" lon="78.93102"><ele>2654</ele><name>过河：图尔根阿克苏 / Turgen-Ak-Suu</name><desc>Түргөн-Ак-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.489441" lon="78.931789"><ele>2653</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 60 米。附近是图尔根阿克苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.489642" lon="78.945084"><ele>2840</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.489642" lon="78.945084"><ele>2840</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.489668" lon="78.945181"><ele>2842</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.490426" lon="78.949533"><ele>2938</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.490426" lon="78.949533"><ele>2938</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.490798" lon="78.962366"><ele>3253</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4921386" lon="78.9692819"><ele>3470</ele><name>泰里姆托尔布拉克垭口 / Terim-Tor-Bulak Pass</name><desc>Терим-Тер-Булак；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="42.503255" lon="78.981352"><ele>3075</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.515664" lon="78.981904"><ele>3036</ele><name>溪水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.519814" lon="78.983288"><ele>3032</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 90 米。附近是泰里姆托尔布拉克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.534092" lon="78.985468"><ele>2919</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.534092" lon="78.985468"><ele>2919</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.534092" lon="78.985468"><ele>2919</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.558012" lon="79.011097"><ele>2587</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 50 米。附近是泰里姆托尔布拉克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.573229" lon="78.997563"><ele>2538</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.578643" lon="78.996032"><ele>2507</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.578643" lon="78.996032"><ele>2507</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.595221" lon="79.000324"><ele>2311</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.6049811" lon="79.0061475"><ele>2264</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.6059716" lon="79.0074773"><ele>2259</ele><name>小店 / shop</name><desc>Nadina shop；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>

@@ -6,7 +6,7 @@
 <wpt lat="42.6049811" lon="79.0061475"><ele>2266</ele><name>住宿点 / Rahat</name><desc>Рахат；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.595221" lon="79.000324"><ele>2307</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.588351" lon="79.002171"><ele>2346</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 60 米。附近是吉尔加兰。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.573229" lon="78.997563"><ele>2537</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.557171" lon="79.010474"><ele>2595</ele><name>过桥：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5568" lon="79.0106"><ele>2599</ele><name>埃基恰特营地 / Eki-Chat</name><desc>Эки-Чат；两条山谷汇合处的夏牧场，夏天有蒙古包营地。</desc><type>营地</type></wpt>
@@ -14,32 +14,32 @@
 <wpt lat="42.554029" lon="79.019776"><ele>2634</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5527928" lon="79.0227898"><ele>2652</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.544626" lon="79.031961"><ele>2752</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.5342634" lon="79.0450966"><ele>2895</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.532289" lon="79.048125"><ele>2943</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5261737" lon="79.0558867"><ele>2995</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.530079" lon="79.063682"><ele>3105</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.530079" lon="79.063682"><ele>3105</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.530079" lon="79.063682"><ele>3105</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5353" lon="79.0832"><ele>3337</ele><name>吉尔加兰垭口 / Jyrgalan Pass</name><desc>перевал Джергалан；标高 3,340 米。六月可能还有大片残雪。</desc><type>垭口</type></wpt>
-<wpt lat="42.531635" lon="79.107361"><ele>2967</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.531635" lon="79.107361"><ele>2967</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.531629" lon="79.107649"><ele>2965</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.530441" lon="79.109974"><ele>2966</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 160 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.5256882" lon="79.1250045"><ele>2847</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.525745" lon="79.124441"><ele>2854</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.525745" lon="79.124441"><ele>2854</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.525745" lon="79.124441"><ele>2854</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.516907" lon="79.129591"><ele>2826</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.516907" lon="79.129591"><ele>2826</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.516948" lon="79.129943"><ele>2816</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.509944" lon="79.137096"><ele>2849</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 170 米。附近是秋普。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.507042" lon="79.139895"><ele>2847</ele><name>过河：秋普 / Tup</name><desc>Түп；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.507042" lon="79.139895"><ele>2847</ele><name>过河：秋普 / Tup</name><desc>Түп；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.508029" lon="79.140218"><ele>2842</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5229497" lon="79.1322061"><ele>2729</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.522929" lon="79.132422"><ele>2727</ele><name>河水：秋普 / Tup</name><desc>Түп；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.539394" lon="79.1505825"><ele>2982</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.541038" lon="79.151779"><ele>3000</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.541038" lon="79.151779"><ele>3000</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.541264" lon="79.150912"><ele>3000</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5605" lon="79.1565"><ele>3375</ele><name>克斯肯基亚垭口 / Keskenkija Pass</name><desc>перевал Кескенийский；标高 3,380 米，全程最高。</desc><type>垭口</type></wpt>
 <wpt lat="42.5882564" lon="79.157052"><ele>3315</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
-<wpt lat="42.597574" lon="79.137199"><ele>2962</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.597574" lon="79.137199"><ele>2962</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.597574" lon="79.137199"><ele>2962</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.6172782" lon="79.1085684"><ele>2305</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.621485" lon="79.109674"><ele>2304</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -47,7 +47,7 @@
 <wpt lat="42.643084" lon="79.10399"><ele>2238</ele><name>过桥：秋普 / Tup</name><desc>Түп；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.643023" lon="79.104006"><ele>2238</ele><name>河水：秋普 / Tup</name><desc>Түп；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.6316618" lon="79.0698802"><ele>2519</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
-<wpt lat="42.618028" lon="79.047128"><ele>2405</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.618028" lon="79.047128"><ele>2405</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.618028" lon="79.047128"><ele>2405</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.618423" lon="79.047489"><ele>2407</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 50 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.611074" lon="79.034344"><ele>2326</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
