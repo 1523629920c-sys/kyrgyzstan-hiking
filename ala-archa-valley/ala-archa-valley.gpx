@@ -5,14 +5,14 @@
 <wpt lat="42.550094" lon="74.487261"><ele>2252</ele><name>过桥：阿克赛 / Ak-Sai</name><desc>Ак-Сай；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.550205" lon="74.487081"><ele>2251</ele><name>河水：阿克赛 / Ak-Sai</name><desc>Ак-Сай；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5493073" lon="74.4887045"><ele>2258</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.544093" lon="74.485252"><ele>2301</ele><name>过河：捷克托尔 / Teke-Tor</name><desc>Теке-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.544093" lon="74.485252"><ele>2301</ele><name>过河：捷克托尔 / Teke-Tor</name><desc>Теке-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.5426181" lon="74.484176"><ele>2317</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.537006" lon="74.4820092"><ele>2350</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.5350769" lon="74.4814659"><ele>2365</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.526697" lon="74.48047"><ele>2456</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5206461" lon="74.4794812"><ele>2511</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5173333" lon="74.4800263"><ele>2532</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.515989" lon="74.482304"><ele>2576</ele><name>过河：托普卡拉盖 / Top-Karagay</name><desc>Топ-Карагай；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.515989" lon="74.482304"><ele>2576</ele><name>过河：托普卡拉盖 / Top-Karagay</name><desc>Топ-Карагай；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.513915" lon="74.48039"><ele>2574</ele><name>过桥：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.508467" lon="74.479253"><ele>2586</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.500827" lon="74.478775"><ele>2672</ele><name>河水：阿拉阿查 / Ala-Archa</name><desc>Ала-Арча；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

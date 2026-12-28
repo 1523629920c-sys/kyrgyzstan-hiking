@@ -16,7 +16,7 @@
 <wpt lat="41.355914" lon="72.929669"><ele>1657</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.355892" lon="72.929662"><ele>1657</ele><name>过桥</name><desc>图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.3715606" lon="72.9352051"><ele>1869</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="41.375288" lon="72.935443"><ele>1918</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.375288" lon="72.935443"><ele>1918</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.3797106" lon="72.9362156"><ele>2101</ele><name>避雨棚 / shelter</name><desc>укрытие；开放街图标注的避雨棚或小屋，不一定能过夜。</desc><type>营地</type></wpt>
 <wpt lat="41.379883" lon="72.936414"><ele>2127</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.3804" lon="72.9362"><ele>2171</ele><name>大瀑布 / Big Waterfall</name><desc>Большой водопад, Чоң шаркыратма；约 80 米高，门票 50 索姆。</desc><type>瀑布</type></wpt>

@@ -5,7 +5,7 @@
 <wpt lat="41.4448293" lon="76.1944224"><ele>2156</ele><name>小店 / shop</name><desc>Назима；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="41.441697" lon="76.184517"><ele>2177</ele><name>河水：阿雷什 / Alysh</name><desc>Алыш；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.4322777" lon="76.1829956"><ele>2250</ele><name>观景点 / Salkyn Tor National Park</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="41.426124" lon="76.184721"><ele>2288</ele><name>过河：阿雷什 / Alysh</name><desc>Алыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.426124" lon="76.184721"><ele>2288</ele><name>过河：阿雷什 / Alysh</name><desc>Алыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.426124" lon="76.184721"><ele>2288</ele><name>河水：阿雷什 / Alysh</name><desc>Алыш；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.414887" lon="76.187269"><ele>2395</ele><name>河水：阿雷什 / Alysh</name><desc>Алыш；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.404357" lon="76.185495"><ele>2480</ele><name>河水：阿雷什 / Alysh</name><desc>Алыш；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

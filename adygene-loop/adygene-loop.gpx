@@ -8,9 +8,9 @@
 <wpt lat="42.568833" lon="74.475867"><ele>2172</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.559799" lon="74.459164"><ele>2511</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.559075" lon="74.458554"><ele>2531</ele><name>过桥：阿德根 / Adygine</name><desc>Адыгине；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
-<wpt lat="42.56249" lon="74.457011"><ele>2577</ele><name>过河：乌拉甘贾尔 / Uragan-Jar</name><desc>Ураган-Жар；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.56249" lon="74.457011"><ele>2577</ele><name>过河：乌拉甘贾尔 / Uragan-Jar</name><desc>Ураган-Жар；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.567128" lon="74.47175"><ele>2233</ele><name>河水：阿德根 / Adygine</name><desc>Адыгине；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.56755" lon="74.472859"><ele>2214</ele><name>过河：阿德根 / Adygine</name><desc>Адыгине；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.56755" lon="74.472859"><ele>2214</ele><name>过河：阿德根 / Adygine</name><desc>Адыгине；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <trk><name>阿德根森林小环线 / Adygene Loop Trail</name><trkseg>
 <trkpt lat="42.572183" lon="74.482745"><ele>2091</ele></trkpt>
 <trkpt lat="42.572184" lon="74.482417"><ele>2083</ele></trkpt>

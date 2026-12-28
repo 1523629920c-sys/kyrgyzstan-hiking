@@ -7,7 +7,7 @@
 <wpt lat="41.3373173" lon="72.9241256"><ele>1493</ele><name>迷你超市 / Mini Market </name><desc>Mini Market ；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
 <wpt lat="41.3393566" lon="72.9181554"><ele>1506</ele><name>CBT 3 号民宿 / CBT guest house 3</name><desc>CBT guest house 3；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="41.3373985" lon="72.911232"><ele>1510</ele><name>小店 / Mischas Shop: Beer under the counter</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
-<wpt lat="41.337492" lon="72.909739"><ele>1512</ele><name>过河：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.337492" lon="72.909739"><ele>1512</ele><name>过河：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.33822" lon="72.906006"><ele>1531</ele><name>河水：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.338224" lon="72.906038"><ele>1531</ele><name>过桥：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.3387401" lon="72.9006597"><ele>1562</ele><name>友谊民宿 / Friendship Guest House</name><desc>Friendship Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
@@ -17,11 +17,11 @@
 <wpt lat="41.341253" lon="72.842911"><ele>2122</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.3761" lon="72.8029"><ele>3279</ele><name>查克马克塔什垭口 / Chakmak-Tash Pass</name><desc>перевал Чакмак-Таш；攻略写 3,262 米，图上量得约 3,280 米。名字按攻略对上的，图上没有标名。</desc><type>垭口</type></wpt>
 <wpt lat="41.426024" lon="72.847171"><ele>2619</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.426226" lon="72.848051"><ele>2622</ele><name>过河：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.426226" lon="72.848051"><ele>2622</ele><name>过河：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；这里是大河，不要涉水，走最近的桥。图上没有桥，小路画到河边不代表能走过去。</desc><type>过河</type></wpt>
 <wpt lat="41.4271" lon="72.8505"><ele>2609</ele><name>艾纳科尔小湖 / Ayna-Kol</name><desc>Айна-Көл；翻过垭口后先经过的小湖。</desc><type>休息</type></wpt>
-<wpt lat="41.429133" lon="72.860056"><ele>2686</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.429133" lon="72.860056"><ele>2686</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.42907" lon="72.859646"><ele>2675</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.430469" lon="72.867509"><ele>2846</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.430469" lon="72.867509"><ele>2846</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.433" lon="72.873"><ele>2842</ele><name>圣湖科尔库潘 / Holy Lake (Kol-Kupan)</name><desc>озеро Колкупан (Кутманкуль)；湖的西南角，约 2,850 米。开放街图写作 Колкупан，又叫库特曼库尔（Кутманкуль）。</desc><type>营地</type></wpt>
 <wpt lat="41.432424" lon="72.873208"><ele>2844</ele><name>湖水：圣湖（科尔库潘） / Kolkupan (Holy Lake)</name><desc>озеро Колкупан (Кутманкуль)；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>阿尔斯兰博布圣湖 / Holy Lake (Kol-Kupan) Trek</name><trkseg>

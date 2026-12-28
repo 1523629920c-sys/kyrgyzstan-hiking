@@ -9,25 +9,25 @@
 <wpt lat="40.1665" lon="73.3294"><ele>3202</ele><name>库姆别尔垭口 / Kum-Bel Pass</name><desc>перевал Кум-Бель；标高约 3,150–3,200 米。</desc><type>垭口</type></wpt>
 <wpt lat="40.174828" lon="73.35168"><ele>2899</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.169017" lon="73.366641"><ele>2518</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.171607" lon="73.380482"><ele>2268</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.171607" lon="73.380482"><ele>2268</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.1721" lon="73.3812"><ele>2269</ele><name>萨雷奥伊牧场 / Sary-Oy jailoo</name><desc>джайлоо Сары-Ой；宽阔的夏牧场，有蒙古包，没有手机信号。</desc><type>营地</type></wpt>
 <wpt lat="40.174289" lon="73.385596"><ele>2181</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
-<wpt lat="40.170698" lon="73.384453"><ele>2196</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.170698" lon="73.384453"><ele>2196</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.170107" lon="73.384029"><ele>2190</ele><name>河水：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.160504" lon="73.373873"><ele>2267</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.160504" lon="73.373873"><ele>2267</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="40.159521" lon="73.372465"><ele>2285</ele><name>河水：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.157017" lon="73.368702"><ele>2330</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
-<wpt lat="40.140162" lon="73.361075"><ele>2479</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.157017" lon="73.368702"><ele>2330</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.140162" lon="73.361075"><ele>2479</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.140162" lon="73.361075"><ele>2479</ele><name>河水：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.135275" lon="73.359091"><ele>2518</ele><name>过桥：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
-<wpt lat="40.120246" lon="73.3447"><ele>2645</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.120246" lon="73.3447"><ele>2645</ele><name>过河：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.120246" lon="73.3447"><ele>2645</ele><name>河水：吉勒苏 / Jyly-Suu</name><desc>Жылы-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.110544" lon="73.329959"><ele>2794</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.110544" lon="73.329959"><ele>2794</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.110618" lon="73.330067"><ele>2789</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.105722" lon="73.323389"><ele>2911</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.105722" lon="73.323389"><ele>2911</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.1007" lon="73.3209"><ele>2984</ele><name>垭口下营地 / camp below Ak-Tor Pass</name><desc>стоянка под перевалом Ак-Тор；图上标注的扎营处，旁边有山泉。</desc><type>营地</type></wpt>
 <wpt lat="40.0962798" lon="73.3203079"><ele>3040</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="40.094665" lon="73.320964"><ele>3064</ele><name>过河：阿克托尔 / Ak-Tor</name><desc>Ак-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.094665" lon="73.320964"><ele>3064</ele><name>过河：阿克托尔 / Ak-Tor</name><desc>Ак-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.0849315" lon="73.3173095"><ele>3371</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="40.0806" lon="73.3193"><ele>3562</ele><name>阿克托尔垭口 / Ak-Tor Pass</name><desc>перевал Ак-Тор；攻略标高 3,557 米。</desc><type>垭口</type></wpt>
 <wpt lat="40.074144" lon="73.365429"><ele>2348</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

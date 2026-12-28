@@ -9,15 +9,15 @@
 <wpt lat="42.3669246" lon="78.614736"><ele>2540</ele><name>餐馆 / cafe</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
 <wpt lat="42.366535" lon="78.616962"><ele>2534</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 60 米。附近是阿尔滕阿拉善。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.3562" lon="78.6206756"><ele>2585</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.354348" lon="78.620276"><ele>2623</ele><name>过河：克利杰克 / Keldeke</name><desc>Келъдеке；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="42.354348" lon="78.620276"><ele>2623</ele><name>溪水：克利杰克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.354348" lon="78.620276"><ele>2623</ele><name>过河：凯尔迪克 / Keldeke</name><desc>Келъдеке；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.354348" lon="78.620276"><ele>2623</ele><name>溪水：凯尔迪克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.35433" lon="78.62173"><ele>2598</ele><name>谷口营地 / Keldike Yurt Camp</name><desc>юрточный лагерь Кельдике；凯尔迪克河谷汇入阿拉善河谷的地方。</desc><type>营地</type></wpt>
 <wpt lat="42.3508743" lon="78.6162255"><ele>2751</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.3501562" lon="78.6147345"><ele>2765</ele><name>餐馆 / cafe</name><desc>yurt camp Airan；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
-<wpt lat="42.349845" lon="78.611851"><ele>2800</ele><name>溪水：克利杰克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.349845" lon="78.611851"><ele>2800</ele><name>溪水：凯尔迪克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3490526" lon="78.6082954"><ele>2847</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.342828" lon="78.601504"><ele>2997</ele><name>过河：克利杰克 / Keldeke</name><desc>Келъдеке；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="42.342828" lon="78.601504"><ele>2997</ele><name>溪水：克利杰克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.342828" lon="78.601504"><ele>2997</ele><name>过河：凯尔迪克 / Keldeke</name><desc>Келъдеке；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.342828" lon="78.601504"><ele>2997</ele><name>溪水：凯尔迪克 / Keldeke</name><desc>Келъдеке；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3367278" lon="78.5821049"><ele>3261</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.3364526" lon="78.5806389"><ele>3290</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.3330943" lon="78.5715551"><ele>3388</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
