@@ -133,7 +133,7 @@
       if (!w || !h) return;
       this.w = w; this.h = h; this.比 = Math.min(devicePixelRatio || 1, 2.5);
       this.底比 = Math.min(this.比, Math.sqrt(12e6 / (w * h * 2.25)));   /* 苹果设备的画布有面积上限 */
-      this.面.width = Math.round(w * this.比); this.面.height = Math.round(h * this.比);
+      const 宽 = Math.round(w * this.比), 高 = Math.round(h * this.比), 变 = this.面.width !== 宽 || this.面.height !== 高; if (变) { this.面.width = 宽; this.面.height = 高; }
       this.小 = Math[this.d.总图 ? "min" : "max"](w / this.d.宽, h / this.d.高); this.大 = (this.d.总图 ? 20 : 9) / this.尺;
       if (!this.d.总图) {   /* 图幅太扁或太瘦时，允许露出图外的底色，也要看得到整条路线 */
         const f = 外框(new Float32Array(this.d.主线.flatMap(q => [q[0], q[1]]))), 边 = Math.min(76, w * .14);
@@ -143,6 +143,7 @@
       if (this.国) { const f = this.国.国框, s = this.国.s; this.让 = 窄屏.matches ? 0 : 64;   /* 宽屏的按钮竖在右边，全国图往左让一点 */ this.国小 = Math.min((w - 56 - this.让) / (f[2] - f[0]), (h - 60) / (f[3] - f[1])) / s; this.小 = Math.min(this.小, this.国小 * .9); }
       if (!this.初) { this.初 = true; this.看全程(false); }
       else if (this.跟随 === "国") this.看全国(false); else if (this.跟随 === "车") this.看车(undefined, false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
+      if (变 && this.存) { cancelAnimationFrame(this.帧); this.帧 = 0; this.画一帧(); }      /* 画布改了大小就被清空，等下一帧再画会闪一下黑（手机上滑时工具栏收起就会这样） */
     }
     定(x, y, k) {
       this.k = 夹(k, this.小, this.大);
@@ -228,16 +229,16 @@
       const 指 = new Map(); let 末 = null, 动过 = 0, 速 = [0, 0], 时 = 0;
       const 位 = e => { const r = this.盒.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
       const 双 = () => { const [a, b] = [...指.values()]; return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, d: Math.hypot(a[0] - b[0], a[1] - b[1]) }; };
-      const 面 = this.面;
-      面.addEventListener("pointerdown", e => {
-        if (e.button) return;
-        cancelAnimationFrame(this.飞号); 面.setPointerCapture(e.pointerId);
+      const 面 = this.面, 在标 = e => e.pointerType !== "mouse" && !!e.target.closest(".标,.群");      /* 手指正好落在标记上，也要能拖动和双指缩放 */
+      this.盒.addEventListener("pointerdown", e => {
+        if (e.button || e.target !== 面 && !在标(e)) return;
+        cancelAnimationFrame(this.飞号); if (e.target === 面) 面.setPointerCapture(e.pointerId);
         指.set(e.pointerId, 位(e)); 末 = 指.size === 2 ? 双() : null; 动过 = 0; 速 = [0, 0]; 时 = performance.now();
         this.盒.classList.add("拖动中");
       });
-      面.addEventListener("pointermove", e => {
+      this.盒.addEventListener("pointermove", e => {
         const p = 位(e);
-        if (!指.has(e.pointerId)) { if (e.pointerType === "mouse") this.探(p); return; }
+        if (!指.has(e.pointerId)) { if (e.pointerType === "mouse" && e.target === 面) this.探(p); return; }
         const 旧 = 指.get(e.pointerId); 指.set(e.pointerId, p);
         if (指.size === 1) {
           const dx = p[0] - 旧[0], dy = p[1] - 旧[1], t = performance.now(), dt = Math.max(1, t - 时);
@@ -256,6 +257,7 @@
         if (指.size) return;
         this.盒.classList.remove("拖动中");
         if (e.type === "pointerup" && 动过 < 5) {
+          if (e.target !== 面) return;                         /* 轻点标记，由标记自己处理 */
           const p = 位(e), 近 = this.圆点.map(([x, y, i]) => [Math.hypot(x - p[0], y - p[1]), i]).filter(q => q[0] < (e.pointerType === "mouse" ? 9 : 16)).sort((a, b) => a[0] - b[0])[0];
           this.收层 && this.收层(); if (近) return this.选中(近[1]); this.选中(null); this.探(位(e), e.pointerType === "mouse" ? 14 : 26, true); }
         else if (performance.now() - 时 < 60 && Math.hypot(...速) > .15 && 慢动()) {
@@ -268,7 +270,7 @@
           this.飞号 = requestAnimationFrame(滑);
         }
       };
-      面.addEventListener("pointerup", 放); 面.addEventListener("pointercancel", 放);
+      this.盒.addEventListener("pointerup", 放); this.盒.addEventListener("pointercancel", 放);
       面.addEventListener("pointerleave", e => { if (e.pointerType === "mouse" && !指.size) this.报(null); });
       this.盒.addEventListener("wheel", e => {
         e.preventDefault();
@@ -283,7 +285,7 @@
         else if (e.key === "+" || e.key === "=") this.缩(1.6, undefined, undefined, true);
         else if (e.key === "-" || e.key === "_") this.缩(1 / 1.6, undefined, undefined, true);
         else if (e.key === "0") this.看全程();
-        else if (e.key === "Escape") this.选中(null);
+        else if (e.key === "Escape") { if (this.层框 && !this.层框.hidden) this.收层(); else if (this.满) this.切满屏(); else this.选中(null); }
         else return;
         e.preventDefault();
       });

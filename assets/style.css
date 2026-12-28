@@ -24,6 +24,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .拖动中 .图面{cursor:grabbing}
 .标层{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .标{position:absolute;left:-14px;top:-14px;width:28px;height:28px;padding:3px;border:2px solid #fff;border-radius:50%;background:var(--墨);color:#fff;cursor:pointer;pointer-events:auto;box-shadow:0 1px 3px rgba(23,48,44,.45)}
+.标,.群{touch-action:none}
 .标[hidden]{display:none}
 .标::after{content:"";position:absolute;inset:-8px;border-radius:50%}
 .标 svg,.图例 svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -137,17 +138,18 @@ dt{font-weight:600} dd{margin:0}
 .载入 p{color:var(--淡墨)}
 
 .钮{display:inline-block;padding:9px 18px;border:1px solid var(--墨);background:var(--纸);color:var(--墨);font-weight:600;text-decoration:none;cursor:pointer}
+.钮[hidden]{display:none}
 .钮:hover{background:var(--湖浅)}
 .钮.主{background:var(--墨);color:#fff}
 .钮.主:hover{background:var(--湖);border-color:var(--湖)}
 .下载{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:26px}
-.下载 span{flex:1 1 220px;font-size:14px;color:var(--淡墨);line-height:1.6}
+.下载 span{flex:1 1 220px;font-size:14px;color:var(--淡墨);line-height:1.6} .下载 .紧{flex-basis:100%;color:#a01622;font-weight:600}
 
 .离线{margin-top:18px;border:1px solid var(--线);padding:0 16px;font-size:15px}
 .离线 summary{padding:12px 0;font-weight:600;cursor:pointer}
 .离线 ul{margin:0 0 14px;padding-left:1.2em} .离线 li{margin:6px 0}
 .离线 .存好{margin:0 0 14px;color:#2c5f3f;font-weight:600}
-.表框{overflow-x:auto;margin:10px 0 14px}
+.表框{overflow-x:auto;margin:10px 0 14px} td.整{white-space:nowrap}
 table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6}
 th,td{padding:9px 12px 9px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--线)}
 thead th{border-bottom:1px solid var(--墨);font-weight:600;white-space:nowrap}
@@ -203,7 +205,16 @@ ol.来源 li:target{background:var(--湖浅)}
   .图钮{grid-auto-flow:column} .图钮 button{border-bottom:0;border-right:1px solid var(--线)} .图钮 button:last-child{border-right:0}
   .地卡{top:auto;bottom:24px;right:24px;z-index:4;max-width:none} .图说{right:24px;bottom:112px} .层框{right:24px;bottom:112px;width:min(300px,calc(100% - 48px));max-height:calc(100% - 136px)}
 }
-@media (max-width:640px),(min-width:960px) and (max-width:1240px){
+/* 矮的地图框（手机横屏、小笔记本）放不下两组竖排按钮：上面一组改成横排 */
+@media (min-width:960px) and (max-height:660px),(min-width:641px) and (max-width:959px) and (max-height:740px){
+  .地卡{max-width:min(320px,calc(100% - 290px))}
+  .图钮.上{grid-auto-flow:column} .图钮.上 button{border-bottom:0;border-right:1px solid var(--线)} .图钮.上 button:last-child{border-right:0}
+}
+@media (min-width:641px) and (max-width:959px) and (max-height:480px){
+  .图盒{height:76vh;height:76dvh} .图钮.下{grid-auto-flow:column} .图钮.下 button{border-bottom:0;border-right:1px solid var(--线)} .图钮.下 button:last-child{border-right:0}
+  .层框{bottom:112px;right:24px;max-height:calc(100% - 136px)} .图说{bottom:112px;right:24px} .地卡{max-height:calc(100% - 48px);overflow:auto}
+}
+@media (max-width:640px),(min-width:960px) and (max-width:1500px){
   .四栏 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .四栏 tr{display:grid;grid-template-columns:auto 1fr;gap:0 16px;padding:12px 0;border-bottom:1px solid var(--线)}
   .四栏 th,.四栏 td{padding:0;border:0} .四栏 th,.四栏 td:last-child{grid-column:1/-1} .四栏 th{font-size:17px}
@@ -215,10 +226,15 @@ ol.来源 li:target{background:var(--湖浅)}
 }
 @media (min-width:960px){ .去图,.回图{display:none} }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .天::before{transition:none} }
-@media print{ .回图,.图钮,.站头,.去图,.下载{display:none} .版面{display:block} .图栏{position:static;height:150mm} }
+@media print{
+  .回图,.图钮,.站头,.去图,.下载,.离线,.层框,.图说,.地卡,.筛选,.车程 .钮,.看车,.直段,.首页 .先看{display:none!important} .版面,.图栏{display:block} .图栏{position:static;height:auto}
+  .图盒{width:var(--印宽,100%);height:var(--印高,120mm);zoom:var(--印比,1);margin:0 auto} .剖面{height:158px} .文栏{border:0}
+  .数格,.日况>div,.途中 li,.路书 li,.车程>li,.给司机 li,.路线,tr{break-inside:avoid} h2,h3,h4,.天头{break-after:avoid} h2{margin-top:36px}
+}
 
 /* ---------- 首页 ---------- */
 .首页 .图栏{grid-template-rows:minmax(0,1fr)} .首页 .短句{margin-bottom:6px}
+.图败{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;padding:24px;text-align:center;color:var(--淡墨)}
 .首页 h2{display:flex;align-items:baseline;gap:12px;margin:44px 0 6px;font-size:24px} .首页 h2 small{font:500 14px var(--黑);color:var(--淡墨)}
 .筛选{display:grid;gap:12px;margin:0 0 18px;padding:18px 0;border-top:1px solid var(--墨);border-bottom:1px solid var(--线)}
 .筛{display:flex;flex-wrap:wrap;gap:8px;align-items:center} .筛>span,.搜>span{width:3.2em;font-weight:600;font-size:15px}
@@ -226,7 +242,10 @@ ol.来源 li:target{background:var(--湖浅)}
 .筛 button:hover{border-color:var(--墨)} .筛 button[aria-pressed=true]{background:var(--墨);border-color:var(--墨);color:#fff}
 .搜{display:flex;align-items:center;gap:8px} .搜 input{flex:1;min-width:0;height:44px;padding:0 12px;border:1px solid var(--墨);border-radius:0;background:var(--纸);color:var(--墨);font:16px var(--黑)}
 .勾{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer} .勾 input{width:20px;height:20px;accent-color:var(--湖)}
-.计{margin:0;font-weight:600}
+.计{margin:0;font-weight:600} .计行{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center} .清除{min-height:36px} .说奥{margin:4px 0 0}
+.单们{display:flex;flex-wrap:wrap;gap:10px 22px} .单{display:flex;align-items:center;gap:8px} .单>span{width:3.2em;font-weight:600;font-size:15px}
+.单 select{height:40px;padding:0 10px;border:1px solid var(--墨);border-radius:0;background:var(--纸);color:var(--墨);font:16px var(--黑)}
+.在地{display:none} .平 .在地{display:inline} .平>section>.路线:first-child{margin-top:22px}
 .路线{display:block;padding:12px 0;border-top:1px solid var(--线);color:inherit;text-decoration:none} .路线:hover{background:var(--湖浅)}
 .路名{display:block;font:700 19px/1.4 var(--宋)} .路名 .外{font-family:var(--黑);font-weight:400}
 .路数{display:block;margin-top:3px;font-size:15px} .路数 span{white-space:nowrap} .路注{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--淡墨)} .路注 .紧{color:#a01622;font-weight:600} .路注 .已存{color:#2c5f3f;font-weight:600} .路注 [hidden]{display:none}

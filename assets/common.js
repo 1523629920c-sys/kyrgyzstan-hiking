@@ -347,6 +347,21 @@ Object.assign(window.公共内容.来源, {
   "https://no.wikiloc.com/trails/hiking/kyrgyzstan/chuy",
   "用户实走轨迹，2026 年 12 月查看"
  ],
+ "mw-377": [
+  "MyWay: Karakol to Boz-Uchuk, Marshrutka #377",
+  "https://myway.kg/en/transport-guides/karakol-to-boz-uchuk-marshrutka-377-how-to",
+  "2026 年 6 月更新"
+ ],
+ "mw-331": [
+  "MyWay: Karakol to Jyrgalan by Marshrutka #331",
+  "https://myway.kg/en/transport-guides/how-to-get-to-jyrgalan-village-from-karakol-shared-bus",
+  "2026 年 5 月更新"
+ ],
+ "mw-skazka": [
+  "MyWay: Karakol to Fairy Tale Canyon by Marshrutka",
+  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-fairytale-canyon-by-marshrutka",
+  "2026 年 7 月更新"
+ ],
  "tik-skazka": [
   "This is Kyrgyzstan: Skazka (Fairytale) Canyon Guide",
   "https://thisis-kyrgyzstan.com/guides/skazka-canyon-guide",
@@ -767,20 +782,10 @@ Object.assign(window.公共内容.来源, {
   "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-kochkor-by-marshrutka-582",
   "2026 年 6 月更新，含回程在巴雷克奇换车的办法"
  ],
- "mw-331": [
-  "MyWay: Karakol to Jyrgalan by Marshrutka #331",
-  "https://myway.kg/en/transport-guides/how-to-get-to-jyrgalan-village-from-karakol-shared-bus",
-  "2026 年 5 月更新"
- ],
  "mw-372": [
   "MyWay: Karakol to Jeti-Oguz Resort",
   "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-jeti-oguz-resort",
   "2026 年 5 月更新"
- ],
- "mw-377": [
-  "MyWay: Karakol to Boz-Uchuk, Marshrutka #377",
-  "https://myway.kg/en/transport-guides/karakol-to-boz-uchuk-marshrutka-377-how-to",
-  "2026 年 6 月更新"
  ],
  "mw-387": [
   "MyWay: Karakol to Kyzyl-Suu by Marshrutka",
@@ -796,11 +801,6 @@ Object.assign(window.公共内容.来源, {
   "MyWay: Karakol to Bokonbayevo by Marshrutka #335",
   "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-bokonbayevo-by-marshrutka-335",
   "2026 年 6 月更新"
- ],
- "mw-skazka": [
-  "MyWay: Karakol to Fairy Tale Canyon by Marshrutka",
-  "https://myway.kg/en/transport-guides/how-to-get-from-karakol-to-fairytale-canyon-by-marshrutka",
-  "2026 年 7 月更新"
  ],
  "mw-arashan": [
   "MyWay: Karakol to Altyn Arashan Shared 4x4 Shuttle",
