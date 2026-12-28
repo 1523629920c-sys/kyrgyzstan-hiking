@@ -9,7 +9,7 @@
 <wpt lat="41.9154" lon="77.064"><ele>3975</ele><name>通垭口 / Tong-Ashuu Pass</name><desc>перевал Тоң-Ашуу；标高约 4,020 米，全程最高。</desc><type>垭口</type></wpt>
 <wpt lat="41.898676" lon="77.048632"><ele>3553</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.874235" lon="77.039274"><ele>3180</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.874235" lon="77.039274"><ele>3180</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.874235" lon="77.039274"><ele>3180</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.8751833" lon="77.0056624"><ele>3391</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.875824" lon="77.001629"><ele>3469</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 40 米。附近是捷希克湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.8801" lon="76.987"><ele>3511</ele><name>捷希克湖 / Teshik-Kol Lake</name><desc>Тешик-Көл；鱼很多，可以钓鱼。海拔有两种说法：3,504 米和 3,727 米。</desc><type>营地</type></wpt>
@@ -19,20 +19,20 @@
 <wpt lat="41.876335" lon="77.055187"><ele>3032</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 260 米。附近是吉卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.874802" lon="77.110119"><ele>3085</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 240 米。附近是吉卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.876847" lon="77.164021"><ele>3123</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 150 米。附近是吉卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.873895" lon="77.185266"><ele>3141</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.873895" lon="77.185266"><ele>3141</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.873895" lon="77.185266"><ele>3141</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.87608" lon="77.227879"><ele>3223</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 50 米。附近是吉卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.887071" lon="77.272854"><ele>3312</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 40 米。附近是吉卢苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.888613" lon="77.276237"><ele>3326</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.895992" lon="77.295405"><ele>3411</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.895992" lon="77.295405"><ele>3411</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.900872" lon="77.312336"><ele>3462</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 70 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.902281" lon="77.315966"><ele>3462</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.9475" lon="77.3677"><ele>3896</ele><name>托索尔垭口 / Tosor Pass</name><desc>перевал Тосор；标高 3,893 米，下山时整个伊塞克湖都在眼前。</desc><type>垭口</type></wpt>
 <wpt lat="42.0123035" lon="77.351684"><ele>3194</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.048641" lon="77.285273"><ele>2915</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.049165" lon="77.287273"><ele>2903</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 180 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.043765" lon="77.277149"><ele>2918</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="42.045247" lon="77.273501"><ele>2932</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.043765" lon="77.277149"><ele>2918</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.045247" lon="77.273501"><ele>2932</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.0764" lon="77.13"><ele>2551</ele><name>博兹萨尔肯营地 / Boz-Salkyn yurt camp</name><desc>юрточный лагерь Боз-Салкын；终点的蒙古包营地，可以叫车回博孔巴耶沃。</desc><type>营地</type></wpt>
 <trk><name>捷希克湖两垭口大环线 / Teshik-Kol Two-Pass Trek</name><trkseg>
 <trkpt lat="42.065967" lon="76.991214"><ele>2007</ele></trkpt>

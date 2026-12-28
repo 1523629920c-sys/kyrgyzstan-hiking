@@ -4,7 +4,7 @@
 <wpt lat="42.5612" lon="75.1665"><ele>1939</ele><name>蒙古包营地 / yurt camp, Kichi-Kegety</name><desc>юрточный лагерь, Кичи-Кегети；车路尽头的停车处和蒙古包营地。</desc><type>车站</type></wpt>
 <wpt lat="42.5623355" lon="75.1652196"><ele>1927</ele><name>科尔托尔营地 / Kol-Tor camp</name><desc>Коль-Тор；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.556398" lon="75.167877"><ele>2002</ele><name>河水：科尔托尔 / Kol-Tor</name><desc>Коль-Тор / Көл-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.549438" lon="75.169625"><ele>2113</ele><name>过河：科尔托尔 / Kol-Tor</name><desc>Коль-Тор / Көл-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.549438" lon="75.169625"><ele>2113</ele><name>过河：科尔托尔 / Kol-Tor</name><desc>Коль-Тор / Көл-Төр；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.548828" lon="75.168658"><ele>2119</ele><name>河水：科尔托尔 / Kol-Tor</name><desc>Коль-Тор / Көл-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5426027" lon="75.1663678"><ele>2333</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.535303" lon="75.162707"><ele>2540</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

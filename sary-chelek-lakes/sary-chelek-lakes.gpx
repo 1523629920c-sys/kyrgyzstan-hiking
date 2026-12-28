@@ -8,7 +8,7 @@
 <wpt lat="41.867698" lon="71.986418"><ele>1943</ele><name>湖水：图尤克科尔湖 / Tuyuk-Kol</name><desc>Туюк-Көл；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.8612796" lon="71.9886576"><ele>1984</ele><name>观景点 / View of the main lake with mountains</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="41.852012" lon="71.996998"><ele>1948</ele><name>湖水：阿拉姆科尔湖 / Aram-Kol</name><desc>Арам-Көл；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.850348" lon="72.000898"><ele>1942</ele><name>过河：萨雷卡梅什 / Sary-Kamysh</name><desc>Сары-Камыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.850348" lon="72.000898"><ele>1942</ele><name>过河：萨雷卡梅什 / Sary-Kamysh</name><desc>Сары-Камыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.8539174" lon="72.0068485"><ele>1941</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.8586" lon="72.001"><ele>2038</ele><name>伊里科尔湖 / Iyri-Kol</name><desc>Ийри-Көл；第二大的湖。</desc><type>休息</type></wpt>
 <wpt lat="41.853917" lon="72.006849"><ele>1941</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -16,7 +16,7 @@
 <wpt lat="41.8524" lon="71.996"><ele>1970</ele><name>阿拉姆科尔湖 / Aram-Kol</name><desc>Арам-Көл；环线最南边的湖。</desc><type>休息</type></wpt>
 <wpt lat="41.868979" lon="71.985454"><ele>1934</ele><name>湖水：图尤克科尔湖 / Tuyuk-Kol</name><desc>Туюк-Көл；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.874091" lon="71.978237"><ele>1885</ele><name>湖水：萨雷切列克湖 / Sary-Chelek</name><desc>Сары-Челек；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.873" lon="71.977"><ele>1881</ele><name>萨雷切列克湖 / Sary-Chelek Lake</name><desc>озеро Сары-Челек；车路尽头，湖长约 6 公里。</desc><type>车站</type></wpt>
+<wpt lat="41.873" lon="71.977"><ele>1881</ele><name>萨雷切列克湖 / Sary-Chelek Lake</name><desc>озеро Сары-Челек；车路尽头，湖长约 7.5 公里。</desc><type>车站</type></wpt>
 <trk><name>萨雷切列克六湖环线 / Sary-Chelek Lakes Loop</name><trkseg>
 <trkpt lat="41.873030" lon="71.977007"><ele>1880</ele></trkpt>
 <trkpt lat="41.873152" lon="71.977433"><ele>1882</ele></trkpt>

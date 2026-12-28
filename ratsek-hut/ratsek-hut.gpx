@@ -9,7 +9,7 @@
 <wpt lat="42.5575774" lon="74.49530765"><ele>2515</ele><name>汗腾格里住宿点 / Khan-Tengri lodging</name><desc>Хан-Теңири；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.5560866" lon="74.5011096"><ele>2578</ele><name>捷普希台地 / Tepshi Plateau</name><desc>Плато Тепши；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.552286" lon="74.508572"><ele>2606</ele><name>溪水：瀑布溪 / Sharkyratma</name><desc>Шаркыратма；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.552714" lon="74.509168"><ele>2624</ele><name>过河：瀑布溪 / Sharkyratma</name><desc>Шаркыратма；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.552714" lon="74.509168"><ele>2624</ele><name>过河：瀑布溪 / Sharkyratma</name><desc>Шаркыратма；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.547597" lon="74.515649"><ele>2741</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5465" lon="74.5173"><ele>2844</ele><name>阿克赛瀑布 / Ak-Sai Waterfall</name><desc>водопад Ак-Сай；从步道上就能看见。</desc><type>瀑布</type></wpt>
 <wpt lat="42.538982" lon="74.519993"><ele>3112</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

@@ -2,7 +2,7 @@
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>沙尔瀑布</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 0.0–6.5 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="41.1149" lon="75.9654"><ele>2424</ele><name>巴什卡因迪蒙古包营地 / Bash-Kaindy yurt camp</name><desc>юрты у Баш-Кайынды；土路尽头，离巴什卡因迪村约 5–6 公里。</desc><type>车站</type></wpt>
-<wpt lat="41.114751" lon="75.965655"><ele>2426</ele><name>过河：图尤金 / Tuyugin</name><desc>Туюгин；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 15 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.114751" lon="75.965655"><ele>2426</ele><name>过河：图尤金 / Tuyugin</name><desc>Туюгин；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.114574" lon="75.965823"><ele>2429</ele><name>河水：图尤金 / Tuyugin</name><desc>Туюгин；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.105983" lon="75.975148"><ele>2536</ele><name>河水：图尤金 / Tuyugin</name><desc>Туюгин；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.092749" lon="75.980087"><ele>2684</ele><name>河水：图尤金 / Tuyugin</name><desc>Туюгин；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

@@ -2,12 +2,12 @@
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>科克莫伊诺克湖</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.5914" lon="75.0224"><ele>1620</ele><name>起点 / trailhead</name><desc>начало тропы；山谷口的土路。</desc><type>车站</type></wpt>
-<wpt lat="42.589036" lon="75.020119"><ele>1652</ele><name>过河：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；车路过河，图上没有标桥，多半有桥或涵洞，不能确定。</desc><type>过河</type></wpt>
+<wpt lat="42.589036" lon="75.020119"><ele>1652</ele><name>过河：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；车路过河，图上没有标桥，多半有桥或涵洞，不能确定。没有桥的话，水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.589036" lon="75.020119"><ele>1652</ele><name>河水：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.583588" lon="75.012456"><ele>1729</ele><name>过河：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.583588" lon="75.012456"><ele>1729</ele><name>过河：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.583588" lon="75.012456"><ele>1729</ele><name>河水：科克莫伊诺克 / Kok-Moynok</name><desc>Кек-Мойнок；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5792507" lon="75.0063548"><ele>1871</ele><name>峡谷观景点 / gorge viewpoint</name><desc>Красивый вид на ущелье；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.578538" lon="74.999938"><ele>1925</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.578538" lon="74.999938"><ele>1925</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.574325" lon="74.995577"><ele>1960</ele><name>河水：科克莫伊诺克 / Kok-Moynok</name><desc>Кок-Мойнок / Көк-Мойнок；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5689209" lon="74.9832947"><ele>2192</ele><name>瀑布边营地 / camp by the waterfall</name><desc>Привал у водопада；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5682598" lon="74.9840415"><ele>2156</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>

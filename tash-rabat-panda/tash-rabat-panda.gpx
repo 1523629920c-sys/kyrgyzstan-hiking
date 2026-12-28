@@ -4,21 +4,21 @@
 <wpt lat="40.8231" lon="75.2887"><ele>3110</ele><name>塔什拉巴特驿站 / Tash-Rabat Caravanserai</name><desc>караван-сарай Таш-Рабат；15 世纪的石头驿站，旁边有蒙古包营地。门票 100 索姆。</desc><type>车站</type></wpt>
 <wpt lat="40.82164945" lon="75.2890185"><ele>3105</ele><name>蒙古包营地 / Yurt camp</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="40.8178071" lon="75.2868507"><ele>3126</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="40.812018" lon="75.286524"><ele>3148</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.812018" lon="75.286524"><ele>3148</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="40.810035" lon="75.287432"><ele>3163</ele><name>河水：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.802154" lon="75.293176"><ele>3212</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.802154" lon="75.293176"><ele>3212</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.801991" lon="75.293168"><ele>3213</ele><name>河水：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.79271" lon="75.298888"><ele>3257</ele><name>河水：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.781417" lon="75.304085"><ele>3298</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.781417" lon="75.304085"><ele>3298</ele><name>过河：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.781417" lon="75.304085"><ele>3298</ele><name>河水：塔什拉巴特 / Tash-Rabat</name><desc>Таш-Рабат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.770272" lon="75.299499"><ele>3353</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.769002" lon="75.295777"><ele>3379</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
-<wpt lat="40.764754" lon="75.291037"><ele>3407</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
-<wpt lat="40.760597" lon="75.28751"><ele>3476</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.769002" lon="75.295777"><ele>3379</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.764754" lon="75.291037"><ele>3407</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="40.760597" lon="75.28751"><ele>3476</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.760597" lon="75.287509"><ele>3476</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.748886" lon="75.296885"><ele>3636</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.748886" lon="75.296885"><ele>3636</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.748886" lon="75.296885"><ele>3636</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.745922" lon="75.304744"><ele>3831</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.745922" lon="75.304744"><ele>3831</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.74" lon="75.3034"><ele>4019</ele><name>熊猫垭口 / Panda Pass</name><desc>перевал Панда；标高 4,025 米，南面就是恰特尔科尔湖（Чатыр-Көл）。</desc><type>垭口</type></wpt>
 <trk><name>塔什拉巴特–熊猫垭口 / Tash-Rabat to Panda Pass</name><trkseg>
 <trkpt lat="40.823103" lon="75.288970"><ele>3108</ele></trkpt>

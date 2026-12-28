@@ -3,15 +3,15 @@
 <metadata><name>游牧步道第 4 段：托克托古尔</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 9.2–10.8 公里，第 10.9–11.6 公里，第 12.3–49.3 公里，第 51.8–52.8 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="41.891" lon="72.6436"><ele>965</ele><name>琼阿雷克村 / Chon-Aryk</name><desc>Чоң-Арык；托克托古尔水库北岸的村子。</desc><type>车站</type></wpt>
 <wpt lat="41.890204" lon="72.654367"><ele>939</ele><name>河水：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.891416" lon="72.655849"><ele>951</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 130 米。附近是 Чоң-Арык 。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="41.891416" lon="72.655849"><ele>951</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 130 米。附近是琼阿雷克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.8869" lon="72.6993"><ele>1010</ele><name>捷列克苏村 / Terek-Suu</name><desc>Терек-Суу</desc><type>休息</type></wpt>
-<wpt lat="41.865611" lon="72.699281"><ele>894</ele><name>过河：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.8656" lon="72.6993"><ele>894</ele><name>乌尊阿赫马特河口：不要涉水 / Uzun-Akhmat river mouth: do not ford</name><desc>река Узун-Ахмат；图上虚线在这里横过河口，但这里没有桥。最近的公路桥在琼阿雷克村东边（41.8903, 72.6546）。从捷列克苏折回这座桥，再沿西岸往南走。</desc><type>过河</type></wpt>
 <wpt lat="41.865696" lon="72.698449"><ele>895</ele><name>河水：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.86432" lon="72.697048"><ele>906</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 190 米。附近是乌尊阿赫马特。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.790998" lon="72.583906"><ele>2534</ele><name>让谢切特垭口 / Jan-Sechet Pass</name><desc>Джан-Сечет；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="41.673597" lon="72.612221"><ele>919</ele><name>湖水：托克托古尔水库 / Toktogul Reservoir</name><desc>Токтогул суу сактагычы；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.654868" lon="72.635312"><ele>764</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.636993" lon="72.630412"><ele>752</ele><name>过河：纳伦 / Naryn</name><desc>Нарын；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.637" lon="72.6304"><ele>752</ele><name>纳伦河：不要涉水，走公路桥 / Naryn river: do not ford, use the road bridge</name><desc>река Нарын；图上虚线在这里直接横过纳伦河，但这里没有桥，这么大的河不能涉水。沿西岸的路继续往南约 1.5 公里，走公路桥（41.6238, 72.6326）过河，再进镇。</desc><type>过河</type></wpt>
 <wpt lat="41.636675" lon="72.63075"><ele>763</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.630815" lon="72.655319"><ele>901</ele><name>河水：卡拉苏 / Kara-Suu</name><desc>Кара-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.631923400000005" lon="72.6572235"><ele>907</ele><name>旅行者民宿 / Tourist guesthouse</name><desc>Турист；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>

@@ -9,10 +9,10 @@
 <wpt lat="41.849702" lon="71.948759"><ele>1465</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.859973" lon="71.976757"><ele>1867</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 170 米。附近是克列科尔湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.873" lon="71.977"><ele>1881</ele><name>萨雷切列克湖 / Sary-Chelek Lake</name><desc>озеро Сары-Челек；湖边常有本地人烧烤。</desc><type>休息</type></wpt>
-<wpt lat="41.872629" lon="71.97722"><ele>1883</ele><name>过河</name><desc>这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.872629" lon="71.97722"><ele>1883</ele><name>过河</name><desc>这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.873779" lon="71.979504"><ele>1895</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 100 米。附近是萨雷切列克湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.86878" lon="71.985501"><ele>1934</ele><name>湖水：图尤克科尔湖 / Tuyuk-Kol</name><desc>Туюк-Көл；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.850348" lon="72.000898"><ele>1942</ele><name>过河：萨雷卡梅什 / Sary-Kamysh</name><desc>Сары-Камыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.850348" lon="72.000898"><ele>1942</ele><name>过河：萨雷卡梅什 / Sary-Kamysh</name><desc>Сары-Камыш；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.850348" lon="72.000898"><ele>1942</ele><name>溪水：萨雷卡梅什 / Sary-Kamysh</name><desc>Сары-Камыш；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.85" lon="72.001476"><ele>1943</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是萨雷卡梅什。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.8508" lon="72.022"><ele>2510</ele><name>全景营地 / Panorama camp</name><desc>Панорама</desc><type>营地</type></wpt>
@@ -31,7 +31,7 @@
 <wpt lat="41.894227" lon="72.300167"><ele>2278</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 210 米。附近是科尔湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.925684" lon="72.355102"><ele>1346</ele><name>河水：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.925398" lon="72.354412"><ele>1347</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 50 米。附近是卡拉库尔贾。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.925334" lon="72.355885"><ele>1342</ele><name>过河：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。附近约 76 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.925334" lon="72.355885"><ele>1342</ele><name>过河：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；这里是大河，不要涉水，走最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。</desc><type>过河</type></wpt>
 <wpt lat="41.920289" lon="72.391491"><ele>1318</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 100 米。附近是卡拉库尔贾。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.916772" lon="72.403301"><ele>1275</ele><name>河水：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.904079" lon="72.428628"><ele>1226</ele><name>河水：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -42,12 +42,12 @@
 <wpt lat="41.895082" lon="72.523646"><ele>1097</ele><name>河水：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.899594" lon="72.542553"><ele>1103</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 160 米。附近是卡拉库尔贾。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.903162" lon="72.543861"><ele>1087</ele><name>过桥：卡拉库尔贾 / Kara-Kulja</name><desc>Кара Кульджа (Ала Тай)；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
-<wpt lat="41.930271" lon="72.583672"><ele>1015</ele><name>过河：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
+<wpt lat="41.9303" lon="72.5837"><ele>1015</ele><name>乌尊阿赫马特河桥 / Uzun-Akhmat bridge</name><desc>мост через Узун-Ахмат；这里有车路桥，从桥上过到东岸，沿东岸的车路往南走。</desc><type>桥</type></wpt>
 <wpt lat="41.93015" lon="72.583749"><ele>1015</ele><name>河水：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.929996" lon="72.585468"><ele>1017</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 90 米。附近是乌尊阿赫马特。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.90562" lon="72.615766"><ele>987</ele><name>河水：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.905207" lon="72.615858"><ele>982</ele><name>过河：乌尊阿赫马特 / Uzun-Akhmat</name><desc>Узун-Ахмат；这一段是按地形推算的，图上没有桥。要自己找宽而浅的地方过，水大就别过。</desc><type>过河</type></wpt>
-<wpt lat="41.894994" lon="72.63319"><ele>970</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 1 度，离水约 190 米。附近是 Чоң-Арык 。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="41.9052" lon="72.6159"><ele>983</ele><name>乌尊阿赫马特河：不要涉水 / Uzun-Akhmat river: do not ford</name><desc>река Узун-Ахмат；图上虚线在这里横过河，但这里没有桥。留在东岸，沿车路继续往南，到琼阿雷克村东边走公路桥（41.8903, 72.6546）。</desc><type>过河</type></wpt>
+<wpt lat="41.894994" lon="72.63319"><ele>970</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 1 度，离水约 190 米。附近是琼阿雷克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.891" lon="72.6436"><ele>965</ele><name>琼阿雷克村 / Chon-Aryk</name><desc>Чоң-Арык；托克托古尔水库北岸的村子。</desc><type>车站</type></wpt>
 <trk><name>游牧步道第 3 段：萨雷切列克 / Kyrgyz Nomad Trail 3: Sary Chelek</name><trkseg>
 <trkpt lat="41.803782" lon="71.958236"><ele>1255</ele></trkpt>
