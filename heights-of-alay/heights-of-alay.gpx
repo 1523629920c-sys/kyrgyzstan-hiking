@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>阿赖高地环线</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 0.1–0.7 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
-<wpt lat="39.8054" lon="72.8545"><ele>3713</ele><name>山谷起点 / trailhead north of Sary-Mogol</name><desc>начало тропы, к северу от Сары-Могола；萨雷莫戈尔村东北约 16 公里，要包车来。</desc><type>车站</type></wpt>
+<wpt lat="39.8054" lon="72.8545"><ele>3713</ele><name>山谷起点 / trailhead north of Sary-Mogol</name><desc>начало тропы, к северу от Сары-Могола；萨雷莫戈尔村北边约 16 公里，要包车来。</desc><type>车站</type></wpt>
 <wpt lat="39.8071" lon="72.8478"><ele>3599</ele><name>别什科尔湖 / Besh-Kol Lakes</name><desc>озёра Беш-Көл；上垭口途中的一串小湖。位置取湖群附近。</desc><type>休息</type></wpt>
 <wpt lat="39.805624" lon="72.848043"><ele>3555</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.809077" lon="72.837357"><ele>3712</ele><name>过河：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="39.810815" lon="72.832988"><ele>3746</ele><name>过河：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.809077" lon="72.837357"><ele>3712</ele><name>过河：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="39.810815" lon="72.832988"><ele>3746</ele><name>过河：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.812473" lon="72.827963"><ele>3802</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.8171005" lon="72.8192174"><ele>3979</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.81658" lon="72.818241"><ele>3972</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 180 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="39.820899" lon="72.814527"><ele>3963</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.8323" lon="72.801"><ele>4298</ele><name>萨雷莫戈尔垭口 / Sary-Mogol Pass</name><desc>перевал Сары-Могол；标高 4,306 米，全程最高。两侧都是陡碎石。</desc><type>垭口</type></wpt>
-<wpt lat="39.842709" lon="72.797383"><ele>3971</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="39.850116" lon="72.797796"><ele>3897</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.842709" lon="72.797383"><ele>3971</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="39.850116" lon="72.797796"><ele>3897</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.850116" lon="72.797796"><ele>3897</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.850326" lon="72.796268"><ele>3900</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 50 米。附近是萨雷莫戈尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="39.857773" lon="72.800487"><ele>3718</ele><name>过桥：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
@@ -20,7 +20,7 @@
 <wpt lat="39.8728969" lon="72.8039675"><ele>3466</ele><name>Visit Alay 蒙古包营地 / Visit Alay Yurt Camp</name><desc>Visit Alay Yurt Camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.87725" lon="72.803765"><ele>3355</ele><name>过桥：萨雷莫戈尔 / Sary-Mogol</name><desc>Сары-Могол；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="39.8796792" lon="72.8028294"><ele>3321</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="39.8848" lon="72.801702"><ele>3250</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.8848" lon="72.801702"><ele>3250</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.896096" lon="72.7994236"><ele>3057</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.897216" lon="72.7993123"><ele>3041</ele><name>野营地 / wild camping</name><desc>Camping sauvage；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.9087647" lon="72.7894819"><ele>2826</ele><name>野营地 / wild camping</name><desc>Camping sauvage；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
@@ -31,17 +31,17 @@
 <wpt lat="39.9312307" lon="72.7818334"><ele>2417</ele><name>基奇阿赖民宿 / Guest House Kichi-Alay</name><desc>Guest House Kichi-Alay；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="39.932158" lon="72.78234"><ele>2413</ele><name>河水：东基奇克阿赖 / East Kichik-Alay</name><desc>Восточный Кичик-Алай；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.9476495" lon="72.8044"><ele>2415</ele><name>住宿点 / lodging</name><desc>Begali Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
-<wpt lat="39.946119" lon="72.805745"><ele>2440</ele><name>过河：明捷克 / Ming-Teke</name><desc>Минг-Теке；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.946119" lon="72.805745"><ele>2440</ele><name>过河：明捷克 / Ming-Teke</name><desc>Минг-Теке；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.946204" lon="72.805633"><ele>2438</ele><name>季节性溪水：明捷克 / Ming-Teke</name><desc>Минг-Теке；图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.947409" lon="72.817728"><ele>2600</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.947409" lon="72.817728"><ele>2600</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.9476521" lon="72.8273273"><ele>2730</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.9464248" lon="72.8516627"><ele>3222</ele><name>科什莫伊诺克垭口 / Kosh-Moynok Pass</name><desc>Кош-Мойнок；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.945028" lon="72.857271"><ele>3113</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.945058" lon="72.861144"><ele>3017</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.945058" lon="72.861144"><ele>3017</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.943285" lon="72.869584"><ele>2817</ele><name>过桥：科什莫伊诺克 / Kosh-Moynok</name><desc>Кош-Мойнок；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="39.9434292" lon="72.870052"><ele>2813</ele><name>住宿点 / lodging</name><desc>Kosh Moynok Yurt Camp - Begali；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="39.943301" lon="72.869597"><ele>2817</ele><name>溪水：科什莫伊诺克 / Kosh-Moynok</name><desc>Кош-Мойнок；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.93984" lon="72.879889"><ele>3010</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.93984" lon="72.879889"><ele>3010</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.938221" lon="72.885495"><ele>3098</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.939187" lon="72.8871117"><ele>3141</ele><name>萨雷别尔垭口 / Sary-Bel Pass</name><desc>Сары-Бель；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.9507356" lon="72.9134375"><ele>3036</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
@@ -62,10 +62,10 @@
 <wpt lat="39.908651" lon="72.97631"><ele>2525</ele><name>过桥：北吉普提克苏 / North Jiptik-Suu</name><desc>Северный Джиптик-Суу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="39.90287" lon="72.978704"><ele>2599</ele><name>河水：北吉普提克苏 / North Jiptik-Suu</name><desc>Северный Джиптик-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.890685" lon="72.964989"><ele>2752</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.890685" lon="72.964989"><ele>2752</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.890685" lon="72.964989"><ele>2752</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.878335" lon="72.955712"><ele>2897</ele><name>河水：北吉普提克苏 / North Jiptik-Suu</name><desc>Северный Джиптик-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.868284" lon="72.95459"><ele>3018</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="39.865494" lon="72.955941"><ele>3032</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.868284" lon="72.95459"><ele>3018</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="39.865494" lon="72.955941"><ele>3032</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.8642238" lon="72.955454"><ele>3041</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.8623212" lon="72.9553197"><ele>3054</ele><name>住宿点 / Visit Alay Yurt Camp</name><desc>ночлег；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="39.845818" lon="72.954374"><ele>3279</ele><name>河水：北吉普提克苏 / North Jiptik-Suu</name><desc>Северный Джиптик-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -75,12 +75,12 @@
 <wpt lat="39.807" lon="72.9342"><ele>4173</ele><name>吉普提克垭口 / Jiptik Pass</name><desc>перевал Жиптик；标高 4,185 米，南面就是一整排帕米尔雪山和列宁峰。</desc><type>垭口</type></wpt>
 <wpt lat="39.7968706" lon="72.9301002"><ele>3762</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.782465" lon="72.927927"><ele>3448</ele><name>溪水：恰普达拉 / Chap-Dara</name><desc>Чап-Дара；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.782464" lon="72.927927"><ele>3448</ele><name>过河：恰普达拉 / Chap-Dara</name><desc>Чап-Дара；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.782464" lon="72.927927"><ele>3448</ele><name>过河：恰普达拉 / Chap-Dara</name><desc>Чап-Дара；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.7714494" lon="72.9324224"><ele>3313</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="39.769575" lon="72.931971"><ele>3300</ele><name>过河：南吉普提克苏 / South Jiptik-Suu</name><desc>Южный Джиптик-суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 5 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.769575" lon="72.931971"><ele>3300</ele><name>过河：南吉普提克苏 / South Jiptik-Suu</name><desc>Южный Джиптик-суу；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 5 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="39.76712" lon="72.931306"><ele>3304</ele><name>溪水：南吉普提克苏 / South Jiptik-Suu</name><desc>Южный Джиптик-суу；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.753131" lon="72.914319"><ele>3208</ele><name>溪水：南吉普提克苏 / South Jiptik-Suu</name><desc>Южный Джиптик-суу；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.748681" lon="72.909359"><ele>3172</ele><name>过河：卡尔塔托尔 / Kalta-Tor</name><desc>Калта-Тёр；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="39.748681" lon="72.909359"><ele>3172</ele><name>过河：卡尔塔托尔 / Kalta-Tor</name><desc>Калта-Тёр；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="39.748246" lon="72.908878"><ele>3172</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 60 米。附近是卡尔塔托尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="39.737626" lon="72.907854"><ele>3143</ele><name>溪水：卡尔塔托尔 / Kalta-Tor</name><desc>Калта-Тёр；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.7361" lon="72.9076"><ele>3147</ele><name>达尔巴扎塔什河谷 / Darbaza-Tash valley</name><desc>долина Дарбаза-Таш；终点一带，车能开进来接。</desc><type>车站</type></wpt>

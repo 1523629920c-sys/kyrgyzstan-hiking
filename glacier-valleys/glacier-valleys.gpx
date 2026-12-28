@@ -17,18 +17,18 @@
 <wpt lat="42.464063" lon="78.760954"><ele>2828</ele><name>河水：杰尔格斯 / Jerges</name><desc>Джергес；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.458569" lon="78.777219"><ele>2935</ele><name>河水：杰尔格斯 / Jerges</name><desc>Джергес；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.44497" lon="78.798472"><ele>3132</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.444496" lon="78.799302"><ele>3139</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.444496" lon="78.799302"><ele>3139</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.4371" lon="78.8143"><ele>3175</ele><name>吉尔格兹蒙古包营地 / Jergez Yurt Camp</name><desc>юрточный лагерь Жергез；Kyrgyz Life 的营地，6 月 1 日到 9 月 20 日开放。</desc><type>营地</type></wpt>
-<wpt lat="42.436593" lon="78.814048"><ele>3173</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.436593" lon="78.814048"><ele>3173</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.436593" lon="78.814048"><ele>3173</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.423301" lon="78.80154"><ele>3463</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.423301" lon="78.80154"><ele>3463</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.423301" lon="78.801541"><ele>3463</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.421809" lon="78.800297"><ele>3481</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 110 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.4149197" lon="78.7897573"><ele>3662</ele><name>艾兰内什垭口 / Ailanysh Pass</name><desc>Айляныш；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="42.4156" lon="78.7898"><ele>3669</ele><name>艾兰内什垭口 / Ailanysh Pass</name><desc>перевал Айланыш；开放街图标高 3,671 米，路上经过两个小湖。位置取步道最高处。</desc><type>垭口</type></wpt>
 <wpt lat="42.411924" lon="78.781425"><ele>3530</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.4053" lon="78.7735"><ele>3329</ele><name>艾兰内什垭口 / Ailanysh Pass</name><desc>перевал Айланыш；攻略标高 3,671 米，路上经过两个小湖。位置按步道最高处标出。</desc><type>垭口</type></wpt>
-<wpt lat="42.401024" lon="78.775578"><ele>3159</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 100 米。附近是艾兰内什垭口。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="42.400873" lon="78.77362"><ele>3161</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.4054205" lon="78.7731367"><ele>3326</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
+<wpt lat="42.401024" lon="78.775578"><ele>3159</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 100 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="42.400873" lon="78.77362"><ele>3161</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.400873" lon="78.773619"><ele>3161</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.394305" lon="78.757537"><ele>3053</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3908906" lon="78.7370331"><ele>2813</ele><name>蒙古包营地 / Yurtcamp</name><desc>Yurtcamp；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
@@ -45,7 +45,7 @@
 <wpt lat="42.443829" lon="78.643046"><ele>2523</ele><name>河水：阿克苏 / Ak-Suu</name><desc>Ак-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.449894" lon="78.62002"><ele>2378</ele><name>过桥：阿克苏 / Ak-Suu</name><desc>Ак-Суу；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.449905" lon="78.619991"><ele>2378</ele><name>河水：阿克苏 / Ak-Suu</name><desc>Ак-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.452183" lon="78.601462"><ele>2298</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.452183" lon="78.601462"><ele>2298</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.45231" lon="78.599652"><ele>2269</ele><name>河水：阿克苏 / Ak-Suu</name><desc>Ак-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.462853" lon="78.536282"><ele>1993</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 220 米。附近是托科伊。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.47004" lon="78.531316"><ele>1877</ele><name>河水：阿拉善 / Arashan</name><desc>Арашан；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -57,7 +57,7 @@
 <wpt lat="42.462813" lon="78.539246"><ele>1917</ele><name>河水：阿克苏 / Ak-Suu</name><desc>Ак-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4590895" lon="78.5412991"><ele>1934</ele><name>餐馆 / Chaykana omur dariya</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
 <wpt lat="42.452921" lon="78.55041"><ele>2003</ele><name>山泉 / Ak-Suu Hot Springs</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.4524" lon="78.5535"><ele>2005</ele><name>阿克苏温泉度假村 / Ak-Suu resort</name><desc>курорт Ак-Суу；苏联时期的温泉疗养地，350 路小巴的终点一带。</desc><type>温泉</type></wpt>
+<wpt lat="42.4524" lon="78.5535"><ele>2005</ele><name>阿克苏温泉度假村 / Ak-Suu resort</name><desc>курорт Ак-Суу；苏联时期的温泉疗养地。350 路车站在往下约 3.5 公里的阿克苏村口。</desc><type>温泉</type></wpt>
 <trk><name>冰川谷（吉尔格兹–阿克苏） / Glacier Valleys (Jergez – Ak-Suu)</name><trkseg>
 <trkpt lat="42.549696" lon="78.674254"><ele>1767</ele></trkpt>
 <trkpt lat="42.549933" lon="78.674813"><ele>1766</ele></trkpt>

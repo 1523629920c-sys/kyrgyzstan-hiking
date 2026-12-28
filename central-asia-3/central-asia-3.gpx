@@ -17,34 +17,34 @@
 <wpt lat="41.221721" lon="73.84316"><ele>1957</ele><name>过桥：科克阿尔特 / Kok-Art</name><desc>Кек-Арт；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.218632" lon="73.834216"><ele>2056</ele><name>溪水：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.2180883" lon="73.8342819"><ele>2063</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="41.202072" lon="73.823591"><ele>2342</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="41.199369" lon="73.822032"><ele>2452</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
-<wpt lat="41.190227" lon="73.819542"><ele>2745</ele><name>过河：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；图上标为涉水处，没有桥。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.202072" lon="73.823591"><ele>2342</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="41.199369" lon="73.822032"><ele>2452</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="41.190227" lon="73.819542"><ele>2745</ele><name>过河：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.1894067" lon="73.8187721"><ele>2784</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="41.184603" lon="73.81662"><ele>2995</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.184603" lon="73.81662"><ele>2995</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.1812638" lon="73.8147606"><ele>3081</ele><name>露营地 / Wide flat area</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="41.169516" lon="73.808234"><ele>3408</ele><name>过河：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.169516" lon="73.808234"><ele>3408</ele><name>过河：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.169444" lon="73.808429"><ele>3410</ele><name>溪水：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.169997" lon="73.808384"><ele>3409</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 50 米。附近是塞马鲁塔什。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.1690598" lon="73.8064956"><ele>3429</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="41.157085" lon="73.785288"><ele>2639</ele><name>溪水：奥别克 / Aubek</name><desc>Аубек；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.156786" lon="73.73221"><ele>2079</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.156786" lon="73.73221"><ele>2079</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.157171" lon="73.725469"><ele>2066</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="41.154764" lon="73.696772"><ele>1960</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="41.154764" lon="73.696772"><ele>1960</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.1571136" lon="73.6799962"><ele>1987</ele><name>泉水 / spring</name><desc>Source；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.1524874" lon="73.6664673"><ele>1860</ele><name>路边的蒙古包餐馆 / (Yurt) Cafés/Restaurants next to street</name><desc>(Yurt) Cafés/Restaurants next to street；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
 <wpt lat="41.151128" lon="73.664188"><ele>1857</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 70 米。附近是路边的蒙古包餐馆。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.149769" lon="73.66326"><ele>1850</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.149769" lon="73.66326"><ele>1850</ele><name>过河：奥别克 / Aubek</name><desc>Аубек；小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.1079266" lon="73.6532064"><ele>2637</ele><name>垭口（2,630 米） / Pass 2630m</name><desc>Pass 2630m；开放街图标注的垭口。</desc><type>垭口</type></wpt>
-<wpt lat="41.086676" lon="73.618905"><ele>2043</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.086676" lon="73.618905"><ele>2043</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.086676" lon="73.618905"><ele>2043</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.0736878" lon="73.648875"><ele>2501</ele><name>库姆别尔垭口 / Kum Bel pass</name><desc>Kum Bel pass；开放街图标注的垭口。</desc><type>垭口</type></wpt>
-<wpt lat="41.051472" lon="73.696068"><ele>1845</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.051472" lon="73.696068"><ele>1845</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.051472" lon="73.696068"><ele>1845</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.0515" lon="73.7074"><ele>1920</ele><name>库姆别尔山口 / Kum-Bel Pass</name><desc>перевал Кум-Бель；低山口，位置取轨迹上的点。</desc><type>垭口</type></wpt>
 <wpt lat="41.04114" lon="73.710536"><ele>1757</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.041426" lon="73.709507"><ele>1753</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 90 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
-<wpt lat="41.041091" lon="73.71048"><ele>1757</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="41.041091" lon="73.71048"><ele>1757</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.0328524" lon="73.7287036"><ele>2110</ele><name>垭口（2,110 米） / Pass 2110m</name><desc>Pass 2110m；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="41.011517" lon="73.739497"><ele>1708</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.9867952" lon="73.7759773"><ele>2720</ele><name>垭口（2,720 米） / Pass 2720m</name><desc>Pass 2720m；开放街图标注的垭口。</desc><type>垭口</type></wpt>
@@ -57,9 +57,9 @@
 <wpt lat="40.730102" lon="73.670418"><ele>1723</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.7213262" lon="73.6742064"><ele>1958</ele><name>库尔杜克垭口 / Kulduk pass</name><desc>Kulduk pass；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.706798" lon="73.685436"><ele>1792</ele><name>溪水：科克扬加克 / Kok-Jangak</name><desc>Кок-Жангак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.7096" lon="73.7555"><ele>2546</ele><name>库库恰克垭口 / Kukunchak Pass</name><desc>перевал Кукунчак；费尔干纳山西侧。</desc><type>垭口</type></wpt>
+<wpt lat="40.7096" lon="73.7555"><ele>2546</ele><name>库昆恰克垭口 / Kukunchak Pass</name><desc>перевал Кукунчак；费尔干纳山西侧。</desc><type>垭口</type></wpt>
 <wpt lat="40.665729" lon="73.86375"><ele>1757</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.661433" lon="73.86859"><ele>1748</ele><name>过河：卡拉库尔贾 / Kara-Kulja</name><desc>Кара-Кулжа；小路在这里过河，图上没有标桥，要准备涉水。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="40.661433" lon="73.86859"><ele>1748</ele><name>过河：卡拉库尔贾 / Kara-Kulja</name><desc>Кара-Кулжа；这里是大河，不要涉水，走最近的桥。图上没有桥，小路画到河边不代表能走过去。</desc><type>过河</type></wpt>
 <wpt lat="40.657592" lon="73.859539"><ele>1732</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 210 米。附近是卡拉库尔贾。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="40.656726" lon="73.853631"><ele>1723</ele><name>河水：卡拉库尔贾 / Kara-Kulja</name><desc>Кара-Кулжа；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.6304" lon="73.8956"><ele>3080</ele><name>阿塔拉捷克丘垭口 / Atala-Tektyu Pass</name><desc>перевал Атала-Тектю</desc><type>垭口</type></wpt>

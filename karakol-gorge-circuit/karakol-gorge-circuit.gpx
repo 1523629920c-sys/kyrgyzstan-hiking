@@ -20,7 +20,7 @@
 <wpt lat="42.329347" lon="78.468445"><ele>2456</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3222113" lon="78.4694343"><ele>2464</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.318508" lon="78.4694746"><ele>2527</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.316373" lon="78.471023"><ele>2535</ele><name>过河：艾托尔 / Aytor</name><desc>Айтор；图上标为涉水处，没有桥。上午水小，午后融雪水大。</desc><type>过河</type></wpt>
+<wpt lat="42.316373" lon="78.471023"><ele>2535</ele><name>过河：艾托尔 / Aytor</name><desc>Айтор；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.3141283" lon="78.470847"><ele>2543</ele><name>饮水点 / drinking water</name><desc>питьевая вода；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.31502" lon="78.470364"><ele>2548</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是艾托尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.30063" lon="78.438441"><ele>3083</ele><name>溪水：艾托尔 / Aytor</name><desc>Айтор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
