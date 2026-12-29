@@ -5,12 +5,12 @@
 <wpt lat="39.5006852" lon="72.9308608"><ele>3507</ele><name>Nice 蒙古包营地 / Yurtcamp Nice</name><desc>Yurtcamp Nice；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.499634" lon="72.930006"><ele>3513</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.494109" lon="72.92541"><ele>3495</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="39.494162" lon="72.925304"><ele>3492</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.494162" lon="72.925304"><ele>3492</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="39.489001" lon="72.92014"><ele>3567</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.4804865" lon="72.9173526"><ele>3605</ele><name>Topol 营地 / TopolCAMP</name><desc>TopolCAMP；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.4812578" lon="72.9170108"><ele>3605</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4780324" lon="72.9112285"><ele>3626</ele><name>露营地 / camp site</name><desc>Yurt Camp GulBurak；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="39.477454" lon="72.912079"><ele>3619</ele><name>过河：勘探溪 / Razvedyvatelny Stream</name><desc>Разведывательный ручей；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="39.477454" lon="72.912079"><ele>3619</ele><name>过河：勘探溪（大河，不要涉水） / Razvedyvatelny Stream</name><desc>Разведывательный ручей；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.4722" lon="72.911"><ele>3645</ele><name>观景处 / viewpoint</name><desc>смотровая；能看到列宁峰和两侧的雪峰。</desc><type>休息</type></wpt>
 <trk><name>图尔帕尔湖全景步道 / Tulpar-Köl Panorama</name><trkseg>
 <trkpt lat="39.501139" lon="72.930363"><ele>3505</ele></trkpt>

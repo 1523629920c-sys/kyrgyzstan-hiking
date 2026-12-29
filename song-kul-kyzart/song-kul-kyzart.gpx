@@ -12,11 +12,11 @@
 <wpt lat="41.9873297" lon="75.1581113"><ele>2658</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.9713408" lon="75.1690092"><ele>3110</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="41.965" lon="75.171"><ele>3316</ele><name>贾尔吉兹卡拉盖垭口 / Jalgyz-Karagai Pass</name><desc>перевал Жалгыз-Карагай；标高约 3,325 米。第一眼看到颂湖的地方。</desc><type>垭口</type></wpt>
-<wpt lat="41.936772" lon="75.173687"><ele>3075</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="41.936772" lon="75.173687"><ele>3075</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.936773" lon="75.173687"><ele>3075</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.933316" lon="75.174465"><ele>3068</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 40 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.9153922" lon="75.1436984"><ele>3019</ele><name>露营地 / Yurt Camp</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="41.91586" lon="75.136796"><ele>3016</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="41.91586" lon="75.136796"><ele>3016</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="41.91586" lon="75.136796"><ele>3016</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.9193419" lon="75.1168011"><ele>3018</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="41.919546" lon="75.115025"><ele>3014</ele><name>湖水：颂湖 / Song-Kul</name><desc>Соң-Көл；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
