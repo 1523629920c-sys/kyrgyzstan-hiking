@@ -3,12 +3,17 @@
 <metadata><name>阿赖穿越（低线和高线）</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 3.2–4.1 公里，第 5.5–5.6 公里，第 14.1–22.8 公里，第 44.4–44.9 公里，第 55.9–56.1 公里，第 102.5–102.6 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="40.2051" lon="72.6819"><ele>1595</ele><name>克尔格孜阿塔 / Kyrgyz-Ata</name><desc>Кыргыз-Ата；国家公园，低线经过，园内不能生火。</desc><type>营地</type></wpt>
 <wpt lat="40.1998817" lon="72.6912889"><ele>1645</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
+<wpt lat="40.199124" lon="72.690986"><ele>1650</ele><name>过河：阿克布拉克（按大河对待） / Ak-Bulak</name><desc>Ак-Булак；这条水有多大没查到（图上标为小溪，但上游至少 7 公里长），按大河对待：不要涉水，先找最近的桥。车路过河，图上没有标桥，有没有桥不能确定。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="40.194718" lon="72.690073"><ele>1690</ele><name>溪水：阿克布拉克 / Ak-Bulak</name><desc>Ак-Булак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.180309" lon="72.680405"><ele>1868</ele><name>过河：阿克布拉克（按大河对待） / Ak-Bulak</name><desc>Ак-Булак；这条水有多大没查到（图上标为小溪，但上游至少 4 公里长），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
+<wpt lat="40.171972" lon="72.683444"><ele>1983</ele><name>过河：阿克布拉克（按大河对待） / Ak-Bulak</name><desc>Ак-Булак；这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="40.170445" lon="72.684948"><ele>2009</ele><name>溪水：阿克布拉克 / Ak-Bulak</name><desc>Ак-Булак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.165121" lon="72.691361"><ele>2123</ele><name>过河：阿克布拉克（按大河对待） / Ak-Bulak</name><desc>Ак-Булак；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。从这里到第 6.2 公里，线和这条水相交约 4 次，其中有推算的路段，不等于要过这么多次，但哪一处都不要涉水。</desc><type>过河</type></wpt>
 <wpt lat="40.1582242" lon="72.7068305"><ele>2576</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="40.1479752" lon="72.6952307"><ele>2608</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="40.129024" lon="72.695905"><ele>2465</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="40.113738" lon="72.697542"><ele>2749</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="40.052431" lon="72.713214"><ele>3438</ele><name>过河：科尔贡（按大河对待） / Korgon</name><desc>Коргон；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="40.038512" lon="72.717778"><ele>3589</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.0376365" lon="72.7284471"><ele>3866</ele><name>库姆别尔垭口 / Kumbel Pass</name><desc>Кумбель；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.0415665" lon="72.7395672"><ele>3762</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
@@ -35,6 +40,7 @@
 <wpt lat="39.939187" lon="72.8871117"><ele>3141</ele><name>萨雷别尔垭口 / Sary-Bel Pass</name><desc>Сары-Бель；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.9507356" lon="72.9134375"><ele>3036</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.9622211" lon="72.9189017"><ele>2917</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="39.957068" lon="72.945705"><ele>2264</ele><name>过河：恰特尔塔什（按大河对待） / Chatyr-Tash</name><desc>Чатыр-Таш；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.958114" lon="72.951776"><ele>2183</ele><name>河水：北吉普提克苏 / North Jiptik-Suu</name><desc>Северный Джиптик-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.9647264" lon="72.9609864"><ele>2173</ele><name>住宿点 / lodging</name><desc>Guesthouse Junuz；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="39.9670254" lon="72.9648182"><ele>2164</ele><name>小店 / shop</name><desc>магазин；开放街图标注的小店，山村小店不一定天天开。</desc><type>补给</type></wpt>
@@ -57,6 +63,7 @@
 <wpt lat="39.8338351" lon="72.9465932"><ele>3452</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.818986" lon="72.935167"><ele>3733</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.807" lon="72.9342"><ele>4172</ele><name>吉普提克垭口 / Jiptik Pass</name><desc>перевал Жиптик；标高 4,185 米，阿赖高地环线也走这里。</desc><type>垭口</type></wpt>
+<wpt lat="39.798811" lon="72.930187"><ele>3819</ele><name>过河：南吉普提克苏（按大河对待） / South Jiptik-Suu</name><desc>Южный Джиптик-суу；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.7968706" lon="72.9301002"><ele>3763</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.782464" lon="72.927927"><ele>3449</ele><name>过河：恰普达拉（按大河对待） / Chap-Dara</name><desc>Чап-Дара；这条水有多大没查到（图上标为小溪，但上游至少 4 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.7714494" lon="72.9324224"><ele>3314</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
@@ -92,10 +99,13 @@
 <wpt lat="39.5006852" lon="72.9308608"><ele>3507</ele><name>Nice 蒙古包营地 / Yurtcamp Nice</name><desc>Yurtcamp Nice；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.4953334" lon="72.9273881"><ele>3536</ele><name>露营地 / camp site</name><desc>Buaisha Yurt Camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.494162" lon="72.925304"><ele>3493</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.491587" lon="72.92239"><ele>3560</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
+<wpt lat="39.484694" lon="72.918704"><ele>3596</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.4812578" lon="72.9170108"><ele>3606</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4804865" lon="72.9173526"><ele>3605</ele><name>Topol 营地 / TopolCAMP</name><desc>TopolCAMP；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.451796" lon="72.9081038"><ele>3804</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4499032" lon="72.9074913"><ele>3859</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="39.445751" lon="72.905716"><ele>3926</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.444074" lon="72.9043977"><ele>3935</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4372" lon="72.8994"><ele>4132</ele><name>旅行者垭口 / Traveller's Pass</name><desc>перевал Путешественников；低线末尾的加走路段，标高 4,130 米，看列宁峰。</desc><type>垭口</type></wpt>
 <trk><name>阿赖穿越（低线和高线） / Alay Traverse</name><trkseg>

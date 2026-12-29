@@ -5,7 +5,9 @@
 <wpt lat="39.5006852" lon="72.9308608"><ele>3507</ele><name>Nice 蒙古包营地 / Yurtcamp Nice</name><desc>Yurtcamp Nice；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.499634" lon="72.930006"><ele>3513</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.494162" lon="72.925304"><ele>3492</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.491587" lon="72.92239"><ele>3561</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.491454" lon="72.922343"><ele>3561</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="39.484694" lon="72.918704"><ele>3596</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.4822" lon="72.9126"><ele>3605</ele><name>列宁峰大本营 / Lenin Peak Base Camp</name><desc>базовый лагерь пика Ленина, Ачык-Таш；登山公司的黄色帐篷营地。</desc><type>营地</type></wpt>
 <wpt lat="39.4804865" lon="72.9173526"><ele>3605</ele><name>Topol 营地 / TopolCAMP</name><desc>TopolCAMP；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.4812578" lon="72.9170108"><ele>3605</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
@@ -13,6 +15,7 @@
 <wpt lat="39.4518678" lon="72.9093673"><ele>3811</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.451796" lon="72.9081038"><ele>3805</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4499032" lon="72.9074913"><ele>3859</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
+<wpt lat="39.445751" lon="72.905716"><ele>3926</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.444074" lon="72.9043977"><ele>3935</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.4372" lon="72.8994"><ele>4132</ele><name>旅行者垭口 / Traveller's Pass</name><desc>перевал Путешественников；标高约 4,130 米，登山队往一号营地走的必经之路。</desc><type>垭口</type></wpt>
 <wpt lat="39.436666" lon="72.900946"><ele>4106</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>

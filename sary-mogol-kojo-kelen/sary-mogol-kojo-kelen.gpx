@@ -2,11 +2,13 @@
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>萨雷莫戈尔垭口–科若克连</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。这些地方图上没有小路，是按地形推算的：第 0.1–0.7 公里。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="39.8054" lon="72.8545"><ele>3713</ele><name>山谷起点 / trailhead north of Sary-Mogol</name><desc>начало тропы, к северу от Сары-Могола；萨雷莫戈尔村北边约 16 公里，要包车来。</desc><type>车站</type></wpt>
+<wpt lat="39.806403" lon="72.8486"><ele>3572</ele><name>过河：萨雷莫戈尔（按大河对待） / Sary-Mogol</name><desc>Сары-Могол；这条水有多大没查到（图上标为小溪，但上游至少 7 公里长），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.8056243" lon="72.8480425"><ele>3555</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="39.808398" lon="72.8437664"><ele>3674</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.809077" lon="72.837357"><ele>3712</ele><name>过河：萨雷莫戈尔（按大河对待） / Sary-Mogol</name><desc>Сары-Могол；这条水有多大没查到（图上标为小溪，但上游至少 6 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.810815" lon="72.832988"><ele>3746</ele><name>过河：萨雷莫戈尔（按大河对待） / Sary-Mogol</name><desc>Сары-Могол；这条水有多大没查到（图上标为小溪，但上游至少 5 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.8124732" lon="72.827963"><ele>3802</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="39.81448" lon="72.825704"><ele>3863</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 4 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.8171005" lon="72.8192174"><ele>3979</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.81658" lon="72.818241"><ele>3972</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 180 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="39.820716" lon="72.814954"><ele>3960</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

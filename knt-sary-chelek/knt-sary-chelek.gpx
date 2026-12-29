@@ -7,6 +7,7 @@
 <wpt lat="41.818795" lon="71.957142"><ele>1285</ele><name>过桥：阿尔克特溪 / Arkyt-Say</name><desc>Аркыт-Сай；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.819144" lon="71.956444"><ele>1288</ele><name>溪水：特门扎克 / Tomon-Jak</name><desc>Төмөн-Жак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.849702" lon="71.948759"><ele>1465</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.851303" lon="71.947312"><ele>1476</ele><name>过河：克奇基尔（按大河对待） / Kechikil</name><desc>Кечикил；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.859973" lon="71.976757"><ele>1867</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 170 米。附近是克列科尔湖。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.873" lon="71.977"><ele>1881</ele><name>萨雷切列克湖 / Sary-Chelek Lake</name><desc>озеро Сары-Челек；湖边常有本地人烧烤。</desc><type>休息</type></wpt>
 <wpt lat="41.872629" lon="71.97722"><ele>1883</ele><name>过河（大河，不要涉水）</name><desc>这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有桥，这段线是按地形推算的，不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
@@ -22,6 +23,7 @@
 <wpt lat="41.897888" lon="72.037722"><ele>1808</ele><name>过桥：卡拉苏 / Kara-Suu</name><desc>Кара-Суy；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.900847" lon="72.035009"><ele>1818</ele><name>湖水：卡拉苏（卡拉卡梅什） / Kara-Suu (Kara-Kamysh)</name><desc>Кара-Суу (Каракамыш)；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.914158" lon="72.032375"><ele>1811</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 80 米。附近是卡拉苏。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
+<wpt lat="41.925774" lon="72.023247"><ele>1836</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.929549" lon="72.0233317"><ele>1849</ele><name>老树下的休息处 / Oasis under an old tree</name><desc>Oasis under an old tree；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.931256" lon="72.056739"><ele>2442</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.929913" lon="72.0672024"><ele>2834</ele><name>库甘德垭口 / Kugandy Pass</name><desc>Куганды；开放街图标注的垭口。</desc><type>垭口</type></wpt>

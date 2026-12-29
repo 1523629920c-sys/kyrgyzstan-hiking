@@ -45,6 +45,7 @@
 <wpt lat="42.3496276" lon="78.6113233"><ele>2811</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.3501562" lon="78.6147345"><ele>2765</ele><name>餐馆 / cafe</name><desc>yurt camp Airan；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
 <wpt lat="42.35433" lon="78.62173"><ele>2598</ele><name>谷口营地 / Keldike Yurt Camp</name><desc>юрточный лагерь Кельдике；凯尔迪克河谷汇入阿拉善河谷的地方。</desc><type>营地</type></wpt>
+<wpt lat="42.354738" lon="78.622456"><ele>2583</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 7 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.354773" lon="78.622245"><ele>2587</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.3589607" lon="78.6205621"><ele>2587</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.3669246" lon="78.614736"><ele>2540</ele><name>餐馆 / cafe</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>

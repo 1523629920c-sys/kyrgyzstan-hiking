@@ -46,6 +46,7 @@
 <wpt lat="42.534489" lon="74.840755"><ele>2680</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 70 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.536197" lon="74.841544"><ele>2686</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.544769" lon="74.86308"><ele>2472</ele><name>河水：伊塞克阿塔 / Issyk-Ata Peak</name><desc>Иссык-Ата；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.558151" lon="74.884378"><ele>2265</ele><name>过河：阿克科尔（按大河对待） / Ak-Kol</name><desc>Ак-Кель；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.5620585" lon="74.8870614"><ele>2223</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.5687592" lon="74.8911376"><ele>2146</ele><name>露营地 / Place for camping near the water source</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.5756036" lon="74.8952338"><ele>2063</ele><name>露营地 / Place for camping</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>

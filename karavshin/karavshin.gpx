@@ -45,6 +45,7 @@
 <wpt lat="39.6563015" lon="70.1990745"><ele>2796</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="39.657796" lon="70.202443"><ele>2828</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.668" lon="70.226"><ele>3196</ele><name>科什迈诺克垭口 / Kosh-Mainok Pass</name><desc>перевал Кош-Майнок；约 3,200 米。</desc><type>垭口</type></wpt>
+<wpt lat="39.661737" lon="70.23463"><ele>3111</ele><name>过河：科什迈莫克（按大河对待） / Kosh-Maymok</name><desc>Кош-Маймок；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="39.661737" lon="70.23463"><ele>3111</ele><name>溪水：科什迈莫克 / Kosh-Maymok</name><desc>Кош-Маймок；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="39.6623934" lon="70.2491459"><ele>3693</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="39.6618" lon="70.2535"><ele>3688</ele><name>卡拉苏垭口 / Kara-Suu Pass</name><desc>перевал Кара-Суу；图上标 3,720 米，翻过去就是卡拉苏山谷。</desc><type>垭口</type></wpt>

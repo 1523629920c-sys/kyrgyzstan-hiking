@@ -14,6 +14,7 @@
 <wpt lat="41.545979" lon="72.685614"><ele>1353</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.534514" lon="72.679673"><ele>1445</ele><name>河水：卡拉库尔 / Kara-Kol</name><desc>Кара-Көл；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.531697" lon="72.700068"><ele>1657</ele><name>河水：卡拉库尔 / Kara-Kul</name><desc>Кара-Куль；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.524456" lon="72.71283"><ele>1828</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着湖），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.524442" lon="72.712719"><ele>1829</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.523616" lon="72.714558"><ele>1824</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 60 米。附近是卡拉库尔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.504524" lon="72.700812"><ele>2166</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -36,6 +37,8 @@
 <wpt lat="41.431397" lon="72.871572"><ele>2848</ele><name>过河（大河，不要涉水）</name><desc>这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 3 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.426011" lon="72.847133"><ele>2616</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.343626" lon="72.842864"><ele>2186</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.341142" lon="72.84289"><ele>2117</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 6 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
+<wpt lat="41.337222" lon="72.850794"><ele>2015</ele><name>过河：灌溉渠（按大河对待） / Irrigation channel</name><desc>Irrigation channel；这条水有多大没查到（图上标为小溪，但上游至少 7 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。从这里到第 66.6 公里，图上和这条水相交约 2 次，每一处都不要涉水。</desc><type>过河</type></wpt>
 <wpt lat="41.336722" lon="72.852636"><ele>2005</ele><name>溪水：灌溉渠 / Irrigation channel</name><desc>Irrigation channel；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.3387401" lon="72.9006597"><ele>1564</ele><name>友谊民宿 / Friendship Guest House</name><desc>Friendship Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="41.337865" lon="72.899158"><ele>1566</ele><name>过桥：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>

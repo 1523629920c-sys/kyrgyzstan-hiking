@@ -4,6 +4,7 @@
 <wpt lat="42.6046" lon="74.6623"><ele>1797</ele><name>阿拉梅金疗养院 / Teplye Klyuchi, Alamedin</name><desc>санаторий «Тёплые Ключи», Аламедин；公路尽头的温泉疗养院，步道从这里往南。</desc><type>车站</type></wpt>
 <wpt lat="42.602285" lon="74.661406"><ele>1779</ele><name>过桥：阿拉梅金 / Alamedin</name><desc>Аламүдүн；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.6018568" lon="74.6611734"><ele>1780</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="42.600103" lon="74.661295"><ele>1805</ele><name>过河：库鲁克奇恰尔（按大河对待） / Kurukchichar</name><desc>Курукчичар；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.593501" lon="74.661678"><ele>1825</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.585858" lon="74.661293"><ele>1868</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.580249" lon="74.66001"><ele>1901</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

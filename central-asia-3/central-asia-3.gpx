@@ -27,9 +27,12 @@
 <wpt lat="41.169444" lon="73.808429"><ele>3410</ele><name>溪水：塞马鲁塔什 / Saimaluu-Tash</name><desc>Саймалуу Таш；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.169997" lon="73.808384"><ele>3409</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 50 米。附近是塞马鲁塔什。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.1690598" lon="73.8064956"><ele>3429</ele><name>垭口 / pass</name><desc>перевал；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="41.157131" lon="73.785221"><ele>2638</ele><name>过河：奥别克（按大河对待） / Aubek</name><desc>Аубек；这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.157085" lon="73.785288"><ele>2639</ele><name>溪水：奥别克 / Aubek</name><desc>Аубек；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.158878" lon="73.750775"><ele>2191</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.156786" lon="73.73221"><ele>2079</ele><name>过河：奥别克（大河，不要涉水） / Aubek</name><desc>Аубек；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.157171" lon="73.725469"><ele>2066</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.154976" lon="73.705788"><ele>1997</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 3 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.154764" lon="73.696772"><ele>1960</ele><name>过河：奥别克（大河，不要涉水） / Aubek</name><desc>Аубек；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="41.1571136" lon="73.6799962"><ele>1987</ele><name>泉水 / spring</name><desc>Source；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="41.1524874" lon="73.6664673"><ele>1860</ele><name>路边的蒙古包餐馆 / (Yurt) Cafés/Restaurants next to street</name><desc>(Yurt) Cafés/Restaurants next to street；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
@@ -46,6 +49,7 @@
 <wpt lat="41.041426" lon="73.709507"><ele>1753</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 90 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.041091" lon="73.71048"><ele>1757</ele><name>过河（大河，不要涉水）</name><desc>这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.0328524" lon="73.7287036"><ele>2110</ele><name>垭口（2,110 米） / Pass 2110m</name><desc>Pass 2110m；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="41.011436" lon="73.739313"><ele>1703</ele><name>过河（大河，不要涉水）</name><desc>这里是大河（上游至少 15 公里长），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.011517" lon="73.739497"><ele>1708</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.9867952" lon="73.7759773"><ele>2720</ele><name>垭口（2,720 米） / Pass 2720m</name><desc>Pass 2720m；开放街图标注的垭口。</desc><type>垭口</type></wpt>
 <wpt lat="40.885105" lon="73.774097"><ele>1437</ele><name>河水：亚瑟 / Yassy</name><desc>Яссы；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -56,6 +60,7 @@
 <wpt lat="40.754287" lon="73.646731"><ele>1460</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.730102" lon="73.670418"><ele>1723</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.7213262" lon="73.6742064"><ele>1958</ele><name>库尔杜克垭口 / Kulduk pass</name><desc>Kulduk pass；开放街图标注的垭口。</desc><type>垭口</type></wpt>
+<wpt lat="40.706798" lon="73.685436"><ele>1792</ele><name>过河：科克扬加克（按大河对待） / Kok-Jangak</name><desc>Кок-Жангак；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="40.706798" lon="73.685436"><ele>1792</ele><name>溪水：科克扬加克 / Kok-Jangak</name><desc>Кок-Жангак；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="40.7096" lon="73.7555"><ele>2546</ele><name>库昆恰克垭口 / Kukunchak Pass</name><desc>перевал Кукунчак；费尔干纳山西侧。</desc><type>垭口</type></wpt>
 <wpt lat="40.665729" lon="73.86375"><ele>1757</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

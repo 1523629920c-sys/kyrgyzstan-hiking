@@ -5,6 +5,7 @@
 <wpt lat="42.6490171" lon="74.5024335"><ele>1622</ele><name>餐馆 / cafe</name><desc>кафе；开放街图标注的餐馆或茶馆。</desc><type>补给</type></wpt>
 <wpt lat="42.642166" lon="74.50242"><ele>1761</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.635606" lon="74.500076"><ele>1901</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.626385" lon="74.506675"><ele>1958</ele><name>过河：博伊罗克（按大河对待） / Boyrok</name><desc>Бөйрөк；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.6253131" lon="74.5070248"><ele>1977</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="42.6247" lon="74.5065"><ele>2003</ele><name>桦树林 / birch grove</name><desc>берёзовая роща；过小溪后就进林子，再往里有一片空地。</desc><type>休息</type></wpt>
 <trk><name>博伊罗克桦树林 / Boirok Birch Grove</name><trkseg>

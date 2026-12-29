@@ -13,7 +13,9 @@
 <wpt lat="41.3387401" lon="72.9006597"><ele>1562</ele><name>友谊民宿 / Friendship Guest House</name><desc>Friendship Guest House；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="41.337865" lon="72.899158"><ele>1566</ele><name>过桥：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="41.339761" lon="72.896526"><ele>1586</ele><name>河水：阿尔斯兰博布 / Arslanbob</name><desc>Арстанбап；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.336789" lon="72.852839"><ele>2007</ele><name>过河：灌溉渠（按大河对待） / Irrigation channel</name><desc>Irrigation channel；这条水有多大没查到（图上标为小溪，但上游至少 7 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。从这里到第 7.9 公里，图上和这条水相交约 2 次，每一处都不要涉水。</desc><type>过河</type></wpt>
 <wpt lat="41.337212" lon="72.850708"><ele>2015</ele><name>溪水：灌溉渠 / Irrigation channel</name><desc>Irrigation channel；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="41.341142" lon="72.84289"><ele>2118</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 6 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.341253" lon="72.842911"><ele>2122</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.3761" lon="72.8029"><ele>3279</ele><name>查克马克塔什垭口 / Chakmak-Tash Pass</name><desc>перевал Чакмак-Таш；攻略写 3,262 米，图上量得约 3,280 米。名字按攻略对上的，图上没有标名。</desc><type>垭口</type></wpt>
 <wpt lat="41.426024" lon="72.847171"><ele>2619</ele><name>河水：迈卢苏 / Mailuu-Suu</name><desc>Майлуу-Суу；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

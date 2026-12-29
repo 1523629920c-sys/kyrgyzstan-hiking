@@ -7,10 +7,12 @@
 <wpt lat="42.523275" lon="74.281547"><ele>2011</ele><name>河水：索库卢克 / Sokuluk</name><desc>Сокулук；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5247987" lon="74.270532"><ele>2126</ele><name>瀑布 / waterfall</name><desc>водопад；开放街图标注的瀑布。</desc><type>瀑布</type></wpt>
 <wpt lat="42.524527" lon="74.270841"><ele>2128</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="42.52248" lon="74.265584"><ele>2261</ele><name>过河：阿舒托尔（大河，不要涉水） / Ashuu-Tor</name><desc>Ашуу-Төр；这里是大河（图上标为河），不要涉水，先找最近的桥。这里图上没有小路，线是顺着水画的，只表示方向，不代表人要在水里走，也不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。从这里到第 6.8 公里，线都顺着这条水画，哪一处都不要涉水。</desc><type>过河</type></wpt>
 <wpt lat="42.520802" lon="74.264652"><ele>2279</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.509227" lon="74.259057"><ele>2481</ele><name>河水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.500957" lon="74.253727"><ele>2590</ele><name>溪水：阿舒托尔 / Ashuu-Tor</name><desc>Ашуу-Төр；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4994" lon="74.2536"><ele>2603</ele><name>阿舒托尔瀑布 / Ashuu-Tor Waterfalls</name><desc>водопады Ашуу-Тор；上下两级，相隔不远。</desc><type>瀑布</type></wpt>
+<wpt lat="42.499406" lon="74.253598"><ele>2602</ele><name>过河：阿舒托尔（按大河对待） / Ashuu-Tor</name><desc>Ашуу-Төр；这条水有多大没查到（图上标为小溪，但上游至少 6 公里长），按大河对待：不要涉水，先找最近的桥。这里图上没有小路，线是顺着水画的，只表示方向，不代表人要在水里走，也不代表这里能过。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <trk><name>索库卢克山谷和阿舒托尔瀑布 / Sokuluk Valley &amp; Ashuu-Tor Falls</name><trkseg>
 <trkpt lat="42.532614" lon="74.276649"><ele>1984</ele></trkpt>
 <trkpt lat="42.532487" lon="74.276758"><ele>1985</ele></trkpt>
