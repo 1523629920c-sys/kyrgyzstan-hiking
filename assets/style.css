@@ -91,6 +91,7 @@ h1{margin:44px 0 14px;font-size:clamp(36px,3.8vw,58px);font-weight:900;letter-sp
 .外名 span{display:block}
 .外{display:block;font-size:13px;line-height:1.5;color:var(--淡墨)}
 .警告{margin:0 0 24px;padding:16px 22px;background:#fdeceb;border-left:5px solid var(--红)} .警告 h3{margin:0 0 6px} .警告 p:last-child{margin:0}
+.警示{margin:0 0 16px;padding:14px 18px;background:var(--纸);border:1px solid var(--线);border-left:5px solid var(--棕)} .警示.重{background:#fdeceb;border-left-color:var(--红)} .警示 h3{margin:0 0 6px} .警示.重 h3{color:var(--红)} .警示 p:last-child{margin:0}
 .短句{margin:0 0 8px;font-size:19px;line-height:1.75}
 .总数{margin:0 0 28px;font-size:19px;font-weight:600}
 h2{margin:64px 0 16px;font-size:28px;font-weight:900;scroll-margin-top:64px}

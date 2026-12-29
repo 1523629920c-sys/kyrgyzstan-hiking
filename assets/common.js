@@ -547,6 +547,31 @@ Object.assign(window.公共内容.来源, {
   "https://www.openstreetmap.org/relation/19847461",
   "开放街图里的分段轨迹，从阿拉湖垭口一段开始"
  ],
+ "fcdo-区": [
+  "英国外交部：Kyrgyzstan, Regional risks",
+  "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/regional-risks",
+  "塔吉克边境可能有未爆弹药和地雷，2026 年 12 月 30 日查看"
+ ],
+ "fcdo-山": [
+  "英国外交部：Kyrgyzstan, Safety and security",
+  "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security",
+  "徒步风险和山地救援，2026 年 12 月 30 日查看"
+ ],
+ "加": [
+  "加拿大政府：Kyrgyzstan travel advice",
+  "https://travel.gc.ca/destinations/kyrgyzstan",
+  "塔吉克、乌兹别克边境的雷区提醒，2026 年 11 月 19 日更新"
+ ],
+ "cdc-高": [
+  "美国疾控中心：High-Altitude Travel and Altitude Illness",
+  "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+  "高原病的症状和处理"
+ ],
+ "nps-河": [
+  "美国国家公园管理局：Safe River Crossings",
+  "https://home.nps.gov/articles/safe-river-crossings.htm",
+  "过河安全"
+ ],
  "cv-osh": [
   "Caravanistan: Osh transport guide",
   "https://caravanistan.com/kyrgyzstan/south/osh/transport/",
