@@ -18,7 +18,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .文栏{min-width:0;padding:0 clamp(24px,3.4vw,56px) 80px;background:var(--纸);border-left:1px solid var(--墨)}
 
 /* ---------- 地图 ---------- */
-.图盒{position:relative;overflow:hidden;background:#e4ebe4;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.图盒{touch-action:pan-x pan-y;position:relative;overflow:hidden;background:#e4ebe4;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .图盒:focus-visible{outline-offset:-4px}
 .图面{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
 .拖动中 .图面{cursor:grabbing}

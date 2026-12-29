@@ -226,40 +226,22 @@
 
     /* ---------- 操作 ---------- */
     绑操作() {
-      const 指 = new Map(); let 末 = null, 动过 = 0, 速 = [0, 0], 时 = 0;
+      const 指 = new Map(); let 末 = null, 动过 = 0, 速 = [0, 0], 时 = 0;      /* 指：按下的鼠标或笔；手指另走下面的触摸事件 */
       const 位 = e => { const r = this.盒.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
-      const 双 = () => { const [a, b] = [...指.values()]; return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, d: Math.hypot(a[0] - b[0], a[1] - b[1]) }; };
-      const 面 = this.面, 在标 = e => e.pointerType !== "mouse" && !!e.target.closest(".标,.群");      /* 手指正好落在标记上，也要能拖动和双指缩放 */
-      this.盒.addEventListener("pointerdown", e => {
-        if (e.button || e.target !== 面 && !在标(e)) return;
-        cancelAnimationFrame(this.飞号); if (e.target === 面) 面.setPointerCapture(e.pointerId);
-        指.set(e.pointerId, 位(e)); 末 = 指.size === 2 ? 双() : null; 动过 = 0; 速 = [0, 0]; 时 = performance.now();
-        this.盒.classList.add("拖动中");
-      });
-      this.盒.addEventListener("pointermove", e => {
-        const p = 位(e);
-        if (!指.has(e.pointerId)) { if (e.pointerType === "mouse" && e.target === 面) this.探(p); return; }
-        const 旧 = 指.get(e.pointerId); 指.set(e.pointerId, p);
-        if (指.size === 1) {
-          const dx = p[0] - 旧[0], dy = p[1] - 旧[1], t = performance.now(), dt = Math.max(1, t - 时);
-          动过 += Math.abs(dx) + Math.abs(dy); 速 = [速[0] * .6 + dx / dt * .4, 速[1] * .6 + dy / dt * .4]; 时 = t;
-          if (动过 > 3) this.跟随 = null;
-          this.定(this.x - dx / this.k, this.y - dy / this.k, this.k);
-        } else if (指.size === 2) {
-          const n = 双(); 动过 = 99;
-          if (末) { this.x -= (n.x - 末.x) / this.k; this.y -= (n.y - 末.y) / this.k; this.缩(n.d / Math.max(1, 末.d), n.x, n.y); }
-          末 = n;
-        }
-      });
-      const 放 = e => {
-        if (!指.delete(e.pointerId)) return;
-        末 = 指.size === 2 ? 双() : null;
-        if (指.size) return;
+      const 面 = this.面, 可拖 = o => !!o.closest(".图面,.标,.群");
+      const 起步 = () => { cancelAnimationFrame(this.飞号); 速 = [0, 0]; 时 = performance.now(); this.盒.classList.add("拖动中"); };
+      const 拖 = (dx, dy) => {
+        const t = performance.now(), dt = Math.max(1, t - 时);
+        动过 += Math.abs(dx) + Math.abs(dy); 速 = [速[0] * .6 + dx / dt * .4, 速[1] * .6 + dy / dt * .4]; 时 = t;
+        if (动过 > 3) this.跟随 = null;
+        this.定(this.x - dx / this.k, this.y - dy / this.k, this.k);
+      };
+      const 停 = (轻点, 标的, p, 鼠) => {
         this.盒.classList.remove("拖动中");
-        if (e.type === "pointerup" && 动过 < 5) {
-          if (e.target !== 面) return;                         /* 轻点标记，由标记自己处理 */
-          const p = 位(e), 近 = this.圆点.map(([x, y, i]) => [Math.hypot(x - p[0], y - p[1]), i]).filter(q => q[0] < (e.pointerType === "mouse" ? 9 : 16)).sort((a, b) => a[0] - b[0])[0];
-          this.收层 && this.收层(); if (近) return this.选中(近[1]); this.选中(null); this.探(位(e), e.pointerType === "mouse" ? 14 : 26, true); }
+        if (轻点 && 动过 < 5) {
+          if (标的 !== 面) return;                             /* 轻点标记，由标记自己处理 */
+          const 近 = this.圆点.map(([x, y, i]) => [Math.hypot(x - p[0], y - p[1]), i]).filter(q => q[0] < (鼠 ? 9 : 16)).sort((a, b) => a[0] - b[0])[0];
+          this.收层 && this.收层(); if (近) return this.选中(近[1]); this.选中(null); this.探(p, 鼠 ? 14 : 26, true); }
         else if (performance.now() - 时 < 60 && Math.hypot(...速) > .15 && 慢动()) {
           let t0 = performance.now(), [vx, vy] = 速;
           const 滑 = t => {
@@ -270,6 +252,44 @@
           this.飞号 = requestAnimationFrame(滑);
         }
       };
+      /* 手指：每次都直接看屏幕上现有的手指（e.touches），不自己记数。
+         以前靠记“按下、抬起”，放大时圆点会重新合并，手指按着的那个被换掉，抬起的消息就丢了，之后双指一直失灵，要刷新才好 */
+      let 触 = null;
+      const 量指 = e => { const [a, b] = [...e.touches].map(位); return { 号: [...e.touches].slice(0, 2).map(o => o.identifier).join(), 双: !!b, x: b ? (a[0] + b[0]) / 2 : a[0], y: b ? (a[1] + b[1]) / 2 : a[1], d: b ? Math.hypot(a[0] - b[0], a[1] - b[1]) : 0 }; };
+      const 重复 = e => e.图过 || !(e.图过 = true);            /* 同一个事件，标记和地图都会收到，只算一次 */
+      const 触动 = e => {
+        if (重复(e)) return; if (!触 && e.touches.length < 2) return;
+        const n = 量指(e), 旧 = 触; 触 = n; if (n.双) 动过 = 99;
+        if (e.cancelable && 动过 > 3) e.preventDefault();
+        if (!旧 || 旧.号 !== n.号) return;                      /* 手指多了或少了，从这一刻重新算起 */
+        if (!n.双) return 拖(n.x - 旧.x, n.y - 旧.y);
+        this.x -= (n.x - 旧.x) / this.k; this.y -= (n.y - 旧.y) / this.k; this.缩(n.d / Math.max(1, 旧.d), n.x, n.y);
+      };
+      const 触放 = e => {
+        if (重复(e) || !触) return;
+        if (e.touches.length) { 触 = 量指(e); 速 = [0, 0]; return; }
+        触 = null; 停(e.type === "touchend", e.target, 位(e.changedTouches[0]), false);
+      };
+      this.盒.addEventListener("touchstart", e => {
+        const 双 = e.touches.length > 1; 指.clear();
+        if (!双 && !可拖(e.target)) { 触 = null; return; }      /* 一根手指点按钮、滚动列表，照常；两根手指不管按在哪，都缩放地图 */
+        if (双 && e.cancelable) e.preventDefault();
+        if (e.target !== 面) { e.target.addEventListener("touchmove", 触动, { passive: false }); for (const t of ["touchend", "touchcancel"]) e.target.addEventListener(t, 触放); }      /* 标记中途被换掉，也还收得到这根手指 */
+        起步(); 动过 = 双 ? 99 : 0; 触 = 量指(e);
+      }, { passive: false });
+      this.盒.addEventListener("touchmove", 触动, { passive: false });
+      for (const t of ["touchend", "touchcancel"]) this.盒.addEventListener(t, 触放);
+      /* 鼠标和笔 */
+      this.盒.addEventListener("pointerdown", e => {
+        if (e.pointerType === "touch" || e.button || e.target !== 面) return;
+        面.setPointerCapture(e.pointerId); 指.clear(); 指.set(e.pointerId, 位(e)); 动过 = 0; 起步();
+      });
+      this.盒.addEventListener("pointermove", e => {
+        const p = 位(e), 旧 = 指.get(e.pointerId);
+        if (!旧) { if (e.pointerType === "mouse" && e.target === 面) this.探(p); return; }
+        指.set(e.pointerId, p); 拖(p[0] - 旧[0], p[1] - 旧[1]);
+      });
+      const 放 = e => { if (指.delete(e.pointerId)) 停(e.type === "pointerup", e.target, 位(e), e.pointerType === "mouse"); };
       this.盒.addEventListener("pointerup", 放); this.盒.addEventListener("pointercancel", 放);
       面.addEventListener("pointerleave", e => { if (e.pointerType === "mouse" && !指.size) this.报(null); });
       this.盒.addEventListener("wheel", e => {
