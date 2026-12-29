@@ -319,8 +319,8 @@
     建标记() {
       this.标 = this.d.地点.map((p, i) => {
         const b = document.createElement("button");
-        b.type = "button"; b.className = "标 类" + p.类; b.hidden = true; b.dataset.级 = p.级;
-        b.setAttribute("aria-label", `${[p.名, p.俄, p.英].filter(Boolean).join("，")}，第 ${p.公里} 公里，海拔 ${p.海拔} 米`);
+        b.type = "button"; b.className = "标 类" + p.类 + (p.河级 === "大" || p.河级 === "疑" ? " 险" : ""); b.hidden = true; b.dataset.级 = p.级;
+        b.setAttribute("aria-label", `${[p.名, p.俄, p.英].filter(Boolean).join("，")}，第 ${p.公里} 公里，海拔 ${p.海拔} 米${{ 大: "，大河，不要涉水", 疑: "，大小没查到，按大河对待，不要涉水" }[p.河级] || ""}`);
         b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[p.类]}</svg>`;
         b.addEventListener("click", () => this.选中(this.开 === i ? null : i));
         this.标层.append(b); return b;
@@ -478,8 +478,8 @@
       const 小 = 细 < .12 ? 2.6 : 细 < .25 ? 3.2 : 4, 画过 = [];
       this.圆点 = this.圆点.filter(([x, y]) => { if (画过.some(q => Math.abs(q[0] - x) < 小 * 2 && Math.abs(q[1] - y) < 小 * 2) || 放.some(q => Math.hypot(q[0] - x, q[1] - y) < 14)) return false; 画过.push([x, y]); return true; });
       for (const [x, y, i] of this.圆点) {
-        const 类 = 地[i].类; c.globalAlpha = this.当天 && !this.当天.has(i) ? .4 : 1;
-        c.beginPath(); c.arc(x, y, 小, 0, 7); c.fillStyle = 点色[类]; c.fill(); c.lineWidth = 类 === "扎营" ? 1.8 : 1.2; c.strokeStyle = 类 === "扎营" ? "#2c5f3f" : "#fff"; c.stroke();
+        const 类 = 地[i].类, 险 = /大|疑/.test(地[i].河级 || ""); c.globalAlpha = this.当天 && !this.当天.has(i) ? .4 : 1;
+        c.beginPath(); c.arc(x, y, 小, 0, 7); c.fillStyle = 险 ? "#c4122f" : 点色[类]; c.fill(); c.lineWidth = 类 === "扎营" || 险 ? 1.8 : 1.2; c.strokeStyle = 类 === "扎营" ? "#2c5f3f" : 险 ? "#ffd23f" : "#fff"; c.stroke();
       }
       c.globalAlpha = 1; this.已放 = 放;
     }
@@ -625,6 +625,7 @@
         const b = 钮(`<span class="标样 ${形类 ? "类" + 形类 : "字样 样" + 键}">${形类 ? `<svg viewBox="0 0 24 24" aria-hidden="true">${图形[形类]}</svg>` : 键 === "公里" ? "10" : 键 === "行车" ? "" : "河"}</span><span>${名}</span><small>${类们.length ? n + " 处" : ""}</small>`, "", () => { const 开 = this.关层.has(键); this.设层(键, 开); b.setAttribute("aria-pressed", 开); });
         b.setAttribute("aria-pressed", "true"); 框.append(b);
       }
+      if (this.d.地点.some(p => /大|疑/.test(p.河级 || ""))) { const p = document.createElement("p"); p.innerHTML = '<i class="险"></i>红底黄圈：大河，或大小没查到的水。不要涉水，先找桥'; 框.append(p); }
       if ((this.d.推 || []).length) { const p = document.createElement("p"); p.innerHTML = '<i></i>断开的红线：图上没有小路，按地形推算'; 框.append(p); }
       if (this.车) { const p = document.createElement("p"); p.className = "车例"; p.innerHTML = '<i class="去"></i>从奥什去<br><i class="回"></i>回奥什<br><i class="叠"></i>去和回走同一条路<br><i class="虚"></i>飞机或步行'; 框.append(p); }
       return 钮层;

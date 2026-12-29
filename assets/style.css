@@ -30,6 +30,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .标 svg,.图例 svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .标.类取水,.标样.类取水,.途中 .符.类取水{background:#1f8fb0}
 .标.类过河,.标样.类过河,.途中 .符.类过河{background:#b4560a}
+.标.类过河.险,.途中 .符.类过河.险{background:#c4122f;box-shadow:0 0 0 2px #ffd23f}
 .标.类补给,.标样.类补给,.途中 .符.类补给{background:#7a4a1c}
 .标.类扎营,.标样.类扎营,.途中 .符.类扎营{background:#fff;color:#2c5f3f;border:2px solid #2c5f3f} .途中 .符.类扎营{padding:1px}
 .标样.类营地{background:#2c5f3f}
@@ -48,7 +49,7 @@ button{font:inherit;color:inherit;touch-action:manipulation;-webkit-tap-highligh
 .层框 button{display:grid;grid-template-columns:26px 1fr auto 20px;gap:9px;align-items:center;width:100%;min-height:42px;padding:4px 10px;border:0;border-bottom:1px solid var(--线);background:none;text-align:left;font-size:14px;line-height:1.35;cursor:pointer}
 .层框 button::after{content:"";width:18px;height:18px;border:2px solid var(--墨);background:#fff} .层框 button[aria-pressed=true]::after{background:var(--湖);border-color:var(--湖);clip-path:polygon(0 0,100% 0,100% 100%,0 100%);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='%23fff' stroke-width='2.5'%3E%3Cpath d='M4 9.5l3.5 3.5L14 5.5'/%3E%3C/svg%3E")}
 .层框 button[aria-pressed=false]{color:var(--淡墨)} .层框 button[aria-pressed=false] .标样{opacity:.35} .层框 small{color:var(--淡墨);font-size:12px;white-space:nowrap}
-.层框 p{margin:0;padding:8px 10px;font-size:12px;line-height:1.5;color:var(--淡墨)} .层框 p i{display:inline-block;width:26px;height:4px;margin-right:6px;vertical-align:middle;background:repeating-linear-gradient(90deg,var(--红) 0 6px,transparent 6px 10px)}
+.层框 p{margin:0;padding:8px 10px;font-size:12px;line-height:1.5;color:var(--淡墨)} .层框 p i{display:inline-block;width:26px;height:4px;margin-right:6px;vertical-align:middle;background:repeating-linear-gradient(90deg,var(--红) 0 6px,transparent 6px 10px)} .层框 p i.险{width:12px;height:12px;margin:0 9px 0 5px;border-radius:50%;background:#c4122f;box-shadow:0 0 0 2px #ffd23f}
 .标样{display:block;width:24px;height:24px;padding:3px;border-radius:50%;background:var(--墨);color:#fff} .标样 svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round} .标样.类扎营{padding:1px}
 .标样.字样{padding:0;border-radius:0;background:none;text-align:center;font:700 12px/22px var(--黑)} .标样.样公里{height:18px;border:1.2px solid var(--红);color:#8f1420;line-height:15px;font-size:11px} .标样.样线名{color:var(--湖);font:italic 700 16px/22px var(--宋)}
 .图说{position:absolute;left:30px;right:86px;bottom:66px;width:fit-content;max-width:360px;padding:8px 14px;background:var(--墨);color:#fff;font-size:14px;line-height:1.6} .图说[hidden]{display:none}
