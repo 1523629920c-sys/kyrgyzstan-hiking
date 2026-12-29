@@ -10,7 +10,7 @@
 <wpt lat="40.88" lon="76.45"><ele>3121</ele><name>阿克赛河谷 / Ak-Sai valley</name><desc>долина Ак-Сай；位置取河谷中段。</desc><type>休息</type></wpt>
 <wpt lat="40.887692" lon="76.447163"><ele>3073</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 2 度，离水约 300 米。附近是阿克赛河谷。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="40.890525" lon="76.448839"><ele>3071</ele><name>河水：阿克赛 / Ak-Sai</name><desc>Ак-Сай；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="40.890525" lon="76.448839"><ele>3071</ele><name>过河：阿克赛 / Ak-Sai</name><desc>Ак-Сай；这里是大河，不要涉水，走最近的桥。图上没有桥，小路画到河边不代表能走过去。</desc><type>过河</type></wpt>
+<wpt lat="40.890525" lon="76.448839"><ele>3071</ele><name>过河：阿克赛（大河，不要涉水） / Ak-Sai</name><desc>Ак-Сай；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="41.058526" lon="76.454924"><ele>3208</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.058515" lon="76.455402"><ele>3207</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 40 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="41.114" lon="76.512"><ele>3312</ele><name>阿克赛矿泉 / Arashan Ak-Sai spring</name><desc>Арашан Ак-Сай；矿泉，有几口可以喝的水井。</desc><type>水源</type></wpt>
