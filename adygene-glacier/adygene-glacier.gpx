@@ -15,7 +15,7 @@
 <wpt lat="42.5220029" lon="74.4407897"><ele>3488</ele><name>阿德根营地 / Adygene camp</name><desc>Стоянка Адыгене；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.521843" lon="74.440813"><ele>3492</ele><name>山泉</name><desc>开放街图标注的泉眼或饮水点。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5135678" lon="74.438142"><ele>3592</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
-<wpt lat="42.512962" lon="74.438315"><ele>3584</ele><name>过河</name><desc>小路在这里过河，图上没有标桥，可能要涉水。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.512962" lon="74.438315"><ele>3584</ele><name>过河（大河，不要涉水）</name><desc>这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，小路画到河边不代表能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.5117" lon="74.4366"><ele>3581</ele><name>阿德根湖和气象站 / Adygene Lake &amp; station</name><desc>озеро Адыгене, метеостанция；约 3,590 米。蓝屋顶的气象站夏天有科考人员。</desc><type>营地</type></wpt>
 <wpt lat="42.511955" lon="74.437819"><ele>3585</ele><name>湖水：阿德根 / Adygine</name><desc>Адыгине；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>阿德根冰川湖 / Adygene Glacier Loop</name><trkseg>

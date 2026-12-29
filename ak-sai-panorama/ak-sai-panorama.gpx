@@ -3,7 +3,7 @@
 <metadata><name>阿克赛峡谷全景</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
 <wpt lat="42.1927" lon="76.8452"><ele>1679</ele><name>阿克赛峡谷 / Ak-Sai canyons</name><desc>каньоны Ак-Сай；湖边的彩色峡谷，有蒙古包营地。</desc><type>车站</type></wpt>
 <wpt lat="42.195408" lon="76.847183"><ele>1668</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.198706" lon="76.847232"><ele>1652</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.198706" lon="76.847232"><ele>1652</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.20218" lon="76.848543"><ele>1636</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.2099398" lon="76.8478717"><ele>1607</ele><name>蒙古包营地 / Yurt camp</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.2035" lon="76.8392"><ele>1713</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；360 度的视野：湖、峡谷和两岸的雪山。</desc><type>休息</type></wpt>

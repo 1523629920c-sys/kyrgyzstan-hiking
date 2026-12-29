@@ -7,7 +7,7 @@
 <wpt lat="42.60456" lon="79.003817"><ele>2255</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.59508" lon="79.000251"><ele>2308</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.578865" lon="78.996133"><ele>2506</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.578643" lon="78.996032"><ele>2506</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.571376" lon="78.998845"><ele>2537</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.557171" lon="79.010474"><ele>2595</ele><name>过桥：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.557123" lon="79.010454"><ele>2596</ele><name>河水：泰里姆托尔布拉克 / Terimtorbulak</name><desc>Теримторбулак；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
@@ -16,15 +16,15 @@
 <wpt lat="42.554104" lon="79.019799"><ele>2633</ele><name>过桥：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；图上标了桥。桥可能被洪水冲掉，出发前问一声。</desc><type>桥</type></wpt>
 <wpt lat="42.5527928" lon="79.0227898"><ele>2652</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="42.546253" lon="79.029422"><ele>2723</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
 <wpt lat="42.537285" lon="79.041144"><ele>2882</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5342634" lon="79.0450966"><ele>2895</ele><name>吉尔加兰高地蒙古包旅舍 / Jyrgalan Heights Yurt Lodge</name><desc>Jyrgalan Heights Yurt Lodge；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.532182" lon="79.047956"><ele>2936</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.5261737" lon="79.0558867"><ele>2995</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.523556" lon="79.055065"><ele>2979</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.523556" lon="79.055065"><ele>2979</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.523556" lon="79.055065"><ele>2979</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.514941" lon="79.054943"><ele>2992</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
-<wpt lat="42.505087" lon="79.049269"><ele>3004</ele><name>过河：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.505087" lon="79.049269"><ele>3004</ele><name>过河：吉尔加兰（大河，不要涉水） / Jyrgalan</name><desc>Жыргалаң；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.503617" lon="79.047489"><ele>3021</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 3 度，离水约 110 米。附近是吉尔加兰。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.502079" lon="79.048065"><ele>3014</ele><name>河水：吉尔加兰 / Jyrgalan</name><desc>Жыргалаң；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.484725" lon="79.047406"><ele>3126</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>

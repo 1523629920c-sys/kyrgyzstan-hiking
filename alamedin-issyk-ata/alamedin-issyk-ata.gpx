@@ -18,14 +18,14 @@
 <wpt lat="42.4983553" lon="74.6550101"><ele>2333</ele><name>看卡拉贾拉格的观景点 / view of Kara-Jalag</name><desc>вид на Кара-Джалаг；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.49448" lon="74.654602"><ele>2343</ele><name>河水：阿拉梅金 / Alamedin</name><desc>Аламүдүн；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4922256" lon="74.6546175"><ele>2346</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>过河</name><desc>图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游接着冰川），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.471263" lon="74.66699"><ele>2696</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.462769" lon="74.6716408"><ele>2744</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.457352" lon="74.678421"><ele>2935</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.454629" lon="74.69398"><ele>3058</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.4533229" lon="74.6955085"><ele>3077</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="42.4471501" lon="74.698251"><ele>3135</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.443795" lon="74.702578"><ele>3152</ele><name>过河：阿舒托尔 / Ashutor</name><desc>Ашутор；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="42.443795" lon="74.702578"><ele>3152</ele><name>过河：阿舒托尔（按大河对待） / Ashutor</name><desc>Ашутор；这条水有多大没查到（图上标为小溪，但有自己的名字），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。附近约 2 处过这条河。</desc><type>过河</type></wpt>
 <wpt lat="42.443795" lon="74.702578"><ele>3152</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.429424" lon="74.717405"><ele>3277</ele><name>溪水：阿舒托尔 / Ashutor</name><desc>Ашутор；路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.409389" lon="74.746685"><ele>3726</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 6 度，离水约 220 米。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
@@ -42,7 +42,7 @@
 <wpt lat="42.503474" lon="74.810014"><ele>3004</ele><name>湖水</name><desc>湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.514753" lon="74.820499"><ele>2839</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 40 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.5204865" lon="74.8268538"><ele>2809</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
-<wpt lat="42.520815" lon="74.826886"><ele>2808</ele><name>过河：伊塞克阿塔 / Issyk-Ata Peak</name><desc>Иссык-Ата；图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。</desc><type>过河</type></wpt>
+<wpt lat="42.520815" lon="74.826886"><ele>2808</ele><name>过河：伊塞克阿塔（大河，不要涉水） / Issyk-Ata Peak</name><desc>Иссык-Ата；这里是大河（图上标为河），不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
 <wpt lat="42.534489" lon="74.840755"><ele>2680</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 5 度，离水约 70 米。附近是伊塞克阿塔。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.536197" lon="74.841544"><ele>2686</ele><name>溪水</name><desc>路边的小溪。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="42.544769" lon="74.86308"><ele>2472</ele><name>河水：伊塞克阿塔 / Issyk-Ata Peak</name><desc>Иссык-Ата；大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
