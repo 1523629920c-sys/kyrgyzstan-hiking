@@ -8,6 +8,8 @@
   const 数 = n => n.toLocaleString("en-US");
   const 概项 = r => [`${r.往返 ? "往返 " : ""}${r.公里} 公里`, r.天字, r.升 ? `爬升 ${数(r.升)} 米` : "", `最高 ${数(r.高)} 米`, r.难].filter(Boolean);
 
+  const 黑 = '"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif', 名体 = `600 13px ${黑}`, 副体 = `500 11px ${黑}`, 行高 = 17, 点径 = n => n > 1 ? 13 + Math.min(7, Math.sqrt(n) * 1.6) : 9;
+
   class 全国层 {
     /* 根：全国数据所在的网址；址(r)：路线页的网址；本号：正在看的路线，首页不传 */
     constructor(图, C, 路线, { 根, 址, 本号 = null, 当选 }) {
@@ -21,7 +23,8 @@
       this.块 = new Map(); this.格 = new Map(); this.次 = 0;
       this.底 = new Image(); this.底.onload = () => { this.底好 = true; 图.刷底(); }; this.底.src = 根 + "base.webp" + this.版;
       this.全 = 路线; this.本 = 路线.find(r => r.号 === 本号) || null; this.其 = 路线.filter(r => r !== this.本);
-      for (const r of 路线) if (!r.路) { r.路 = new Path2D(); const o = 解线(r.线, u); for (let i = 0; i < o.length; i += 2) i ? r.路.lineTo(o[i], o[i + 1]) : r.路.moveTo(o[i], o[i + 1]); }
+      for (const r of 路线) if (!r.路) { r.路 = new Path2D(); const o = 解线(r.线, u); r.起 = [o[0], o[1]];      /* 徒步起点 */
+        for (let i = 0; i < o.length; i += 2) i ? r.路.lineTo(o[i], o[i + 1]) : r.路.moveTo(o[i], o[i + 1]); }
       this.群层 = 造("div", "群层"); 图.标层.before(this.群层); this.群 = []; this.群键 = "";
       if (this.本) { const b = this.本钮 = 造("button", "标 类路线 本线"); b.type = "button"; b.setAttribute("aria-label", "回到" + this.本.名); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${window.徒步地图.图形.路线}</svg>`; b.addEventListener("click", () => 图.看全程()); 图.标层.append(b); }
     }
@@ -118,21 +121,53 @@
       c.strokeStyle = "#fff"; c.lineWidth = 8 / g; c.stroke(r.路); c.strokeStyle = "#17302c"; c.lineWidth = 4.5 / g; c.stroke(r.路); c.restore();
     }
 
-    /* ---------- 路线圆点：挤在一起的并成一个数字，点一下放大 ---------- */
+    /* ---------- 路线圆点和名字：都钉在徒步起点 ----------
+       起点相距 600 米以内的算一处。每一处放大到几倍才单独显示（独）、名字放大到几倍才写（名限），都事先算好，和现在看哪里无关：
+       拖动时圆点和名字不动，放大时只会多出来，不会换边、不会来回闪。 */
+    排点(键) {
+      if (键 === this.点键) return; this.点键 = 键;
+      const c = this.图.面.getContext("2d"), 宽 = t => { c.font = 名体; return c.measureText(t).width; };
+      const 归站 = 们 => { const 站 = []; for (const r of 们.slice().sort((a, b) => a.级 - b.级)) { const m = 站.find(m => Math.hypot(m.x - r.起[0], m.y - r.起[1]) < 2.6); if (m) m.员.push(r); else 站.push({ 员: [r], x: r.起[0], y: r.起[1] }); } return 站; };
+      const 量 = m => { m.径 = 点径(m.员.length); m.宽 = Math.max(...m.员.map(r => 宽(r.名))); m.高 = (m.员.length - 1) * 行高; c.font = 副体; m.副宽 = Math.max(m.宽, c.measureText(m.员[0].俄).width); return m; };
+      const 框 = (m, 侧, 副 = 0) => { const a = m.径 + 2, b = m.径 + 6 + (副 ? m.副宽 : m.宽); return [侧 > 0 ? a : -b, -10, 侧 > 0 ? b : -a, 10 + m.高 + 副]; }, 圆 = m => [-m.径 - 2, -m.径 - 2, m.径 + 2, m.径 + 2];
+      /* 两个框各跟着自己的起点走，放大到几倍以后就再也碰不到 */
+      const 离 = (A, a, B, b) => { const 轴 = (差, a0, a1, b0, b1) => 差 > 0 ? Math.max(0, (a1 - b0) / 差) : 差 < 0 ? Math.max(0, (b1 - a0) / -差) : a1 <= b0 || b1 <= a0 ? 0 : Infinity; return Math.min(轴(B.x - A.x, a[0], a[2], b[0], b[2]), 轴(B.y - A.y, a[1], a[3], b[1], b[3])); };
+      const 自 = this.本 && Object.assign(量({ 员: [this.本], x: this.本.起[0], y: this.本.起[1] }), { 径: 17, 侧: 1 });
+      const 几倍 = (站, i, 侧, 副) => { const m = 站[i], f = 框(m, 侧, 副); let v = m.独 || 0; 站.forEach((o, j) => { if (o === m) return; v = Math.max(v, 离(m, f, o, 圆(o))); if (j < i) v = Math.max(v, 离(m, f, o, 框(o, o.侧))); }); if (自) v = Math.max(v, 离(m, f, 自, 圆(自)), 离(m, f, 自, 框(自, 1, 13))); return v; };
+      if (!this.侧们) { this.侧们 = new Map(); const 全 = 归站(this.其).map(量); 全.forEach((m, i) => { m.侧 = 几倍(全, i, 1) <= 几倍(全, i, -1) * 1.3 ? 1 : -1; for (const r of m.员) this.侧们.set(r, m.侧); }); }      /* 写左边还是右边，按全部路线定一次，以后不改 */
+      const 站 = this.站 = 归站(this.其.filter(r => !r.藏)).map(量);
+      站.forEach((m, i) => { m.侧 = this.侧们.get(m.员[0]); m.独 = Math.max(0, ...站.slice(0, i).map(o => 36 / Math.hypot(o.x - m.x, o.y - m.y))); });
+      站.forEach((m, i) => { m.名限 = 几倍(站, i, m.侧); m.副限 = m.员.length > 1 ? Infinity : Math.max(1.2, 几倍(站, i, m.侧, 13)); });
+    }
     分群(g) {
-      const 键 = Math.round(Math.log2(g) * 2) + "|" + this.其.reduce((v, r) => v + (r.藏 ? "0" : "1"), "");
+      const 藏键 = this.其.reduce((v, r) => v + (r.藏 ? "0" : "1"), ""); this.排点(藏键);
+      const 头 = this.站.filter(m => m.独 <= g), 键 = 藏键 + "|" + 头.map(m => m.员[0].号).join();
       if (键 === this.群键) return; this.群键 = 键;
-      const q = 2 ** (Math.round(Math.log2(g) * 2) / 2), 距 = 32 / q, 群 = [];
-      for (const r of this.其.filter(r => !r.藏).sort((a, b) => a.级 - b.级)) {
-        let 近 = null, 最 = 距; for (const m of 群) { const d = Math.hypot(m.x - r.点[0], m.y - r.点[1]); if (d < 最) { 最 = d; 近 = m; } }
-        if (近) { 近.员.push(r); const n = 近.员.length; 近.x += (r.点[0] - 近.x) / n; 近.y += (r.点[1] - 近.y) / n; } else 群.push({ 员: [r], x: r.点[0], y: r.点[1] });
-      }
+      const 群 = 头.map(站 => ({ 站, 员: 站.员.slice(), x: 站.x, y: 站.y }));
+      for (const m of this.站) if (!头.includes(m)) { let 近 = null, 最 = Infinity; for (const q of 群) { const d = Math.hypot(q.x - m.x, q.y - m.y); if (d < 最) { 最 = d; 近 = q; } } 近.员.push(...m.员); }
       this.群 = 群.map(m => {
         const n = m.员.length, b = m.钮 = 造("button", "群" + (n > 1 ? " 多" : ""), n > 1 ? n : ""); b.type = "button"; b.setAttribute("aria-label", n > 1 ? `这一带有 ${n} 条路线，点一下放大` : `${m.员[0].名}，${概项(m.员[0]).join("，")}`);
-        m.半 = n > 1 ? 13 + Math.min(7, Math.sqrt(n) * 1.6) : 9; b.style.setProperty("--径", m.半 * 2 + "px");
+        m.半 = 点径(n); b.style.setProperty("--径", m.半 * 2 + "px");
         b.addEventListener("click", () => this.点群(m)); return m;
       });
       this.群层.replaceChildren(...this.群.map(m => m.钮));
+    }
+    /* 名字跟着圆点走，写在定好的那一边；同一处出发的几条竖着排 */
+    写路名(c, g) {
+      const 图 = this.图;
+      c.save(); c.font = 名体; c.textBaseline = "middle"; c.lineJoin = "round"; c.lineWidth = 4;
+      const 描 = (t, tx, ty, 色) => { c.strokeStyle = "rgba(248,250,247,.92)"; c.strokeText(t, tx, ty); c.fillStyle = 色; c.fillText(t, tx, ty); };
+      if (this.本位) { const [x, y] = this.本位, tx = x + 21; c.textAlign = "left"; c.font = 副体; 描(this.本.俄, tx, y + 14, "#4d625d"); c.font = 名体.replace("600", "700"); 描(this.本.名, tx, y, "#17302c"); this.图.占.push([tx, y - 10, tx + c.measureText(this.本.名).width, y + 21]); c.font = 名体; }
+      for (const m of this.群) {
+        const 站 = m.站; if (!m.位 || m.员.length !== 站.员.length || g < 站.名限) continue;
+        const [x, y] = m.位, 右 = 站.侧 > 0, tx = x + 站.侧 * (站.径 + 4), 副 = g >= 站.副限, 宽 = 副 ? 站.副宽 : 站.宽, f = [右 ? tx : tx - 宽, y - 10, 右 ? tx + 宽 : tx, y + 10 + 站.高 + (副 ? 13 : 0)];
+        if (f[2] < 0 || f[3] < 0 || f[0] > this.图.w || f[1] > this.图.h) continue;
+        if (图.详 && 图.d.主线.some(q => { const [a, b] = 图.屏(q[0], q[1]); return a > f[0] - 14 && a < f[2] + 14 && b > f[1] - 14 && b < f[3] + 14; })) continue;      /* 看本路线时，别的路线名不压在本路线上 */
+        c.textAlign = 右 ? "left" : "right";
+        if (副) { c.font = 副体; 描(站.员[0].俄, tx, y + 14, "#4d625d"); c.font = 名体; }
+        站.员.forEach((r, i) => 描(r.名, tx, y + i * 行高, "#17302c")); this.图.占.push(f);
+      }
+      c.restore();
     }
     点群(m) {
       const 图 = this.图; if (m.员.length === 1) {
@@ -140,40 +175,40 @@
         if (sy > 图.h * .5) { 图.跟随 = null; 图.飞(图.图上(sx, 0)[0], 图.图上(0, sy + 图.h * .18)[1], 图.k); }      /* 手机上卡片在下半屏，别把刚点的圆点盖住 */
         图.画(); return;
       }
-      const x = m.员.map(r => r.点[0]), y = m.员.map(r => r.点[1]), a = Math.min(...x), b = Math.max(...x), c = Math.min(...y), d = Math.max(...y), g = 图.k * this.s;
+      const x = m.员.map(r => r.起[0]), y = m.员.map(r => r.起[1]), a = Math.min(...x), b = Math.max(...x), c = Math.min(...y), d = Math.max(...y), g = 图.k * this.s;
       const 新 = Math.min((图.w - 110) / Math.max(.1, b - a), (图.h - 110) / Math.max(.1, d - c));
       if (新 > 14 || g > 9) { this.当选(m.员); return; }          /* 起点几乎在一处，放大也分不开，直接列出来 */
       this.当选(null); 图.跟随 = null; 图.飞((a + b) / 2 * this.s + this.ox, (c + d) / 2 * this.s + this.oy, Math.max(新, g * 1.9) / this.s);
     }
     放群(占) {
-      const 图 = this.图, g = 图.k * this.s, 详 = 图.详; this.分群(g); let 本屏 = null; this.单 = [];
+      const 图 = this.图, g = 图.k * this.s, 详 = 图.详; this.分群(g); let 本屏 = null;
       if (this.本) {
-        const [x, y] = this.屏(...this.本.点), 显 = !详 && x > 12 && y > 12 && x < 图.w - 12 && y < 图.h - 12; this.本钮.hidden = !显;
-        if (显) { 本屏 = [x, y]; this.本钮.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; 占.push([x - 17, y - 17, x + 17, y + 17]); }
+        const [x, y] = this.屏(...this.本.起), 显 = !详 && x > 12 && y > 12 && x < 图.w - 12 && y < 图.h - 12; this.本钮.hidden = !显;
+        if (!详) 本屏 = [x, y];      /* 在屏幕外也照样算，旁边的圆点才不会跳 */
+        if (显) { this.本钮.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; 占.push([x - 17, y - 17, x + 17, y + 17]); }
       }
       for (const m of this.群) {
         let [x, y] = this.屏(m.x, m.y); const lx = m.x * this.s + this.ox, ly = m.y * this.s + this.oy;
         const 边 = 18 + m.半 * .3, 藏 = x < 边 || y < 边 || x > 图.w - 边 || y > 图.h - 边 || (详 && lx > 0 && ly > 0 && lx < 图.d.宽 && ly < 图.d.高);
-        if (!藏 && 本屏) { const dx = x - 本屏[0], dy = y - 本屏[1], d = Math.hypot(dx, dy) || 1, 要 = 17 + m.半 + 2; if (d < 要) { x = 本屏[0] + dx / d * 要; y = 本屏[1] + dy / d * 要; } }
+        if (本屏) { const dx = x - 本屏[0], dy = y - 本屏[1], d = Math.hypot(dx, dy) || 1, 要 = 17 + m.半 + 2; if (d < 要) { x = 本屏[0] + dx / d * 要; y = 本屏[1] + dy / d * 要; } }
+        m.位 = 详 && lx > 0 && ly > 0 && lx < 图.d.宽 && ly < 图.d.高 ? null : [x, y];
         m.钮.hidden = 藏; if (藏) continue;
         m.钮.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; 占.push([x - m.半, y - m.半, x + m.半, y + m.半]);
-        if (m.员.length === 1) this.单.push([m.员[0], x, y]);
       }
       if (本屏) this.本位 = 本屏; else this.本位 = null;
     }
     /* ---------- 地名：路线地图范围内由路线自己的地名负责 ---------- */
-    画名(写, 式) {
+    画名(写, 式, c) {
       const 图 = this.图, g = 图.k * this.s, 详 = 图.详, 限 = g > 2.6 ? 3 : g > .3 ? 2 : 1;
-      if (this.本位) 写(this.本.名, ...this.本位, { ...式.点, 体: 式.点.体.replace("600", "700"), 距: 19 }, this.本.俄);
+      this.写路名(c, g);
       const 里 = (x, y) => { if (!详) return false; const a = x * this.s + this.ox, b = y * this.s + this.oy; return a > 0 && b > 0 && a < 图.d.宽 && b < 图.d.高; };
       const 出 = ([中, x, y, 类, 级, 原, 高]) => {
-        if (级 > 限 || 里(x, y) || 图.车点?.some(q => q[2] === 中)) return; const [a, b] = this.屏(x, y); if (a < 0 || b < 0 || a > 图.w || b > 图.h) return;
+        if (级 > 限 || 里(x, y) || 图.车点?.some(q => q[2] === 中)) return; const [a, b] = this.屏(x, y); if (a < -260 || b < -260 || a > 图.w + 260 || b > 图.h + 260) return;      /* 屏幕外一圈也排位，拖进来时不会把屏幕里的挤掉 */
         if (类 === "峰") 式.画峰(中, a, b, 高, 原); else if (类 === "口") 写(中, a, b, 式.口, 原); else 写(中, a, b, 类 === "水" ? 式.水 : 类 === "城" ? 式.城 : 类 === "国" ? 式.国 : 式.村, 原);
       };
       const 城 = q => q[3] === "城", C = this.C, 格了 = (x, y) => g >= 1.1 && this.格.get(Math.floor(x / 格边) + "_" + Math.floor(y / 格边))?.数;
       const 总名 = C.地名.filter(q => !格了(q[1], q[2]));
       总名.filter(城).forEach(出);
-      for (const [r, x, y] of this.单) 写(r.名, x, y, { ...式.点, 距: 11 }, g > 1.2 ? r.俄 : "");
       总名.filter(q => !城(q)).forEach(出);
       for (const [中, x, y, 高, 级, 原] of C.山峰) if (!格了(x, y)) 出([中, x, y, "峰", g > .14 ? 1 : 级, 原, 高]);
       if (g < .7) for (const q of C.邻国 || []) 出([q[0], q[1], q[2], "国", 1, q[3]]);

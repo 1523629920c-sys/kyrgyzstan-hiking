@@ -31,7 +31,7 @@
   }
   function 看几条(组, 动) {
     if (!组.length || 组.length === L.length) return 图.看全国(动);
-    const x = 组.map(r => r.点[0]), y = 组.map(r => r.点[1]), a = Math.min(...x), b = Math.max(...x), c = Math.min(...y), d = Math.max(...y);
+    const x = 组.map(r => r.起[0]), y = 组.map(r => r.起[1]), a = Math.min(...x), b = Math.max(...x), c = Math.min(...y), d = Math.max(...y);
     图.跟随 = null; 图.飞((a + b) / 2, (c + d) / 2, Math.min((图.w - 120) / Math.max(60, b - a), (图.h - 120) / Math.max(60, d - c), 4), 动);
   }
   /* 列表变了，地图上的圆点跟着变 */

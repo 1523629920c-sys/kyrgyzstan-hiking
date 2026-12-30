@@ -131,6 +131,7 @@
     量() {
       const w = this.盒.clientWidth, h = this.盒.clientHeight;
       if (!w || !h) return;
+      if (this.重名) { this.重名 = false; this.清名(); }      /* 换了排版，名字重新选一次写在哪边 */
       this.w = w; this.h = h; this.比 = Math.min(devicePixelRatio || 1, 2.5);
       this.底比 = Math.min(this.比, Math.sqrt(12e6 / (w * h * 2.25)));   /* 苹果设备的画布有面积上限 */
       const 宽 = Math.round(w * this.比), 高 = Math.round(h * this.比), 变 = this.面.width !== 宽 || this.面.height !== 高; if (变) { this.面.width = 宽; this.面.height = 高; }
@@ -163,7 +164,8 @@
       const f = 外框(new Float32Array(this.截(a, b).flatMap(q => [q[0], q[1]])));
       const [左, 右, 上, 下] = this.留(), k = Math.min((this.w - 左 - 右) / Math.max(20, f[2] - f[0]), (this.h - 上 - 下) / Math.max(20, f[3] - f[1]), 3.2 / this.尺);
       this.跟随 = [a, b];
-      this.飞((f[0] + f[2]) / 2 + (右 - 左) / 2 / k, (f[1] + f[3]) / 2 + (下 - 上) / 2 / k, k, 动);
+      const x = (f[0] + f[2]) / 2 + (右 - 左) / 2 / k, y = (f[1] + f[3]) / 2 + (下 - 上) / 2 / k; if (动) this.预选(x, y, k);
+      this.飞(x, y, k, 动);
     }
     /* ---------- 从奥什来回的行车线 ----------
        段：[{ 点: [[纬,经],…], 向: "去"|"回", 虚: 飞机或步行 }]；站：[{ 名, 点: [纬,经] }] */
@@ -195,10 +197,16 @@
     放车站(c) {
       this.车点 = []; if (!this.车 || this.关层.has("行车")) return;
       for (const s of this.车站) {
-        const [x, y] = this.屏(s.x, s.y); if (x < 24 || y < 24 || x > this.w - 24 || y > this.h - 24 || this.车点.some(q => Math.hypot(q[0] - x, q[1] - y) < 26)) continue;
+        const [x, y] = this.屏(s.x, s.y); if (x < -260 || y < -260 || x > this.w + 260 || y > this.h + 260 || this.车点.some(q => Math.hypot(q[0] - x, q[1] - y) < 26)) continue;
         c.beginPath(); c.arc(x, y, 5, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 2.5; c.strokeStyle = 车色.去; c.stroke();
         this.车点.push([x, y, s.名]); this.占.push([x - 6, y - 6, x + 6, y + 6]);
       }
+    }
+    /* 点“全程”“第几天”时：先按要去的画面把名字写在哪边一次选好，再飞过去。自己拖、自己放大时从不换边 */
+    清名() { this.名位 = this.牌侧 = this.线位 = null; }
+    预选(x, y, k) {
+      this.清名(); if (!this.存 || this.k === undefined) return; const 原 = [this.x, this.y, this.k];
+      [this.x, this.y, this.k] = [x, y, 夹(k, this.小, this.大)]; this.画一帧(); [this.x, this.y, this.k] = 原; this.画一帧();
     }
     看全程(动 = true) { this.d.总图 ? this.看全国(动) : this.看(0, this.d.全长, 动); }
     看全国(动 = true) {
@@ -426,10 +434,9 @@
       this.画车(c, k);
       if (!d.总图) this.画主线(c, k);
       c.setLineDash([]); c.setTransform(比, 0, 0, 比, 0, 0);
-      this.占 = this.避让();
+      this.占 = [];      /* 名字只和地图上的东西比，不躲按钮和屏幕边，不然一拖就换位置 */
       if (this.详) this.画箭头(c);
-      if (this.国) this.国.放群(this.占); this.放车站(c); this.放标记(c); if (this.详) this.画公里(c); if (this.盒.closest(".新版")) this.占.push([this.w - 156, this.h - 58, this.w, this.h - 28]);      /* 手机上地图小，地名别压在比例尺上 */
-      this.画字(c); this.画比例尺(c); this.画图框(c);
+      if (this.国) this.国.放群(this.占); this.放车站(c); this.放标记(c); if (this.详) this.画公里(c);       this.画字(c); this.画比例尺(c); this.画图框(c);
       if (this.点 !== null) {
         const q = this.在(this.点), [x, y] = this.屏(q[0], q[1]);
         c.beginPath(); c.arc(x, y, 8, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 3.5; c.strokeStyle = 墨; c.stroke();
@@ -441,9 +448,10 @@
       }
     }
     /* 按钮、署名、地点卡片占住的地方，标签绕开 */
+    /* 按钮、卡片、比例尺占的地方。只在名字第一次选写在哪一边时用 */
     避让() {
       const r = this.盒.getBoundingClientRect();
-      return [...this.盒.children].filter(e => e !== this.面 && e !== this.标层 && !e.classList.contains("群层") && !e.hidden).map(e => { const q = e.getBoundingClientRect(); return [q.left - r.left, q.top - r.top, q.right - r.left, q.bottom - r.top]; });
+      return [...this.盒.children].filter(e => e !== this.面 && e !== this.标层 && !e.classList.contains("群层") && !e.hidden).map(e => { const q = e.getBoundingClientRect(); return [q.left - r.left, q.top - r.top, q.right - r.left, q.bottom - r.top]; }).concat([[this.w - 156, this.h - 60, this.w, this.h - 26]]);
     }
     画主线(c, k) {
       /* 主线：白边红线；看某一天时，其余天变细变淡 */
@@ -474,10 +482,10 @@
       const 每 = 1000 / this.d.米每像素 * this.k, 隔 = [1, 2, 5, 10, 20, 50, 100].find(v => v * 每 >= 46) || 100, 天 = this.d.分天[this.天];
       c.font = `700 11px ${黑}`; c.textAlign = "center"; c.textBaseline = "middle";
       for (let g = 隔; g < this.d.全长 - 隔 * .15; g += 隔) {
-        const q = this.在(g), [x, y] = this.屏(q[0], q[1]); if (x < 30 || y < 30 || x > this.w - 30 || y > this.h - 30) continue;
+        const q = this.在(g), [x, y] = this.屏(q[0], q[1]); if (x < -60 || y < -60 || x > this.w + 60 || y > this.h + 60) continue;
         const 半 = c.measureText(g).width / 2 + 4, u = this.在(g - 12 / 每), v = this.在(g + 12 / 每), 长 = Math.hypot(v[0] - u[0], v[1] - u[1]) || 1, 法 = [-(v[1] - u[1]) / 长, (v[0] - u[0]) / 长];
-        const 位 = [1, -1].map(s => { const d = 9 + Math.abs(法[0]) * 半 + Math.abs(法[1]) * 8; return [x + 法[0] * d * s, y + 法[1] * d * s]; }).find(([a, b]) => !this.占.some(p => a - 半 - 1 < p[2] && a + 半 + 1 > p[0] && b - 9 < p[3] && b + 9 > p[1]) && !this.圆点.some(p => Math.abs(p[0] - a) < 半 + 5 && Math.abs(p[1] - b) < 12));
-        if (!位) continue; const [cx, cy] = 位;
+        const 侧 = (this.牌侧 ||= new Map()).get(g), 位 = (侧 ? [侧] : [1, -1]).map(s => { const d = 9 + Math.abs(法[0]) * 半 + Math.abs(法[1]) * 8; return [x + 法[0] * d * s, y + 法[1] * d * s, s]; }).find(([a, b]) => !this.占.some(p => a - 半 - 1 < p[2] && a + 半 + 1 > p[0] && b - 9 < p[3] && b + 9 > p[1]) && !this.圆点.some(p => Math.abs(p[0] - a) < 半 + 5 && Math.abs(p[1] - b) < 12));
+        if (!位) continue; const [cx, cy] = 位; this.牌侧.set(g, 位[2]);      /* 公里牌也不换边 */
         c.globalAlpha = 天 && (g < Math.min(天.起, 天.止) || g > Math.max(天.起, 天.止)) ? .5 : 1;
         c.beginPath(); c.moveTo(x, y); c.lineTo(cx, cy); c.lineWidth = 1.2; c.strokeStyle = 线红; c.stroke(); c.beginPath(); c.arc(x, y, 2, 0, 7); c.fillStyle = "#fff"; c.fill();
         c.beginPath(); c.rect(cx - 半, cy - 7.5, 半 * 2, 15); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 1.2; c.strokeStyle = 线红; c.stroke(); c.fillStyle = "#8f1420"; c.fillText(g, cx, cy + .5);
@@ -487,13 +495,14 @@
     }
     /* 放得够大才显示带图标的标记；小的时候只画圆点。选中某一天时，那一天的点提前显示 */
     放标记(c) {
-      const 细 = this.k * this.尺, 级限 = v => v > .95 ? 4 : v > .42 ? 3 : v > .25 ? 2 : 1, 限 = 级限(细), 天限 = this.当天 ? Math.max(限, 级限(细 * 2)) : 限, 边 = 24, 放 = [], 地 = this.d.地点;
+      const 细 = this.k * this.尺, 级限 = v => v > .95 ? 4 : v > .42 ? 3 : v > .25 ? 2 : 1, 边放 = [], 限 = 级限(细), 天限 = this.当天 ? Math.max(限, 级限(细 * 2)) : 限, 边 = 24, 放 = [], 地 = this.d.地点;
       this.圆点 = [];
       const 看 = i => {
         const p = 地[i], b = this.标[i], x = (p.x - this.x) * this.k + this.w / 2, y = (p.y - this.y) * this.k + this.h / 2, 开 = i === this.开;
         const 在内 = this.详 && x > 边 && y > 边 && x < this.w - 边 && y < this.h - 边 && (开 || !this.关层.has(层归[p.类]));
         const 显 = 在内 && (开 || p.级 <= (this.当天 && this.当天.has(i) ? 天限 : 限) && !放.some(q => Math.abs(q[0] - x) < 25 && Math.abs(q[1] - y) < 25 && Math.hypot(q[0] - x, q[1] - y) < 25));
         if (b.hidden === 显) b.hidden = !显;
+        if (!显 && !在内 && this.详 && p.级 <= (this.当天 && this.当天.has(i) ? 天限 : 限) && !this.关层.has(层归[p.类]) && x > -260 && y > -260 && x < this.w + 260 && y < this.h + 260 && !放.concat(边放).some(q => Math.hypot(q[0] - x, q[1] - y) < 25)) { 边放.push([x, y, i]); this.占.push([x - 14, y - 14, x + 14, y + 14]); }      /* 屏幕边上没画出来的标记也占着位置，名字才不会一拖就变 */
         if (!显) { if (在内 && 点色[p.类] && x > 30 && y > 30) this.圆点.push([x, y, i]); return; }
         放.push([x, y, i]); b.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
         this.占.push([x - 14, y - 14, x + 14, y + 14]);
@@ -506,35 +515,42 @@
         const 类 = 地[i].类, 险 = /大|疑/.test(地[i].河级 || ""); c.globalAlpha = this.当天 && !this.当天.has(i) ? .4 : 1;
         c.beginPath(); c.arc(x, y, 小, 0, 7); c.fillStyle = 险 ? "#c4122f" : 点色[类]; c.fill(); c.lineWidth = 类 === "扎营" || 险 ? 1.8 : 1.2; c.strokeStyle = 类 === "扎营" ? "#2c5f3f" : 险 ? "#ffd23f" : "#fff"; c.stroke();
       }
-      c.globalAlpha = 1; this.已放 = 放;
+      c.globalAlpha = 1; const 位次 = new Map(this.序.map((i, n) => [i, n])), 次 = q => q[2] === this.开 ? -1 : 位次.get(q[2]); this.已放 = 放.concat(边放).sort((a, b) => 次(a) - 次(b));
     }
     画字(c) {
       const 撞 = f => this.占.some(g => f[0] < g[2] && f[2] > g[0] && f[1] < g[3] && f[3] > g[1]);
       const 写 = (字, x, y, 式, 副 = "") => {
         if (!字) { 字 = 副; 副 = ""; }                              /* 没有中文名的，直接用当地原名 */
-        if (副 && 写一(字, x, y, 式, 副)) return true;
-        return 写一(字, x, y, 式, "");
+        const 键 = 字 + this.图上(x, y).map(v => Math.round(v * 10 + .0137)).join(), 旧 = this.名位.get(键);
+        /* 写过的照旧；第一次写，先找不被按钮、比例尺、屏幕边挡住的一边，宁可不写当地原名；都不行再将就 */
+        if (旧) { if (旧.副 && 副 && 写一(字, x, y, 式, 副, 键, [旧.位]) || 写一(字, x, y, 式, "", 键, [旧.位], false, 旧.副)) return true; return false; }
+        return 副 && 写一(字, x, y, 式, 副, 键, 式.位, true) || 写一(字, x, y, 式, "", 键, 式.位, true, !副) || 副 && 写一(字, x, y, 式, 副, 键, 式.位) || 写一(字, x, y, 式, "", 键, 式.位, false, !副);
       };
-      const 写一 = (字, x, y, 式, 副) => {
+      /* 名字第一次写在哪一边，就一直在那一边：被挡住就先不写，不换边。刚才没写的要多空 4 像素才写出来，免得在边界上一闪一闪 */
+      this.名位 ||= new Map(); this.名次 = (this.名次 || 0) + 1; let 避 = null;
+      const 沿 = this.盒.closest(".新版") ? 5 : 20, 露着 = f => f[0] > 沿 && f[1] > 沿 && f[2] < this.w - 沿 && f[3] < this.h - 沿 && !(避 ||= this.避让()).some(g => f[0] < g[2] && f[2] > g[0] && f[1] < g[3] && f[3] > g[1]);
+      const 写一 = (字, x, y, 式, 副, 键, 位们, 要露 = false, 记副 = true) => {
         const 副体 = `${/(\d+)px/.exec(式.体)[1] > 14 ? "500 12px" : "500 11px"} ${黑}`;
         c.font = 式.体; let w = c.measureText(字).width; if (副) { c.font = 副体; w = Math.max(w, c.measureText(副).width); }
-        const h = 式.高 + (副 ? 13 : 0);
-        for (const [ax, ay] of 式.位) {
-          const cx = x + ax * (w / 2 + (式.距 || 0)), cy = y + ay * (h / 2 + (式.距 || 0)), f = [cx - w / 2 - 2, cy - h / 2 - 1, cx + w / 2 + 2, cy + h / 2 + 1];
-          if (f[0] < 26 || f[1] < 26 || f[2] > this.w - 26 || f[3] > this.h - 26 || 撞(f)) continue;
+        const h = 式.高, 旧 = this.名位.get(键), 空 = !旧 || 旧.次 >= this.名次 - 1 ? 0 : 4;
+        for (const [ax, ay] of 位们) {
+          if (副 && ay < 0) continue;      /* 当地原名写在下面，会压住圆点 */
+          const cx = x + ax * (w / 2 + (式.距 || 0)), cy = y + ay * (h / 2 + (式.距 || 0)), f = [cx - w / 2 - 2, cy - h / 2 - 1, cx + w / 2 + 2, cy + h / 2 + 1 + (副 ? 13 : 0)];
+          if (this.占.some(g => { const 自己 = (ax || ay) && x >= g[0] && x <= g[2] && y >= g[1] && y <= g[3], 隙 = 自己 ? 0 : 空; return f[0] - 隙 < g[2] && f[2] + 隙 > g[0] && f[1] - 隙 < g[3] && f[3] + 隙 > g[1]; }) || 要露 && !露着(f)) continue;
+          this.名位.set(键, { 位: [ax, ay], 次: this.名次, 副: 记副 });
           const 齐 = ax > .5 ? "left" : ax < -.5 ? "right" : "center", tx = 齐 === "left" ? -w / 2 : 齐 === "right" ? w / 2 : 0;
           const 描写 = (t, 体, ty, 色) => { c.font = 体; c.strokeText(t, tx, ty); c.fillStyle = 色; c.fillText(t, tx, ty); };
           c.save(); c.translate(cx, cy); c.textAlign = 齐; c.textBaseline = "middle"; c.lineJoin = "round";
           c.lineWidth = 式.边 || 3.5; c.strokeStyle = 式.底 || "rgba(248,250,247,.92)";
-          if (副) 描写(副, 副体, 式.高 / 2, 式.副色 || 式.色);
+          if (副) 描写(副, 副体, 式.高 / 2 + 5, 式.副色 || 式.色);
           if (式.斜) c.transform(1, 0, .22, 1, 0, 0);               /* 水系用左斜宋体，地形图的老规矩 */
-          描写(字, 式.体, 副 ? -6.5 : 0, 式.色); c.restore();
+          描写(字, 式.体, 0, 式.色); c.restore();
           this.占.push(f); return true;
         }
         return false;
       };
-      const 四周 = [[1, 0], [-1, 0], [0, 1], [0, -1]], 中位 = [[0, 0], [0, 1.2], [0, -1.2]], 画峰 = (n, sx, sy, 高, 原, 带原) => {
-        if (sx < 0 || sy < 0 || sx > this.w || sy > this.h || 撞([sx - 5, sy - 5, sx + 5, sy + 5])) return;
+      const 四周 = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, -.6], [-1, -.6], [1, -1.2], [-1, -1.2]], 中位 = [[0, 0], [0, 1.2], [0, -1.2]], 画峰 = (n, sx, sy, 高, 原, 带原) => {
+        if (sx < -260 || sy < -260 || sx > this.w + 260 || sy > this.h + 260 || 撞([sx - 5, sy - 5, sx + 5, sy + 5])) return;
         if (写(`${n || 原 || ""} ${高}`, sx, sy, { 体: `500 12px ${黑}`, 高: 15, 位: 四周, 距: 7, 色: "#5b3d1e", 边: 3 }, n && 带原 ? 原 : "")) {
           c.beginPath(); c.moveTo(sx, sy - 5); c.lineTo(sx + 4.6, sy + 3.4); c.lineTo(sx - 4.6, sy + 3.4); c.closePath(); c.fillStyle = "#5b3d1e"; c.strokeStyle = "#fff"; c.lineWidth = 2; c.stroke(); c.fill();
         }
@@ -544,7 +560,7 @@
         城: { 体: `700 15px ${黑}`, 高: 19, 位: 中位, 色: 墨, 副色: "#4d625d" }, 村: { 体: `600 12px ${黑}`, 高: 16, 位: 中位, 色: "#2b413d", 副色: "#4d625d", 边: 3 }, 国: { 体: `600 13px ${宋}`, 高: 17, 位: 中位, 色: "#74857f", 副色: "#74857f", 边: 3 }
       };
       for (const [x, y, 名] of this.车点) 写(名, x, y, { ...式.点, 距: 9 });
-      if (!this.详) { this.国 && this.国.画名(写, 式); return; }
+      if (!this.详) { this.国 && this.国.画名(写, 式, c); return; }
       const 细 = this.k * this.尺, 限 = 细 > 1.5 ? 3 : 细 > .75 ? 2 : 1;
       for (const [x, y, i] of this.已放) {
         const p = this.d.地点[i];
@@ -562,7 +578,7 @@
         if (级 > 限) continue;
         画峰(n, ...this.屏(x, y), 高, 原, 细 > .75);
       }
-      if (this.国) this.国.画名(写, 式);
+      if (this.国) this.国.画名(写, 式, c);
       this.画线名(c, 细, 撞);
       if (细 > 1.1) {
         c.font = `500 11px ${黑}`; c.textAlign = "center"; c.textBaseline = "middle";
@@ -586,10 +602,11 @@
         c.font = 种 === "路" ? `600 11px ${黑}` : `700 ${种 === "河" ? 13 : 12}px ${宋}`;
         let a = 角; while (a > Math.PI / 2) a -= Math.PI; while (a < -Math.PI / 2) a += Math.PI;
         const w = c.measureText(名).width / 2 + 2, bx = Math.abs(Math.cos(a)) * w + Math.abs(Math.sin(a)) * 8, by = Math.abs(Math.sin(a)) * w + Math.abs(Math.cos(a)) * 8, 法 = [-Math.sin(a), Math.cos(a)], 向 = this.名偏[号], 近 = Math.hypot(...向) * this.k, 侧 = 法[0] * 向[0] + 法[1] * 向[1] < 0 ? -1 : 1;
-        let f = null, cx = 0, cy = 0;
-        for (const 退 of 近 < 16 ? [16 - 近, -16 - 近] : [0, 11, -11]) { for (const 顺 of [0, 44, -44]) {
+        let f = null, cx = 0, cy = 0; const 定 = (this.线位 ||= new Map()).get(号);
+        for (const [i, 退] of (近 < 16 ? [16 - 近, -16 - 近] : [0, 11, -11]).entries()) { for (const 顺 of [0, 44, -44]) {
+          if (定 && (定[0] !== i || 定[1] !== 顺)) continue;
           cx = sx + 法[0] * 退 * 侧 + Math.cos(a) * 顺; cy = sy + 法[1] * 退 * 侧 + Math.sin(a) * 顺; const g = [cx - bx, cy - by, cx + bx, cy + by];
-          if (g[0] > 22 && g[1] > 22 && g[2] < this.w - 22 && g[3] < this.h - 22 && !撞(g)) { f = g; break; }
+          if (!撞(g)) { f = g; this.线位.set(号, [i, 顺]); break; }
         } if (f) break; }
         if (!f) continue;
         c.save(); c.translate(cx, cy); c.rotate(a); if (种 !== "路") c.transform(1, 0, -.2, 1, 0, 0); c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round"; c.lineWidth = 3;
@@ -600,7 +617,7 @@
     画比例尺(c) {
       const 米每 = this.d.米每像素 / this.k, 目 = 米每 * 110;
       const 档 = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000].filter(v => v <= 目).pop() || 100, w = 档 / 米每;
-      const x = this.w - 34 - w, y = this.h - 38;
+      const x = this.w - 34 - w, y = this.h - 38; if (this.盒.closest(".新版")) { c.fillStyle = "rgba(246,249,248,.86)"; c.fillRect(x - 6, y - 20, w + 12, 30); }
       c.lineCap = "butt";
       for (let i = 0; i < 4; i++) { c.fillStyle = i % 2 ? "#fff" : 墨; c.fillRect(x + w / 4 * i, y, w / 4, 5); }
       c.strokeStyle = 墨; c.lineWidth = 1; c.strokeRect(x, y, w, 5);

@@ -162,7 +162,7 @@
   /* ---------- 装上、拆下 ---------- */
   function 摆() {
     if (!排版.开着) return;
-    向 = 宽式.matches ? "宽" : "上下"; 版.dataset.向 = 向; 拖条.setAttribute("aria-orientation", 横() ? "vertical" : "horizontal");
+    const 前向 = 向; 向 = 宽式.matches ? "宽" : "上下"; if (向 !== 前向) 图.重名 = true; 版.dataset.向 = 向; 拖条.setAttribute("aria-orientation", 横() ? "vertical" : "horizontal");
     放剖();
     版.style.setProperty("--比", 比们[向]); 设比(比们[向]);
   }
@@ -191,7 +191,7 @@
     for (const [e, 号] of 挪过.reverse()) 号.replaceWith(e);
     for (const e of [头, 险条, 拖条, 页签, 回读, ...Object.values(页们)]) e.remove();
     for (const k in 页们) 页们[k].replaceChildren();
-    根.classList.remove("新版"); 版.classList.remove("带剖"); delete 版.dataset.向; 排版.开着 = false; history.scrollRestoration = "auto";
+    根.classList.remove("新版"); 版.classList.remove("带剖"); delete 版.dataset.向; 向 = ""; 图.重名 = true; 排版.开着 = false; history.scrollRestoration = "auto";
   }
   const 排版 = window.排版 = { 开着: false, 选天, 开页, 设比, 露图() { if (!横() && 比们[向] < .3) 设比(.4); } };
   function 量栏() { 正.classList.toggle("中", 排版.开着 && 正.clientWidth < 560); }

@@ -411,8 +411,12 @@
   const 附近栏 = 造("section", { class: "附近", hidden: true, "aria-labelledby": "附近" });
   function 写附近() {
     const L = window.全部路线, 本 = L.find(r => r.号 === 本号); if (!本) return;
-    const 米 = window.总图数据.米每像素 / 1000, 近 = L.filter(r => r !== 本).map(r => [Math.hypot(r.点[0] - 本.点[0], r.点[1] - 本.点[1]) * 米, r]).sort((a, b) => a[0] - b[0]).slice(0, 5);
-    附近栏.replaceChildren(造("h2", { id: "附近" }, "附近的路线"), ...近.map(([d, r]) => 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 外(r.俄, r.英)), 造("span", { class: "路数" }, window.全国层.概项(r).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("span", null, d < 1.5 ? "起点就在附近" : `直线约 ${d < 10 ? Math.round(d) : Math.round(d / 5) * 5} 公里`), r.月 ? 造("span", null, r.月) : null))));
+    const 米 = window.总图数据.米每像素 / 1000, 连着 = r => (r.属 || []).some(q => q[0] === 本号) || (本.属 || []).some(q => q[0] === r.号), 近 = L.filter(r => r !== 本 && !连着(r)).map(r => [Math.hypot(r.点[0] - 本.点[0], r.点[1] - 本.点[1]) * 米, r]).sort((a, b) => a[0] - b[0]).slice(0, 5);
+    /* 从大路线上截出来的小段和大路线互相链接。r.属 = [[大路线编号, 起公里, 止公里], …] */
+    const 卡 = (r, 话) => 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 外(r.俄, r.英)), 造("span", { class: "路数" }, window.全国层.概项(r).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("span", null, 话)));
+    const 段话 = q => `第 ${Math.round(q[1])}–${Math.round(q[2])} 公里`, 大 = (本.属 || []).map(q => [L.find(r => r.号 === q[0]), q]).filter(t => t[0]), 小 = L.flatMap(r => (r.属 || []).filter(q => q[0] === 本号).map(q => [r, q])).sort((a, b) => a[1][1] - b[1][1]);
+    附近栏.replaceChildren(...(大.length ? [造("h2", null, "所在的大路线"), ...大.map(([r, q]) => 卡(r, "这一条是它的" + 段话(q)))] : []), ...(小.length ? [造("h2", null, "可以单独走的小段"), 造("p", null, "不用走完全程。下面几段两头都能通车，各有自己的地图和攻略。"), ...小.map(([r, q]) => 卡(r, "本路线" + 段话(q)))] : []),
+      造("h2", { id: "附近" }, "附近的路线"), ...近.map(([d, r]) => 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 外(r.俄, r.英)), 造("span", { class: "路数" }, window.全国层.概项(r).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("span", null, d < 1.5 ? "起点就在附近" : `直线约 ${d < 10 ? Math.round(d) : Math.round(d / 5) * 5} 公里`), r.月 ? 造("span", null, r.月) : null))));
     附近栏.hidden = false;
   }
   段落.splice(段落.length - 1, 0, 附近栏);

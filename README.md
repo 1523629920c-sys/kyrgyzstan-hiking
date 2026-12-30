@@ -1,6 +1,6 @@
 # 吉尔吉斯徒步 Hiking in Kyrgyzstan
 
-97 条吉尔吉斯斯坦徒步路线，每条都有可拖动的地图、行程和交通。中文为主，地名附俄语和英语。
+106 条吉尔吉斯斯坦徒步路线，每条都有可拖动的地图、行程和交通。中文为主，地名附俄语和英语。
 
 打开：https://alpine-hunter.github.io/kyrgyzstan-hiking/
 
