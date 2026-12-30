@@ -36,6 +36,7 @@
   const 条目 = 行 => 造("dl", null, 行.map(([a, b, c]) => 造("div", null, 造("dt", null, a), 造("dd", null, b, 源(c)))));
   const 宽屏 = matchMedia("(min-width:960px)");
   const 顺 = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  const 露图 = () => window.排版 && window.排版.开着 ? window.排版.露图() : $("地图").scrollIntoView({ behavior: 顺 });      /* 手机新排版里地图一直在屏幕上，不用滚回去 */
   const 公里处 = v => typeof v === "string" ? D.地点.find(p => p.名 === v).公里 : v === null ? D.全长 : v;
 
   /* ---------- 从奥什来回：把公共干线和这条路线自己的步骤拼起来。没有数据的路线，奥 是空的 ---------- */
@@ -74,7 +75,7 @@
   盒.append(地卡); 图.装钮(() => { 看天(-1); 图.选中(null); 图.看全程(); }, async () => { 图.选中(null); if (!图.国) 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); 图.看全国(); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); } }, 奥 ? () => 看车(null) : null);
   /* 在地图上看奥什来回的车路：s 是一步，null 是全程 */
   async function 看车(s) {
-    if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(null); if (现天 >= 0) 看天(-1);
+    if (!宽屏.matches) 露图(); 图.选中(null); if (现天 >= 0) 看天(-1);
     if (图.关层.has("行车")) [...盒.querySelectorAll(".层框 button")].find(b => b.querySelector(".样行车")).click();      /* 图层里关掉了，先打开 */
     if (!图.国) { 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); return; } }
     图.看车(s ? [s.段] : null); 地卡.hidden = false;
@@ -94,7 +95,7 @@
       图.接国(new window.全国层(图, window.总图数据, window.全部路线, { 根: "../assets/kg/", 址, 本号, 当选: 员 => { if (图.开 !== null) 图.选中(null); if (员 && 员.length === 1) 图.国.亮 = 员[0]; window.全国层.填卡(地卡, 员, 址, () => 图.选中(null)); } }));
     }).catch(e => { 全国事 = null; throw e; });
   }
-  const 去地点 = p => { if (现天 >= 0 && !图.当天.has(D.地点.indexOf(p))) 看天(-1); if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); 图.选中(D.地点.indexOf(p), true); };
+  const 去地点 = p => { if (现天 >= 0 && !图.当天.has(D.地点.indexOf(p))) 看天(-1); if (!宽屏.matches) 露图(); 图.选中(D.地点.indexOf(p), true); };
 
   /* ---------- 海拔剖面 ---------- */
   const 剖 = 稳("海拔剖面", () => {
@@ -104,7 +105,7 @@
     let v, X, Y, 针, 点, 亮, W = 0, H = 0, 天 = -1;
     function 建() {
       const w = 框.clientWidth, h = 框.clientHeight; if (!w || (w === W && h === H)) return; W = w; H = h;
-      const L = 52, R = 18, T = 30, B = 24, 窄 = w < 600;
+      const L = 52, R = 18, T = 宽屏.matches ? 30 : 42, B = 24, 窄 = w < 600;
       X = k => L + (w - L - R) * k / D.全长; Y = m => h - B - (h - T - B) * (m - 底) / (顶 - 底);
       框.replaceChildren(); v = S("svg", { viewBox: `0 0 ${w} ${h}`, tabindex: "0", role: "slider", "aria-label": "海拔剖面，左右键沿路线移动", "aria-valuemin": 0, "aria-valuemax": D.全长, "aria-valuenow": 0 }, 框); 框.append(读);
       const 隔 = 顶 - 底 > 1400 ? 500 : 顶 - 底 > 600 ? 200 : 100;
@@ -125,13 +126,13 @@
         if (D.分天.length === 1 || (D.往返 && t.起 > t.止)) return;
         if (i) S("line", { x1: X(t.起), x2: X(t.起), y1: 8, y2: h - B, stroke: "#17302c", "stroke-width": 1, "stroke-dasharray": "2 3" }, v);
         const 字 = S("text", { x: (X(t.起) + X(t.止)) / 2, y: 18, "text-anchor": "middle", class: "天名" }, v);
-        if (X(t.止) - X(t.起) < 12) 字.setAttribute("visibility", "hidden"); 字.textContent = X(t.止) - X(t.起) < 54 ? i + 1 : `第 ${i + 1} 天`;
-        字.addEventListener("click", () => { 看天(i); 图.看(t.起, t.止); });
+        if (X(t.止) - X(t.起) < (宽屏.matches || i < 9 ? 12 : 20)) 字.setAttribute("visibility", "hidden"); 字.textContent = X(t.止) - X(t.起) < 54 ? i + 1 : `第 ${i + 1} 天`;
+        字.addEventListener("click", () => { 看天(i); 图.看(t.起, t.止); document.dispatchEvent(new CustomEvent("选天", { detail: i })); });
       });
       S("path", { d: 线(0, D.全长), fill: "none", stroke: "#0b6f86", "stroke-width": 2, "stroke-linejoin": "round" }, v);
       const 占 = [];
       for (const p of D.地点.filter(p => p.剖).sort((a, b) => b.海拔 - a.海拔)) {
-        const x = X(p.公里), y = Y(在(p.公里)), 左 = p.类 !== "垭口" && p.公里 < D.全长 * .49, 长 = p.名.length * 12 + 8;
+        const x = X(p.公里), y = Y(在(p.公里)), 左 = p.类 !== "垭口" && p.公里 < D.全长 * .49, 长 = p.名.length * (宽屏.matches ? 12 : 15) + 8;
         const f = 左 ? [x - 长 - 6, x] : [x + 6, x + 长 + 6];
         if (f[0] < L || f[1] > w - R || 占.some(g => f[0] < g[1] && f[1] > g[0] && Math.abs(y - g[2]) < 16)) continue;
         占.push([...f, y]);
@@ -172,7 +173,7 @@
 
   /* ---------- 每天的数字 ---------- */
   const 推段 = D.推 || [], 段字 = ([a, b]) => `第 ${(+a).toFixed(1)}–${(+b).toFixed(1)} 公里`;
-  const 到图 = () => { if (!宽屏.matches) $("地图").scrollIntoView({ behavior: 顺 }); };
+  const 到图 = () => { if (!宽屏.matches) 露图(); };
   const 看段 = (a, b) => { 看天(-1); 图.选中(null); 图.看(a, b); 到图(); };
   const 路面名 = { 小: "小路", 土: "土路", 乡: "乡村公路", 公: "公路", 推: "图上没有小路，按地形推算" };
   const 半时 = h => h < .91 ? `${Math.max(10, Math.round(h * 6) * 10)} 分钟` : `${Math.round(h * 2) / 2} 小时`, 分字 = m => m < 60 ? `${m} 分钟` : `${Math.floor(m / 60)} 小时${m % 60 ? ` ${m % 60} 分` : ""}`;
@@ -378,7 +379,7 @@
         造("div", { class: "天头" }, 一日 ? null : 造("span", null, `第 ${i + 1} 天`), 造(级, null, 题)),
         数格(i), 日况(i, t.住 || 一日 || (末 && !(s.宿 && s.宿.类 !== "无")) ? null : 夜处(i)),
         文.map((x, j) => 造("p", null, x, j === 文.length - 1 && !t.住 ? 源(t.源) : null)), t.住 ? 造("p", { class: "住" }, 一日 ? "" : 末 ? "到了之后：" : "过夜：", t.住, 源(t.源)) : null,
-        造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); $("地图").scrollIntoView({ behavior: 顺 }); } }, 一日 ? "看地图" : "在地图上看这一天"),
+        造("button", { class: "钮 去图", type: "button", 点: () => { 飞天(i); 露图(); } }, 一日 ? "看地图" : "在地图上看这一天"),
         路书(i, D.分天.length <= 4), 沿途(点.filter(p => !p.自)), 收起(点.filter(p => p.自)));
       天块.push(e);
       return 头 ? [造("div", { class: "大段" }, 大段.length > 1 ? 造("span", null, `第 ${大段.indexOf(头) + 1} 大段，共 ${大段.length} 段`) : null, 造("h3", null, 头.题), 头.用时 ? 造("p", { class: "提示" }, "资料里的用时：" + 头.用时) : null, (头.文 || []).map((x, j, 全) => 造("p", null, x, j === 全.length - 1 && !头.住 ? 源(头.源) : null)), 头.住 ? 造("p", { class: "住" }, "过夜：", 头.住, 源(头.源)) : null), e] : e;
@@ -419,10 +420,10 @@
   $("正文").replaceChildren(
     造("nav", { class: "站头", "aria-label": "本页内容" }, window.网站版 ? 造("a", { class: "回", href: window.网站版.首页 }, "全部路线") : 造("b", null, "吉尔吉斯徒步"),
       [["行程", 一日 ? "走法" : "行程"], ["营水", "露营取水"], ["交通", "交通"], ["住宿", "住宿"], ["花费", "花费"], ...(警示.length ? [["安全", "安全"]] : []), ["风险", "风险"], ["来源", "来源"]].map(([a, b]) => 造("a", { href: "#" + a }, b))),
-    头部, ...段落);
+    头部, ...段落.filter(Boolean));      /* 没有安全警示的路线那一栏是空的，不滤掉会写出“null”四个字母 */
   编来源($("正文")); 来源单.append(...用过.map((k, i) => 造("li", { id: "来源" + (i + 1) }, 造("a", { href: 公.来源[k][1], target: "_blank", rel: "noopener" }, 公.来源[k][0]), 造("span", null, "，" + 公.来源[k][2]))));
   /* 手机上往下读的时候，右下角留一个回到地图的按钮 */
-  const 回图 = 造("button", { class: "回图", type: "button", hidden: true, 点: () => $("地图").scrollIntoView({ behavior: 顺 }) }, "回到地图"); document.body.append(回图);
+  const 回图 = 造("button", { class: "回图", type: "button", hidden: true, 点: () => 露图() }, "回到地图"); document.body.append(回图);
   if (window.IntersectionObserver) new IntersectionObserver(([e]) => { 回图.hidden = e.isIntersecting; }).observe(盒);
   (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => 接全国().catch(() => {}), { timeout: 4000 });
 
@@ -442,5 +443,5 @@
     for (const [名, 值] of [["--印宽", 盒.clientWidth + "px"], ["--印高", 盒.clientHeight + "px"], ["--印比", Math.min(1, 680 / 盒.clientWidth, 560 / 盒.clientHeight)]]) 盒.style.setProperty(名, 值);
   });
   addEventListener("afterprint", () => document.querySelectorAll("details[data-印]").forEach(e => { e.open = false; delete e.dataset.印; }));
-  window.图 = 图;
+  window.图 = 图; window.页面 = { 看天, 飞天 };
 })();

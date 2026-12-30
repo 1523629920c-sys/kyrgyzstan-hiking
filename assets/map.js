@@ -136,11 +136,11 @@
       const 宽 = Math.round(w * this.比), 高 = Math.round(h * this.比), 变 = this.面.width !== 宽 || this.面.height !== 高; if (变) { this.面.width = 宽; this.面.height = 高; }
       this.小 = Math[this.d.总图 ? "min" : "max"](w / this.d.宽, h / this.d.高); this.大 = (this.d.总图 ? 20 : 9) / this.尺;
       if (!this.d.总图) {   /* 图幅太扁或太瘦时，允许露出图外的底色，也要看得到整条路线 */
-        const f = 外框(new Float32Array(this.d.主线.flatMap(q => [q[0], q[1]]))), 边 = Math.min(76, w * .14);
-        this.小 = Math.min(this.小, (w - 2 * 边) / Math.max(20, f[2] - f[0]), (h - 2 * 边) / Math.max(20, f[3] - f[1]));
+        const f = 外框(new Float32Array(this.d.主线.flatMap(q => [q[0], q[1]]))), [左, 右, 上, 下] = this.留();
+        this.小 = Math.min(this.小, (w - 左 - 右) / Math.max(20, f[2] - f[0]), (h - 上 - 下) / Math.max(20, f[3] - f[1]));
       }
       this.原小 = this.小;                                        /* 小于它的六成，就换成全国底图来画 */
-      if (this.国) { const f = this.国.国框, s = this.国.s; this.让 = 窄屏.matches ? 0 : 64;   /* 宽屏的按钮竖在右边，全国图往左让一点 */ this.国小 = Math.min((w - 56 - this.让) / (f[2] - f[0]), (h - 60) / (f[3] - f[1])) / s; this.小 = Math.min(this.小, this.国小 * .9); }
+      if (this.国) { const f = this.国.国框, s = this.国.s; this.让 = !窄屏.matches ? 64 : this.盒.closest(".新版") ? 48 : 0;   /* 宽屏的按钮竖在右边，全国图往左让一点 */ this.国小 = Math.min((w - 56 - this.让) / (f[2] - f[0]), (h - 60) / (f[3] - f[1])) / s; this.小 = Math.min(this.小, this.国小 * .9); }
       if (!this.初) { this.初 = true; this.看全程(false); }
       else if (this.跟随 === "国") this.看全国(false); else if (this.跟随 === "车") this.看车(undefined, false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
       if (变 && this.存) { cancelAnimationFrame(this.帧); this.帧 = 0; this.画一帧(); }      /* 画布改了大小就被清空，等下一帧再画会闪一下黑（手机上滑时工具栏收起就会这样） */
@@ -153,13 +153,17 @@
       this.x = 限(x, 左, 宽, a); this.y = 限(y, 上, 高, b);
       this.画();
     }
+    /* 看全程、看某一天时四边留多宽：[左, 右, 上, 下]。手机新排版要给地图上的按钮让出地方，电脑上四边一样 */
+    留() {
+      const 边 = Math.min(76, this.w * .14); if (this.满 || !this.盒.closest(".新版")) return [边, 边, 边, 边];
+      return this.h < 200 ? [24, 24, 56, 24] : [30, 72, 66, 46];
+    }
     看(a, b, 动 = true) {
       if (a > b) [a, b] = [b, a]; this.车亮 = null;
       const f = 外框(new Float32Array(this.截(a, b).flatMap(q => [q[0], q[1]])));
-      const 边 = Math.min(76, this.w * .14);
-      const k = Math.min((this.w - 2 * 边) / Math.max(20, f[2] - f[0]), (this.h - 2 * 边) / Math.max(20, f[3] - f[1]), 3.2 / this.尺);
+      const [左, 右, 上, 下] = this.留(), k = Math.min((this.w - 左 - 右) / Math.max(20, f[2] - f[0]), (this.h - 上 - 下) / Math.max(20, f[3] - f[1]), 3.2 / this.尺);
       this.跟随 = [a, b];
-      this.飞((f[0] + f[2]) / 2, (f[1] + f[3]) / 2, k, 动);
+      this.飞((f[0] + f[2]) / 2 + (右 - 左) / 2 / k, (f[1] + f[3]) / 2 + (下 - 上) / 2 / k, k, 动);
     }
     /* ---------- 从奥什来回的行车线 ----------
        段：[{ 点: [[纬,经],…], 向: "去"|"回", 虚: 飞机或步行 }]；站：[{ 名, 点: [纬,经] }] */
@@ -424,7 +428,8 @@
       c.setLineDash([]); c.setTransform(比, 0, 0, 比, 0, 0);
       this.占 = this.避让();
       if (this.详) this.画箭头(c);
-      if (this.国) this.国.放群(this.占); this.放车站(c); this.放标记(c); if (this.详) this.画公里(c); this.画字(c); this.画比例尺(c); this.画图框(c);
+      if (this.国) this.国.放群(this.占); this.放车站(c); this.放标记(c); if (this.详) this.画公里(c); if (this.盒.closest(".新版")) this.占.push([this.w - 156, this.h - 58, this.w, this.h - 28]);      /* 手机上地图小，地名别压在比例尺上 */
+      this.画字(c); this.画比例尺(c); this.画图框(c);
       if (this.点 !== null) {
         const q = this.在(this.点), [x, y] = this.屏(q[0], q[1]);
         c.beginPath(); c.arc(x, y, 8, 0, 7); c.fillStyle = "#fff"; c.fill(); c.lineWidth = 3.5; c.strokeStyle = 墨; c.stroke();
@@ -604,6 +609,7 @@
     }
     /* 地形图式图框：黑白相间的经纬分度条，拖动时跟着走 */
     画图框(c) {
+      if (this.盒.closest(".新版")) return;      /* 手机新排版的地图小，不画经纬度边框，省出 36 像素 */
       const W = this.w, H = this.h, 外 = 18, 条 = 5;
       c.fillStyle = "#f6f9f8"; c.fillRect(0, 0, W, 外); c.fillRect(0, H - 外, W, 外); c.fillRect(0, 0, 外, H); c.fillRect(W - 外, 0, 外, H);
       const [, 左经] = this.经纬(this.图上(0, 0)[0], 0), 每分 = (this.经到x(左经 + 1 / 60) - this.经到x(左经)) * this.k;
