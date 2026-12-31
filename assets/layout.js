@@ -31,7 +31,7 @@
   const 难 = ((N.概况 || []).find(r => /难度/.test(r[0])) || [])[1], 总 = document.querySelector(".总数"), 首页 = window.网站版 ? window.网站版.首页 : null;
   const 名位 = 造("div", { class: "名位" }), 头 = 造("header", { class: "手头" }, 首页 ? 造("a", { class: "退", href: 首页, "aria-label": "回到全部路线" }, "‹") : null,
     造("div", null, 名位, 造("p", { class: "要点" }, 难 ? 造("b", null, 难.split(/[。，（]/)[0]) : null, (总 ? 总.textContent : "").replace("累计爬升约", "爬升约").split("，").map(t => 造("span", null, t)))));
-  const 话们 = 安全话(), 险条 = 造("button", { class: "险条", type: "button", 点: () => { 开页("安全"); 页们.安全.scrollTop = 0; } }, 造("b", null, "安全提醒"), 造("span", null, 话们.join("、")), 造("i", { "aria-hidden": "true" }, "›"));
+  const 话们 = 安全话(), 险条 = 造("button", { class: "险条", type: "button", 点: () => { 开页("安全"); 页们.安全.scrollTop = 0; } }, 造("b", null, window.安全等级 && /[丙丁]/.test(window.安全等级.级) ? "请向导" : "安全提醒"), 造("span", null, 话们.join("、")), 造("i", { "aria-hidden": "true" }, "›"));
 
   /* ---------- 分栏 ---------- */
   const 栏单 = [["概况", "概况"], ["行程", 多日 ? "行程" : "走法"], ["安全", "安全"], ["交通", "交通"], ["住用", "住宿用水"], ["花费", "花费装备"], ["附近", "附近路线"], ["来源", "资料来源"]];

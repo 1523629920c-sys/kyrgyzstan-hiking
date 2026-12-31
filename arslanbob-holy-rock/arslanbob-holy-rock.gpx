@@ -12,7 +12,7 @@
 <wpt lat="41.3510863" lon="72.9277327"><ele>1614</ele><name>住宿点 / lodging</name><desc>У Романа；开放街图标注的住宿点，是否营业要提前问。</desc><type>营地</type></wpt>
 <wpt lat="41.355914" lon="72.929669"><ele>1657</ele><name>河水</name><desc>大河，水浑时找旁边清的支流取。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <wpt lat="41.3801243" lon="72.8945519"><ele>2838</ele><name>饮水点 / drinking water</name><desc>питьевая вода；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
-<wpt lat="41.3793" lon="72.8944"><ele>2820</ele><name>圣石 / Holy Rock</name><desc>Святая скала；当地人朝拜的岩石，攻略写海拔 3,200 米，开放街图上的标记点只有约 2,820 米，朝圣处可能还在更上面。</desc><type>休息</type></wpt>
+<wpt lat="41.3793" lon="72.8944"><ele>2820</ele><name>圣石 / Holy Rock</name><desc>Святая скала；当地人朝拜的岩石。这里是开放街图上“圣石”的标记点，高程数据读出约 2,820 米；走过的人写约 3,000 米，攻略写 3,200 米。</desc><type>休息</type></wpt>
 <trk><name>阿尔斯兰博布圣石 / Holy Rock, Arslanbob</name><trkseg>
 <trkpt lat="41.337132" lon="72.928555"><ele>1487</ele></trkpt>
 <trkpt lat="41.337213" lon="72.928389"><ele>1488</ele></trkpt>

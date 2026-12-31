@@ -1,6 +1,6 @@
 /* 离线缓存。文件名后面带版本号（?v=）的，内容不会变：手机里有就直接用。网页本身先拿最新的，4 秒没回应、断网或服务器出错才用存下来的。
    共用文件随版本更新；打开过的路线和全国地图块存在 kghike-routes 里 */
-const 库 = "kghike-227a1fad27", 线库 = "kghike-routes", 域 = self.registration.scope, 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=d3adaaa6", "assets/kg.js?v=d88f7558", "assets/page.js?v=c59d3a21", "assets/layout.js?v=edb83554", "assets/common.js?v=37e0afc2", "assets/style.css?v=2f1003ab", "assets/layout.css?v=a3cf3eb8", "assets/home.js?v=ebd231c6", "assets/routes.js?v=4df755a8", "assets/country.js?v=15501e78", "assets/kg/base.webp?v=d23e3353"], 共用 = new Set(文件.map(f => new URL(f, 域).href));
+const 库 = "kghike-cec43e80c0", 线库 = "kghike-routes", 域 = self.registration.scope, 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=d3adaaa6", "assets/kg.js?v=d88f7558", "assets/page.js?v=c0d956cc", "assets/layout.js?v=266f2ee3", "assets/common.js?v=cf74e39b", "assets/style.css?v=2660685c", "assets/layout.css?v=a3cf3eb8", "assets/home.js?v=0bb45bee", "assets/routes.js?v=fa3a174a", "assets/country.js?v=15501e78", "assets/kg/base.webp?v=d23e3353"], 共用 = new Set(文件.map(f => new URL(f, 域).href));
 /* 装新版：没变的文件从手机里抄，只下载变了的；中途断网，下次接着装 */
 async function 装() {
   const c = await caches.open(库);

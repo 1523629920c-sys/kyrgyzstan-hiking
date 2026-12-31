@@ -19,7 +19,7 @@
 <wpt lat="42.10268" lon="75.885487"><ele>2910</ele><name>推算的扎营平地</name><desc>按地形推算：坡约 4 度，离水约 280 米。附近是乌科克。没有实地看过，到了先看地面平不平、会不会涨水或落石。</desc><type>扎营</type></wpt>
 <wpt lat="42.1001531" lon="75.902255"><ele>3102</ele><name>观景点 / viewpoint</name><desc>смотровая площадка；开放街图标注的观景点。</desc><type>休息</type></wpt>
 <wpt lat="42.0972288" lon="75.9082376"><ele>3051</ele><name>蒙古包营地 / Yurt camp</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
-<wpt lat="42.0913" lon="75.9105"><ele>3050</ele><name>科尔乌科克湖 / Köl-Ükök Lake</name><desc>Көл-Үкөк；夏天湖边有 CBT 蒙古包。往上还有第二个小湖和冰川。</desc><type>营地</type></wpt>
+<wpt lat="42.0913" lon="75.9105"><ele>3050</ele><name>科尔乌科克湖 / Köl-Ükök Lake</name><desc>Көл-Үкөк；夏天湖边有 CBT 蒙古包。往上还有第二个小湖和冰川，要另算一天。</desc><type>营地</type></wpt>
 <wpt lat="42.091463" lon="75.910588"><ele>3054</ele><name>湖水：科尔乌科克湖 / Köl-Ükök</name><desc>Көл-Үкөк；湖水，取水要过滤或烧开。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
 <trk><name>科尔乌科克湖 / Köl-Ükök Lake</name><trkseg>
 <trkpt lat="42.181456" lon="75.771428"><ele>1910</ele></trkpt>

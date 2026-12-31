@@ -38,15 +38,16 @@
   function 刷图(动) { if (!图) return; 图.选中(null); 图.刷底(); 看几条(现, 动); }
 
   /* ---------- 列表 ---------- */
-  const 记 = "kghike-找", 初 = { 天: "", 难: "", 地: "", 奥: "", 月: "", 排: "", 边: false, 字: "" }, 选 = { ...初 };
+  const 记 = "kghike-找", 初 = { 天: "", 难: "", 安: "", 地: "", 奥: "", 月: "", 排: "", 边: false, 字: "" }, 选 = { ...初 };
   /* 从路线页回来时，恢复上次的条件。微信或无痕模式不让存，就当没有 */
   try { const 旧 = JSON.parse(sessionStorage.getItem(记)) || {}; for (const k in 初) if (typeof 旧[k] === typeof 初[k]) 选[k] = 旧[k]; } catch {}
   const 地区序 = [...new Set(L.map(r => r.地))];
   /* 排法：[名字, 按什么排]。同样大小的保持原来的顺序 */
   const 排法 = [["按地区", null], ["离奥什近的在前", r => r.奥 ? (r.奥[1] ? 100 : 0) + r.奥[0] : 999], ["天数少的在前", r => r.天], ["路程短的在前", r => r.公里], ["爬升少的在前", r => r.升], ["最高点低的在前", r => r.高]];
   const 列 = 造("div", { class: "路线表" }), 计 = 造("p", { class: "计", role: "status" });
+  const 安叫 = window.安全叫, 安钮 = a => 造("span", { class: "级 级" + a }, `${a}级 ${a === "丁" ? "强烈建议请向导" : 安叫[a]}`);      /* 丁级的全称太长，列表里只写要做什么 */
   const 行 = new Map(L.map(r => [r, 造("a", { class: "路线", href: 址(r) }, 造("span", { class: "路名" }, r.名, 造("span", { class: "外" }, 造("span", { lang: "ru" }, r.俄), " / ", 造("span", { lang: "en" }, r.英))),
-    造("span", { class: "路数" }, 概项(r).filter(t => t !== r.难).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 造("b", null, r.难), r.月 ? 造("span", null, r.月) : null, 造("span", { class: "在地" }, r.地), 奥字(r) ? 造("span", null, 奥字(r)) : null, r.边境 ? 造("span", { class: "紧" }, "要边境许可") : null, r.警 ? 造("span", { class: "紧" }, r.警) : null, r.无轨 ? 造("span", { class: "紧" }, "不给轨迹") : null, 造("span", { class: "已存", hidden: true }, "已存到手机")))]));
+    造("span", { class: "路数" }, 概项(r).filter(t => t !== r.难).map((t, i) => [i ? "，" : null, 造("span", null, t)])), 造("span", { class: "路注" }, 安钮(r.安), 造("b", null, r.难), r.月 ? 造("span", null, r.月) : null, 造("span", { class: "在地" }, r.地), 奥字(r) ? 造("span", null, 奥字(r)) : null, r.边境 ? 造("span", { class: "紧" }, "要边境许可") : null, r.警 ? 造("span", { class: "紧" }, r.警) : null, r.无轨 ? 造("span", { class: "紧" }, "不给轨迹") : null, 造("span", { class: "已存", hidden: true }, "已存到手机")))]));
   行.forEach((e, r) => { const 亮 = v => () => { if (国) { 国.亮 = v; 图.画(); } }; e.addEventListener("pointerenter", 亮(r)); e.addEventListener("pointerleave", 亮(null)); e.addEventListener("focus", 亮(r)); e.addEventListener("blur", 亮(null)); });
   const 净 = s => s.toLowerCase().replace(/[ёöüөңү]/g, c => ({ ё: "е", ö: "o", ü: "u", ө: "о", ң: "н", ү: "у" }[c])).replace(/[\s\-–—ь']/g, "").replace(/к[оуе]/g, "ко").replace(/k[oue]/g, "ko").replace(/ng/g, "n");      // 湖名 Көл、Куль、Kul、Köl 拼法不一，搜哪种都能找到
   L.forEach(r => { r.搜 = 净([r.名, r.俄, r.英, r.地, r.别 || ""].join("|")); });
@@ -58,7 +59,7 @@
   let 现 = L; const 同步 = [];
   function 刷(动图 = true) {
     const 中 = 搜法(选.字), 键 = (排法.find(q => q[0] === 选.排) || 排法[0])[1], 组 = (题, 们) => 们.length ? 造("section", null, 题 ? 造("h2", null, 题, 造("small", null, `${们.length} 条`)) : null, 们.map(r => 行.get(r))) : null;
-    现 = L.filter(r => (!选.天 || 类天(r) === 选.天) && (!选.难 || r.难 === 选.难) && (!选.地 || r.地 === 选.地) && (!选.奥 || 类奥(r) === 选.奥) && (!选.月 || !r.月们 || r.月们.has(选.月)) && (!选.边 || !r.边境) && 中(r));
+    现 = L.filter(r => (!选.天 || 类天(r) === 选.天) && (!选.难 || r.难 === 选.难) && (!选.安 || r.安 + "级" === 选.安) && (!选.地 || r.地 === 选.地) && (!选.奥 || 类奥(r) === 选.奥) && (!选.月 || !r.月们 || r.月们.has(选.月)) && (!选.边 || !r.边境) && 中(r));
     L.forEach(r => { r.藏 = !现.includes(r); });
     const 序 = 键 ? 现.slice().sort((a, b) => 键(a) - 键(b)) : 现;
     列.classList.toggle("平", !!键); 列.replaceChildren(...(!键 ? 地区序.map(g => 组(g, 序.filter(r => r.地 === g))) : 选.排 === 排法[1][0] ? 奥类.map(g => 组(g, 序.filter(r => 类奥(r) === g))).concat(组("", 序.filter(r => !r.奥))) : [组("", 序)]).filter(Boolean));
@@ -110,9 +111,10 @@
       造("p", { class: "短句" }, `${L.length} 条路线，每条都有可拖动的地图、走法和交通。地名附俄语和英语，方便看路牌。`), 造("p", { class: "提示" }, "地图上的数字是那一带的路线数，点一下放大，点红点看路线。"),
       造("p", null, 造("a", { class: "钮", href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"))),
     造("div", { class: "筛选" }, 造("label", { class: "搜", for: "搜" }, 造("span", null, "找路线"), 搜框),
-      组钮("天数", "天", ["当天", "2–4 天", "5 天以上"]), 组钮("难度", "难", 难序), 组钮("从奥什", "奥", 奥类), 组钮("地区", "地", 地区序),
+      组钮("天数", "天", ["当天", "2–4 天", "5 天以上"]), 组钮("安全", "安", Object.keys(安叫).map(a => a + "级")), 组钮("难度", "难", 难序), 组钮("从奥什", "奥", 奥类), 组钮("地区", "地", 地区序),
       造("div", { class: "单们" }, 选单("月份", "月", [["", "哪个月都行"], ...Array.from({ length: 12 }, (_, i) => [String(i + 1), `${i + 1} 月去`])]), 选单("排序", "排", 排法.map(([名], i) => [i ? 名 : "", 名]))), 造("label", { class: "勾" }, 边框, "只看不用边境许可的")),
-    造("div", { class: "计行" }, 计, 清钮), 造("p", { class: "提示 说奥" }, "从奥什坐车的时间按不停车算，等车和换车另算。5 小时以内算半天。"), 列,
+    造("div", { class: "计行" }, 计, 清钮), 造("details", { class: "级说" }, 造("summary", null, "安全等级是什么意思"), 造("ul", null, Object.entries(安叫).map(([a, 话]) => 造("li", null, 造("b", null, a + "级"), "：" + 话 + "。" ))), 造("p", null, "等级只按公开资料和地图评，看冰川、没有桥的大河、海拔、坡度、天数和资料多少，没有实地走过。甲级也会遇到坏天气和涨水，出发前仍要问当地人。")),
+    造("p", { class: "提示 说奥" }, "从奥什坐车的时间按不停车算，等车和换车另算。5 小时以内算半天。"), 列,
     ...(能存 ? [造("section", { class: "先看" }, 造("h3", null, "进山前存到手机"), 造("p", null, "打开过的路线会自动存好。想一次存多条，先用上面的条件筛选，再点这里。苹果手机要先用 Safari“添加到主屏幕”，再从桌面图标进来存。"), 新钮, " ", 存钮, " ", 图钮, 存况)]
       : 本地 ? [] : [造("section", { class: "先看" }, 造("h3", null, "进山前存到手机"), 造("p", null, /MicroMessenger/i.test(navigator.userAgent) ? "微信里存不了，要换到浏览器：点右上角“…”，选“在浏览器打开”。苹果手机再点“分享”，选“添加到主屏幕”，从桌面图标进来，这里就会有存的按钮。" : "这个浏览器存不了。苹果手机请用 Safari，安卓手机请用 Chrome 打开。"))]),
     造("p", { class: "尾" }, "所有路线都没有实地走过，线路来自开放街图，价格和班车会变，出发前请在当地再核对。"));

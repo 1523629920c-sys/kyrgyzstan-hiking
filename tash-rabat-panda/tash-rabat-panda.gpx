@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="吉尔吉斯徒步" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata><name>塔什拉巴特–熊猫垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
-<wpt lat="40.8231" lon="75.2887"><ele>3110</ele><name>塔什拉巴特驿站 / Tash-Rabat Caravanserai</name><desc>караван-сарай Таш-Рабат；15 世纪的石头驿站，旁边有蒙古包营地。门票 100 索姆。</desc><type>车站</type></wpt>
+<wpt lat="40.8231" lon="75.2887"><ele>3110</ele><name>塔什拉巴特驿站 / Tash-Rabat Caravanserai</name><desc>караван-сарай Таш-Рабат；15 世纪的石头驿站，旁边有蒙古包营地。门票 150 索姆（2025 年）。</desc><type>车站</type></wpt>
 <wpt lat="40.82164945" lon="75.2890185"><ele>3105</ele><name>蒙古包营地 / Yurt camp</name><desc>Yurt camp；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
 <wpt lat="40.8178071" lon="75.2868507"><ele>3126</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
 <wpt lat="40.812018" lon="75.286524"><ele>3148</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>

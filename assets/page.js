@@ -40,6 +40,7 @@
   const 公里处 = v => typeof v === "string" ? D.地点.find(p => p.名 === v).公里 : v === null ? D.全长 : v;
 
   /* ---------- 从奥什来回：把公共干线和这条路线自己的步骤拼起来。没有数据的路线，奥 是空的 ---------- */
+  const 等级 = window.安全等级, 要导 = !!等级 && /[丙丁]/.test(等级.级);      /* 由 工具/安全等级.py 生成 */
   const 警示 = window.安全警示 || [];          /* 由 工具/安全警示.py 生成 */
   const 共 = window.奥什干线 || { 干: {}, 牌: {} }, 奥 = window.奥什线路 || null;
   const 解折 = 文 => { const 出 = []; let i = 0, a = 0, o = 0; const 取 = () => { let 移 = 0, v = 0, b; do { b = 文.charCodeAt(i++) - 63; v |= (b & 31) << 移; 移 += 5; } while (b >= 32); return v & 1 ? ~(v >> 1) : v >> 1; }; while (i < 文.length) { a += 取(); o += 取(); 出.push([a / 1e5, o / 1e5]); } return 出; };
@@ -334,12 +335,13 @@
 
   /* 清单太长时，后面的收起来 */
   function 收长(项, 限, 包, 位 = "处") { return 项.length <= 限 + 2 ? 包(项) : [包(项.slice(0, 限)), 造("details", { class: "还有" }, 造("summary", null, `还有 ${项.length - 限} ${位}，点开看全部`), 包(项.slice(限)))]; }
-  const 头部 = 稳("页头", () => 造("header", null, 造("h1", { class: /[^\s：–（）]{9,}/.test(N.名称 || D.名称) ? "可断" : null }, (N.名称 || D.名称).replace(/第 (\d+) 段/, "\u200b第\u00a0$1\u00a0段")), 造("p", { class: "外名" }, D.俄名 ? 造("span", { lang: "ru" }, D.俄名) : null, D.英名 ? 造("span", { lang: "en" }, D.英名) : null),
+  const 头部 = 稳("页头", () => 造("header", null, 造("h1", { class: /[^\s：–（）]{9,}|（[^）]{8,}/.test(N.名称 || D.名称) ? "可断" : null }, (N.名称 || D.名称).replace(/第 (\d+) 段/, "\u200b第\u00a0$1\u00a0段").replace(/[：–](?=.)|(?=（)/g, "$&\u200b")), 造("p", { class: "外名" }, D.俄名 ? 造("span", { lang: "ru" }, D.俄名) : null, D.英名 ? 造("span", { lang: "en" }, D.英名) : null),
     造("p", { class: "短句" }, N.短句),
     造("p", { class: "总数" }, N.总数 || `${倍 === 2 ? "往返 " : ""}${总里 < 20 ? +总里.toFixed(1) : Math.round(总里)} 公里，${一日 ? (N.时长 || "当天走完") : `${D.推分天 ? "推算分成" : "走"} ${D.分天.length} 天`}，累计爬升约 ${数(约(倍 === 2 ? D.总升 + D.总降 : D.分天.reduce((v, t) => v + t.升, 0)))} 米`),
     N.警告 ? 造("div", { class: "警告", role: "note" }, 造("h3", null, N.警告.题), 段(N.警告.文, N.警告.源)) : null,
-    警示.length ? 造("div", { class: "警告 警示头", role: "note" }, 造("h3", null, "出发前先看安全警示"), 造("p", null, "这条路线有这些危险：", 造("b", null, 警示.map(w => w.题).join("、")), "。"), 造("p", null, 造("a", { href: "#安全" }, "看详细说明和怎么做"))) : null,
-    条目(N.概况),
+    警示.length || 要导 ? 造("div", { class: "警告 警示头", role: "note" }, 造("h3", null, 要导 ? `${等级.级}级：${等级.叫}` : "出发前先看安全警示"), 要导 ? 造("p", null, `评级原因：${等级.因}。`) : null,
+      警示.length ? [造("p", null, "这条路线有这些危险：", 造("b", null, 警示.map(w => w.题).join("、")), "。"), 造("p", null, 造("a", { href: "#安全" }, "看详细说明和怎么做"))] : null) : null,
+    条目(等级 ? [["安全等级", `${等级.级}级，${等级.叫}。${要导 ? "" : 等级.因 ? `评级原因：${等级.因}。` : ""}只按公开资料和地图评，没有实地走过`], ...N.概况] : N.概况),
     N.先看 ? 造("div", { class: "先看" }, 造("h3", null, `先知道这${"零一两三四五"[N.先看.length]}件事`), 造("ul", null, N.先看.map(t => 造("li", null, t)))) : null,
     D.不给轨迹 ? 造("div", { class: "先看" }, 造("h3", null, "这条路线不提供轨迹文件"), 造("p", null, D.不给轨迹)) : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地、取水点和过河处，" + (推段.length ? "文件里写明了哪几段是推算的，" : "") + "地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。"), 微信 ? 造("span", { class: "紧" }, "微信里多半下载不了：先点右上角“…”，选“在浏览器打开”，再点下载。") : null),
     离线块,

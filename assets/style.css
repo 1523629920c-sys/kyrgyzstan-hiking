@@ -114,7 +114,7 @@ dt{font-weight:600} dd{margin:0}
 .天头 h4{margin:0;font:900 21px/1.35 var(--宋);text-wrap:balance}
 .大段{margin:34px 0 18px} .大段>span{font-size:14px;font-weight:600;color:var(--淡墨)} .大段 h3{margin:0 0 8px;font-size:23px;font-weight:900} .大段 .提示{margin-bottom:8px}
 .数格{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:12px 0 0;border:1px solid var(--线);border-width:1px 0 0 1px} .数格>div{display:block;padding:8px 6px 8px 11px;border:1px solid var(--线);border-width:0 1px 1px 0;min-width:0} .数格>.宽{grid-column:1/-1}
-.数格 dt{font-weight:400;font-size:13px;line-height:1.5;color:var(--淡墨)} .数格 dd{font-size:14px;line-height:1.5} .数格 b{font-size:19px;white-space:nowrap}
+.数格 dt{font-weight:400;font-size:13px;line-height:1.5;color:var(--淡墨)} .数格 dd{font-size:14px;line-height:1.5} .数格 b{font-size:19px;white-space:nowrap} .数格 .宽 b{white-space:normal}
 .日况{margin:0 0 14px;border-top:0;font-size:15px;line-height:1.65} .日况>div{grid-template-columns:3em 1fr;gap:12px;padding:8px 0}
 .链{padding:0;border:0;background:none;color:var(--湖);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;cursor:pointer}
 .路书{margin:14px 0 0;border:1px solid var(--线);font-size:15px} .路书 summary{padding:10px 14px;font-weight:600;cursor:pointer} .路书 .提示{margin:0;padding:0 14px 8px} .路书 ol{margin:0;padding:0;list-style:none}
@@ -251,6 +251,8 @@ ol.来源 li:target{background:var(--湖浅)}
 .路线{display:block;padding:12px 0;border-top:1px solid var(--线);color:inherit;text-decoration:none} .路线:hover{background:var(--湖浅)}
 .路名{display:block;font:700 19px/1.4 var(--宋)} .路名 .外{font-family:var(--黑);font-weight:400}
 .路数{display:block;margin-top:3px;font-size:15px} .路数 span{white-space:nowrap} .路注{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--淡墨)} .路注 .紧{color:#a01622;font-weight:600} .路注 .已存{color:#2c5f3f;font-weight:600} .路注 [hidden]{display:none}
+.路注 .级{font-weight:600;color:var(--墨)} .路注 .级甲{color:#2c5f3f} .路注 :is(.级丙,.级丁){color:#a01622}
+.级说{margin:0 0 14px;font-size:15px} .级说 summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline} .级说 ul{margin:0 0 8px;padding-left:1.2em}
 .地卡 .钮{padding:6px 14px;font-size:14px}
 .先看 .钮{margin:4px 0 8px}
 .先看 .钮+.钮{margin-left:0}

@@ -547,6 +547,376 @@ Object.assign(window.公共内容.来源, {
   "https://www.openstreetmap.org/relation/19847461",
   "开放街图里的分段轨迹，从阿拉湖垭口一段开始"
  ],
+ "a-hkg-aksay": [
+  "Ak-Say Waterfall trail, Ala-Archa — how to get there & tips",
+  "https://hiking.kg/en/bishkek/ak-say",
+  "本地徒步作者自建的路线网站，实走说明带里程和爬升，2025–2026 年"
+ ],
+ "a-teoh-aksai": [
+  "Day trip to Ala Archa National Park without a guide",
+  "https://aaronteoh.com/ala-archa-1-day/",
+  "旅行者自己走到瀑布的记录，2018 年 6 月走"
+ ],
+ "a-pin-ratsek": [
+  "Hiking Ratsek Hut in Ala Archa National Park, Kyrgyzstan",
+  "https://www.pinayhakawati.com/hiking-ratsek-hut-ala-archa-national-park/",
+  "旅行博主实走到小屋的分段记录，交通信息 2025 年更新"
+ ],
+ "a-jbb-ala": [
+  "Visiting Ala Archa National Park From Bishkek (2026 Guide)",
+  "https://journeybybackpack.com/kyrgyzstan/ala-archa-from-bishkek/",
+  "旅行博主 2025 年去公园的记录，因施工没找到瀑布步道入口"
+ ],
+ "a-kaktus-close": [
+  "В природном парке \"Ала-Арча\" временно закрыли популярные туристические маршруты",
+  "https://kaktus.media/doc/512013_v_prirodnom_parke_ala_archa_vremenno_zakryli_popyliarnye_tyristicheskie_marshryty.html",
+  "当地新闻转公园公告，2024 年 10 月：因落石临时封闭瀑布和小屋步道"
+ ],
+ "a-hkg-issyk": [
+  "Issyk-Ata Gorge, hot springs & waterfalls — day trip from Bishkek",
+  "https://hiking.kg/en/chuy/issyk-ata",
+  "本地徒步作者自建的路线网站，分开讲两岸的两个瀑布，2025–2026 年"
+ ],
+ "a-pin-koltor": [
+  "Hike the turquoise-blue lake of Kol-Tor Lake at 2733 MASL in Kegeti",
+  "https://www.pinayhakawati.com/kol-tor-lake-hike/",
+  "旅行博主 2022 年 10 月实走记录，有手表里程"
+ ],
+ "a-hkg-koltor": [
+  "Kol Tor Lake hike from Bishkek — route, map, distance & trekking guide",
+  "https://hiking.kg/en/chuy/kol-tor",
+  "本地徒步作者自建的路线网站，2025–2026 年"
+ ],
+ "a-hkg-sulutor": [
+  "Sulutor Lakes — high-altitude tundra near Too-Ashuu Pass",
+  "https://hiking.kg/en/chuy/sulutor",
+  "本地徒步作者自建的路线网站，2025–2026 年"
+ ],
+ "a-pin-alamedin": [
+  "Alamedin Gorge Loop Hike in Kyrgyzstan: Easy Trail Near Bishkek",
+  "https://www.pinayhakawati.com/alamedin-gorge-loop-hike-kyrgyzstan/",
+  "旅行博主 2025 年 8 月实走记录，写明每处过水"
+ ],
+ "a-hkg-alamedin": [
+  "Alamedin Gorge — easy hiking and Teke-Tor Waterfall near Bishkek",
+  "https://hiking.kg/en/bishkek/alamedin",
+  "本地徒步作者自建的路线网站，有 2026 年施工更新"
+ ],
+ "a-24kg-alamedin": [
+  "В Аламединском ущелье ради дороги продолжают вырубать ели и уничтожать тропы",
+  "https://24.kg/agent_024/376565_valamedinskom_uschele_radi_dorogi_prodoljayut_vyirubat_eli_iunichtojat_tropyi/",
+  "当地新闻，2026 年 6 月：峡谷里为水电站修路，挖断部分小路"
+ ],
+ "a-pin-adygene": [
+  "Hiking Guide: Adygene Glacier Lake Hike, Ala Archa National Park",
+  "https://www.pinayhakawati.com/adygene-glacier-lake-hike-ala-archa-national-park/",
+  "旅行博主 2025 年夏天一日往返的分段记录"
+ ],
+ "a-mns-adygene": [
+  "How to hike Adygene Lake in Ala Archa National Park",
+  "https://mattsnextsteps.com/how-to-hike-adygene-lake-in-ala-archa-national-park/",
+  "旅行博主 2025 年 7 月露营三天走到湖边的记录"
+ ],
+ "a-pyf-ala": [
+  "Top Hiking Trails in Ala Archa National Park You Shouldn’t Miss",
+  "https://www.pinyourfootsteps.com/top-hiking-trails-in-ala-archa-national-park-you-shouldnt-miss/",
+  "旅行博主在公园里连走多条路线的记录，2025 年 9 月发表"
+ ],
+ "a-hkg-adygene": [
+  "Adygene: a scenic loop trail in Ala-Archa — map, route and how to get there",
+  "https://hiking.kg/en/bishkek/adygene",
+  "本地徒步作者自建的路线网站，写明在现场找过哪些过河点，2025–2026 年"
+ ],
+ "a-ah-comment": [
+  "Kyrgyzstan: Ala-Archa Valley Trail（文末读者留言）",
+  "https://www.asia-hikes.com/kyrgyzstan-ala-archa-trail/",
+  "本页所用攻略下面另一位徒步者的留言，2023 年 8 月走，警告桥没了、上段有崩石"
+ ],
+ "a-hkg-belogorka": [
+  "Belogorka Waterfall — the highest waterfall in the Chuy Region",
+  "https://hiking.kg/en/chuy/belogorka",
+  "本地徒步作者自建的路线网站，写明在哪过桥、走哪一岸，2025–2026 年"
+ ],
+ "a-hkg-konorchek": [
+  "Konorchek Canyons — sandstone labyrinth in Boom Gorge, Kyrgyzstan",
+  "https://hiking.kg/en/chuy/konorchek",
+  "本地徒步作者自建的路线网站，2025–2026 年"
+ ],
+ "a-kaktus-kono": [
+  "Двое туристов из России застряли в горах Кемина во время схода селя",
+  "https://kaktus.media/doc/464792_dvoe_tyristov_iz_rossii_zastriali_v_gorah_kemina_vo_vremia_shoda_selia.html",
+  "当地新闻转紧急情况部通报，2022 年 8 月：两名游客在峡谷遇泥石流受伤"
+ ],
+ "b-giga-ukok1": [
+  "Ascent to Lake Köl Ükök I. - Arid valley to the ford",
+  "https://www.gigaplaces.com/en/article-ascent-to-lake-kol-ukok-i/",
+  "捷克旅行网站上一位徒步者的分段图文记录，2015 年发布，写从科奇科尔到特尔斯河边"
+ ],
+ "b-giga-ukok2": [
+  "Ascent to Lake Köl Ükök II. - Across meadows and moraine to the lake",
+  "https://www.gigaplaces.com/en/article-ascent-to-lake-kol-ukok-ii/",
+  "同一作者的下半段，2015 年发布，写过河以后到湖边"
+ ],
+ "b-bwp-ukok": [
+  "An Essential Guide to Kol Ukok Lake, Kyrgyzstan",
+  "https://beyondwildplaces.com/guide-to-kol-ukok-lake-kyrgyzstan/",
+  "旅行博主徒步上湖、住两晚、再走上湖的攻略，2025 年发布，2026 年更新"
+ ],
+ "b-bear-ukok": [
+  "What to do in Kochkor - Hiking to Kol Ukok",
+  "https://www.abearandapig.com/hiking-to-kol-ukok/",
+  "一对旅行博主的两天徒步记录，页面没写日期，评论约在 7 年前"
+ ],
+ "b-cbt-aktash": [
+  "CBT Naryn: Ak-Tash Rocky Mountains Horsetrek",
+  "https://www.cbt-naryn.com/aktash.html",
+  "CBT 纳伦官网的一日骑马线说明，写明陡的地方可以下马步行；页面没写日期"
+ ],
+ "b-party-kelsuu": [
+  "The Complete Guide To Visiting Kel Suu Lake, Kyrgyzstan",
+  "https://thepartyingtraveler.com/complete-guide-kel-suu-lake-kyrgyzstan/",
+  "独自旅行的博主不请向导走到湖边的攻略，2025 年 9 月发布，2026 年更新"
+ ],
+ "b-eto-kelsuu": [
+  "Kel Suu Lake: Kyrgyzstan's Hidden Gem",
+  "https://exploretraveloasis.com/kel-suu-lake-kyrgyzstan/",
+  "旅行博主的实走攻略，2023 年发布，2026 年更新，许可办理写得细"
+ ],
+ "b-cbt-permit": [
+  "CBT Naryn: Permits",
+  "https://www.cbt-naryn.com/permits.html",
+  "CBT 纳伦官网的边境许可说明；页面没写日期"
+ ],
+ "b-kaktus-kelsuu": [
+  "Ужесточаются правила посещения озера Кель-Суу",
+  "https://kaktus.media/doc/516366_yjestochautsia_pravila_posesheniia_ozera_kel_syy.html",
+  "吉尔吉斯新闻网站转述自然资源部的通告，2025 年 1 月 17 日"
+ ],
+ "b-cbt-koltor": [
+  "CBT Naryn: Kol Tor 2 Day",
+  "https://www.cbt-naryn.com/koltor2day.html",
+  "CBT 纳伦官网的两天行程表，只有一句写到步行时间，不是走法说明；页面没写日期"
+ ],
+ "b-kgroutes-koltor": [
+  "Enchanting Kel-Suu Lake Expedition (13 Days)",
+  "https://kyrgyzroutes.com/tour/kel-suu-lake-expedition-13-days/",
+  "当地旅行社的行程介绍，其中一天骑马去这个湖；页面没写日期"
+ ],
+ "b-cbt-salkyn": [
+  "CBT Naryn: Salkyn Tor",
+  "https://www.cbt-naryn.com/salkyntor.html",
+  "CBT 纳伦官网的徒步路线说明，从入口写到冰川；页面没写日期"
+ ],
+ "b-cag-salkyn": [
+  "Salkyn Tor National Park",
+  "https://central-asia.guide/kyrgyzstan/destinations-kg/naryn/salkyn-tor-national-park/",
+  "中亚旅行网站的公园介绍；页面没写日期"
+ ],
+ "b-cbt-tashrabat": [
+  "CBT Naryn: Tash Rabat to Chatyr Kol",
+  "https://www.cbt-naryn.com/tashchat.html",
+  "CBT 纳伦官网的徒步路线说明，从驿站翻熊猫垭口到恰特尔科尔湖；页面没写日期"
+ ],
+ "b-bike-atbashi": [
+  "At-Bashi Circuit",
+  "https://bikepacking.com/routes/at-bashi-circuit/",
+  "骑行网站的环线说明，作者 2025 年推车翻过熊猫垭口"
+ ],
+ "b-eto-tashrabat": [
+  "Why Tash Rabat is Worth Your Time",
+  "https://exploretraveloasis.com/tash-rabat-caravanserai-guide/",
+  "旅行博主走到垭口的攻略，页面标着当年价格，没写走的日期"
+ ],
+ "b-catalyst-tash": [
+  "Horse Trekking along the Kyrgyz Silk Road",
+  "https://www.catalystplanet.com/travel-and-social-action-stories/horse-trekking-along-the-kyrgyz-silk-road",
+  "骑马上垭口的游记，2025 年 8 月发布"
+ ],
+ "b-walko-tash": [
+  "Walkopedia: Tash Rabat, account of this walk",
+  "https://www.walkopedia.net/walks/walks-accounts.asp?WalkID=88",
+  "2000 年 5 月徒步到垭口下雪坡的记录"
+ ],
+ "b-frogs-sary": [
+  "Kyrgyzstan Trekking: Guide to Sary-Chelek in the Tian Shan Mountains",
+  "https://www.zewanderingfrogs.com/sary-chelek/kyrgyzstan-trekking-guide-to-sary-chelek-tian-shan-mountains",
+  "旅行博主从大门步行到湖边、露营两晚再走回来的攻略；页面没看到日期"
+ ],
+ "b-nicole-sary": [
+  "How to Get to Sary Chelek, Kyrgyzstan",
+  "https://adventuresoflilnicki.com/sary-chelek-kyrgyzstan/",
+  "旅行博主去过不止一次的攻略，第一次步行加搭车，最近一次在 2025 年底"
+ ],
+ "b-meiman-sary": [
+  "Sary-Chelek: lake walks and a stay in Arkyt",
+  "https://meiman.kg/en/journal/sary-chelek-lake-walks-arkyt--18",
+  "吉尔吉斯订房网站的介绍，2026 年 11 月发布"
+ ],
+ "b-nicole-izum": [
+  "Trekking to Lake Izyumrudnoe",
+  "https://adventuresoflilnicki.com/izyumrudnoe-lake-hike-kyrgyzstan/",
+  "旅行博主走到湖边的攻略，2025 年 9 月发布，2026 年 7 月更新；湖名用俄语“翡翠”"
+ ],
+ "b-sailing-rock": [
+  "Arslanbob: Hiking to Holy Rock",
+  "https://sailingstonetravel.com/arslanbob-holy-rock-hike/",
+  "旅行作者独自当天来回的详细记录，2026 年 11 月发布，走的是村子西边的线"
+ ],
+ "b-carav-lakes": [
+  "Trek Guide: Arslanbob Holy Lakes (4 days)",
+  "https://caravanistan.com/kyrgyzstan/things-to-do/trekking/arslanbob-holy-lakes/",
+  "跟 CBT 向导走四天圣湖线的记录，第一天从村北上到圣石；页面没看到日期"
+ ],
+ "b-tdt-rock": [
+  "Arslanbob - The Holy Rock - La Grande Chute d'Eau",
+  "https://tracedetrail.fr/en/trace/103687",
+  "法国轨迹网站上作者标明亲自走过的环线，圣石加大瀑布；没有文字说明"
+ ],
+ "b-jbh-lenin": [
+  "The Base Camp of Lenin Peak and Beyond, Kyrgyzstan",
+  "https://journeybeyondhorizon.com/base-camp-lenin-peak-kyrgyzstan/",
+  "旅行作者 2024 年从图尔帕尔湖走到大本营的攻略，写了阿奇克塔什河上的桥"
+ ],
+ "c-seek": [
+  "Ak Sai Canyon: The Kyrgyzstan Desert Landscape You NEED To See",
+  "https://seekingthenow.com/central-asia/kyrgyzstan/ak-sai-canyon/",
+  "旅行博主自驾去、日出日落各爬过一次的记录，2026 年 8 月发表"
+ ],
+ "c-trailw": [
+  "Ak-Sai Canyon Kyrgyzstan: Overnight Adventure Guide",
+  "https://trailwalkertravels.com/ak-sai-canyon-kyrgyzstan-overnight-guide/",
+  "摄影博主的过夜记录，写的是 2025 年 7 月的路况，附停车处和山顶坐标"
+ ],
+ "c-wl-aksay": [
+  "Ak say trail",
+  "https://www.wikiloc.com/hiking-trails/ak-say-trail-217823415",
+  "徒步者的单程轨迹和几句说明，2025 年 6 月"
+ ],
+ "c-lp-petro": [
+  "Ak-Sai Petroglyphs",
+  "https://www.lonelyplanet.com/points-of-interest/ak-sai-petroglyphs/1580633",
+  "旅行指南的景点介绍，没署名、没写日期，说不准是否和本页用的攻略同一作者"
+ ],
+ "c-wl-kyzyltuu": [
+  "Ak-Say - Kyzyl-Tuu",
+  "https://www.wikiloc.com/hiking-trails/ak-say-kyzyl-tuu-266089577",
+  "徒步者 2026 年 5 月录的轨迹，只有数字，没有文字说明，也没提岩画"
+ ],
+ "c-wl-petro": [
+  "Ak-Sai Petroglyphs (South Shore Region)",
+  "https://www.wikiloc.com/hiking-trails/ak-sai-petroglyphs-south-shore-region-25893645",
+  "轨迹是本页所用攻略的配套轨迹，不算独立；有用的是 2024 年一位照着走的人留的短评"
+ ],
+ "c-sail": [
+  "Hiking to the Ak-Suu Arboretum (& Hot Springs) from Karakol",
+  "https://sailingstonetravel.com/ak-suu-arboretum-hot-spring/",
+  "旅行博主从卡拉科尔反方向走到阿克苏的详细记录，页面 2026 年 12 月更新，没写明是哪年走的"
+ ],
+ "c-wl-arbo": [
+  "Ak-Suu Arboretum (Karakol Region)",
+  "https://www.wikiloc.com/hiking-trails/ak-suu-arboretum-karakol-region-22192597",
+  "轨迹作者就是本页所用攻略的作者，不算独立；有用的是 2018–2026 年六位照着走的人写的评论"
+ ],
+ "c-trek1": [
+  "Trekking Kyrgyzstan's Keskenkyia Loop, Day 1",
+  "https://thetrek.co/trekking-kyrgyzstans-keskenkyia-loop-day-1/",
+  "两人跟向导从村子走到这一带的牧场扎营，2019 年 7 月的日记"
+ ],
+ "c-bpa": [
+  "The Best Things to do in Karakol, Kyrgyzstan",
+  "https://www.backpackadventures.org/things-to-do-in-karakol-kyrgyzstan/",
+  "多次去过卡拉科尔的旅行博主写的攻略，有观景台一节，页面 2026 年 7 月更新"
+ ],
+ "c-local": [
+  "21 Unique Things to Do in Karakol Kyrgyzstan",
+  "https://localadventurer.com/things-to-do-in-karakol-kyrgyzstan/",
+  "两位旅行博主走后写的一小段，2017 年发表，2023 年更新"
+ ],
+ "c-nomad": [
+  "The 'Be a Nomad' Trek Mini-Guide - Alay Mountains, Kyrgyzstan",
+  "https://www.nomadasaurus.com/be-a-nomad-trek-kyrgyzstan/",
+  "没请向导、独自走三天的游记，第一天就是从奇伊尔奇克翻山到萨雷奥伊，2019 年更新"
+ ],
+ "c-cbt-kumbel": [
+  "Kumbell mountains, day trip",
+  "https://cbtkyrgyzstan.com/tour/kumbell-mountains-day-trip/",
+  "CBT 的一日徒步路线说明，没写日期，2026 年 12 月查看"
+ ],
+ "c-wl-ailbz": [
+  "Jyrgalan, Ailampa lake, Boz Uchuk lakes, Boz Uchuk",
+  "https://www.wikiloc.com/hiking-trails/jyrgalan-ailampa-lake-boz-uchuk-lakes-boz-uchuk-26666882",
+  "一个人五天徒步的轨迹和长篇说明，2018 年 7 月，前两天走到下湖再退回岔路"
+ ],
+ "c-wl-ail": [
+  "Ailampa Lakes Trek (Jyrgalan Region)",
+  "https://www.wikiloc.com/hiking-trails/ailampa-lakes-trek-jyrgalan-region-25817115",
+  "为当地步道项目录的环线轨迹，2018 年 6 月；2022 年有三个人在评论里写了实走情况"
+ ],
+ "c-trek2": [
+  "Trekking Kyrgyzstan's Keskenkyia Loop, Day 2",
+  "https://thetrek.co/trekking-kyrgyzstans-keskenkyia-loop-day-2/",
+  "两人跟向导和马夫走，2019 年 7 月，当天从谷中营地到下湖来回"
+ ],
+ "c-atc": [
+  "Trekking in Karakol: Kyzyl Suu to Jeti Oguz trek",
+  "https://againstthecompass.com/en/trekking-in-karakol/",
+  "一位旅行博主自己走完全程写的逐日攻略，2017 年发表，页面 2026 年 8 月更新过"
+ ],
+ "c-prisma": [
+  "Trekking from Kyzyl-Suu to Jeti-Oguz, crossing the Archa Tor pass",
+  "https://elprismadefer.com/en/trekking-kyzyl-suu-jeti-oguz-cruzando-archa-tor/",
+  "独自徒步者写的三天游记，2025 年 8 月发表，2026 年 3 月更新，没写明是哪年走的"
+ ],
+ "c-terskey": [
+  "Терскей — 2018, перевал Арчатор",
+  "https://medium.com/@athlon0x01/%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B5%D0%B9-2018-%D0%BF%D0%B5%D1%80%D0%B5%D0%B2%D0%B0%D0%BB-%D0%B0%D1%80%D1%87%D0%B0%D1%82%D0%BE%D1%80-754fa5da7090",
+  "五人自助队的逐日日记（俄语），2018 年 8 月走"
+ ],
+ "c-diverg": [
+  "Essential Kyrgyzstan Trekking Guide: Chon' Kyzyl Suu to Jeti Oguz",
+  "https://www.divergenttravelers.com/kyrgyzstan-trekking/",
+  "两位旅行博主请向导走的三天记录，页面日期 2020 年 5 月，没写明是哪年走的"
+ ],
+ "c-wl-archa": [
+  "Jety-Oguz Archa-Tor Kyzyl-Suu 27july2019 3nights",
+  "https://www.wikiloc.com/hiking-trails/jety-oguz-archa-tor-kyzyl-suu-27july2019-3nights-39359720",
+  "一个人反方向走的轨迹和说明，2019 年 7 月，2022 年在评论里补充过"
+ ],
+ "c-trek3": [
+  "Trekking Kyrgyzstan's Keskenkyia Loop, Day 3",
+  "https://thetrek.co/trekking-kyrgyzstans-keskenkyia-loop-day-3/",
+  "两人跟向导和马夫走五天环线的逐日日记，2019 年 7 月，这篇写翻吉尔加兰垭口和过秋普河"
+ ],
+ "c-trek4": [
+  "Trekking Kyrgyzstan's Keskenkyia Loop, Day 4",
+  "https://thetrek.co/trekking-kyrgyzstans-keskenkyia-loop-day-4/",
+  "同一套日记，写翻后两个垭口、下到秋普河湾营地"
+ ],
+ "c-trek5": [
+  "Trekking Kyrgyzstan's Keskenkyia Loop, Day 5",
+  "https://thetrek.co/trekking-kyrgyzstans-keskenkyia-loop-day-5/",
+  "同一套日记，写从秋普河湾走回村子，途中过一座真桥"
+ ],
+ "c-wl-kesk": [
+  "Keskenkiya Loop (Jyrgalan Region)",
+  "https://www.wikiloc.com/hiking-trails/keskenkiya-loop-jyrgalan-region-25839532",
+  "为当地步道项目录的轨迹，2018 年 6 月；2019 年和 2023 年各有一人写了实走评论"
+ ],
+ "c-tim": [
+  "How to Hike Yrdyk Lakes (Karakol National Park, Kyrgyzstan)",
+  "https://www.tim-tense.com/hike-yrdyk-lakes-day-trip-karakol/",
+  "旅行博主一天来回的详细记录，2022 年 8 月"
+ ],
+ "c-wl-yrdyk": [
+  "Yrdyk Lakes",
+  "https://www.wikiloc.com/hiking-trails/yrdyk-lakes-78149867",
+  "两个湖都走到的轨迹和说明，2021 年 7 月；2025 年 8 月有人在评论里补充了坐车和用时"
+ ],
+ "c-happy": [
+  "The Hidden Emerald of Karakol: A One-Day Trek to Jashyl Kol (Yrdyk Lakes)",
+  "https://happynomadskarakol.blogspot.com/2026/01/the-hidden-emerald-of-karakol-one-day.html",
+  "卡拉科尔一家蒙古包营地写给客人的路线介绍，2026 年 1 月，数字引自别人的轨迹"
+ ],
  "fcdo-区": [
   "英国外交部：Kyrgyzstan, Regional risks",
   "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/regional-risks",
