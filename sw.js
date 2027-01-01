@@ -1,6 +1,6 @@
 /* 离线缓存。文件名后面带版本号（?v=）的，内容不会变：手机里有就直接用。网页本身先拿最新的，4 秒没回应、断网或服务器出错才用存下来的。
    共用文件随版本更新；打开过的路线和全国地图块存在 kghike-routes 里 */
-const 库 = "kghike-368bef37bb", 线库 = "kghike-routes", 域 = self.registration.scope, 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=d8ed3ffe", "assets/kg.js?v=b3b785ca", "assets/page.js?v=eb15da02", "assets/layout.js?v=79f15a42", "assets/common.js?v=cf74e39b", "assets/style.css?v=a23c8774", "assets/layout.css?v=6b18ec52", "assets/home.js?v=d6bc9fec", "assets/routes.js?v=7ad3c3b8", "assets/country.js?v=15501e78", "assets/kg/base.webp?v=d23e3353"], 共用 = new Set(文件.map(f => new URL(f, 域).href));
+const 库 = "kghike-51db2c24dc", 线库 = "kghike-routes", 域 = self.registration.scope, 文件 = ["./", "prepare/", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "assets/map.js?v=d8ed3ffe", "assets/kg.js?v=b3b785ca", "assets/page.js?v=eb15da02", "assets/layout.js?v=79f15a42", "assets/common.js?v=cf74e39b", "assets/style.css?v=a23c8774", "assets/layout.css?v=6b18ec52", "assets/home.js?v=0441ca8f", "assets/routes.js?v=7ad3c3b8", "assets/country.js?v=15501e78", "assets/kg/base.webp?v=d23e3353"], 共用 = new Set(文件.map(f => new URL(f, 域).href));
 /* 装新版：没变的文件从手机里抄，只下载变了的；中途断网，下次接着装 */
 async function 装() {
   const c = await caches.open(库);
@@ -32,7 +32,7 @@ async function 旧的(键) {
 const 没存页 = () => new Response(`<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>这一页没有存到手机</title><style>body{margin:0;padding:48px 24px;background:#f6f9f8;color:#17302c;font:17px/1.8 "PingFang SC","Microsoft YaHei",sans-serif}h1{font-size:26px}a,button{display:inline-block;margin:6px 10px 0 0;padding:9px 18px;border:1px solid #17302c;background:#17302c;color:#fff;font:inherit;font-weight:600;text-decoration:none}button{background:#fff;color:#17302c}</style><h1>现在没有网，这一页也没有存到手机</h1><p>存过的路线照常能打开，在路线列表里标着“已存到手机”。</p><a href="${域}">看全部路线</a><button onclick="location.reload()">再试一次</button></html>`, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } });
 self.addEventListener("fetch", e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== "GET" || u.origin !== location.origin || !u.href.startsWith(域)) return;
+  if (e.request.method !== "GET" || u.origin !== location.origin || !u.href.startsWith(域) || u.href.startsWith(域 + "tajikistan/") || u.href.startsWith(域 + "georgia/")) return;
   const 定版 = u.searchParams.has("v"), 键 = 定版 ? u.href : u.origin + u.pathname.replace(/index\.html$/, "");
   const 取 = () => {
     const 网 = fetch(e.request).then(r => { if (r.status >= 500) throw r; if (r.ok && !r.redirected) { const 副 = r.clone(); e.waitUntil(存下(键, 副).catch(() => {})); } return r; });

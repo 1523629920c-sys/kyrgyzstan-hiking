@@ -115,7 +115,8 @@
   document.getElementById("正文").replaceChildren(
     造("header", null, 造("h1", null, "吉尔吉斯徒步"), 造("p", { class: "外名" }, 造("span", { lang: "ru" }, "Пешие маршруты Кыргызстана"), 造("span", { lang: "en" }, "Hiking routes of Kyrgyzstan")),
       造("p", { class: "短句" }, `${L.length} 条路线，每条都有可拖动的地图、走法和交通。地名附俄语和英语，方便看路牌。`), 造("p", { class: "提示" }, "地图上的数字是那一带的路线数，点一下放大，点红点看路线。"),
-      造("p", { class: "另看" }, 造("a", { href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"))),
+      造("p", { class: "另看" }, 造("a", { href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"),
+        造("span", { class: "国们" }, "别的国家：", [{"名": "塔吉克斯坦徒步", "址": "tajikistan/"}, {"名": "格鲁吉亚徒步", "址": "georgia/"}].map(q => 造("a", { href: q.址 + (本地 ? "index.html" : "") }, q.名))))),
     造("div", { class: "找行" }, 造("label", { class: "搜", for: "搜" }, 造("span", null, "找路线"), 搜框), 筛钮), 筛板,
     造("div", { class: "计行" }, 计, 选字, 清钮), 造("details", { class: "级说" }, 造("summary", null, "安全等级是什么意思"), 造("ul", null, Object.entries(安叫).map(([a, 话]) => 造("li", null, 造("b", null, a + "级"), "：" + 话 + "。" ))), 造("p", null, "等级只按公开资料和地图评，看冰川、没有桥的大河、海拔、坡度、天数和资料多少，没有实地走过。甲级也会遇到坏天气和涨水，出发前仍要问当地人。")),
     列,

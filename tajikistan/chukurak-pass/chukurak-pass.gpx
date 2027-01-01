@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="塔吉克斯坦徒步" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>丘库拉克湖和丘库拉克垭口</name><desc>轨迹来自 OpenStreetMap，未经实地走过，出发前请再核对。取水点、过河处和扎营平地也是由地图推算的。</desc><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright></metadata>
+<wpt lat="39.2731" lon="68.1367"><ele>2159</ele><name>阿尔图奇登山营 / Artuch Alplager</name><desc>альплагерь «Артуч»；起点和终点，约 2,160 米，车能开到，能吃能住。图上写 5 月 1 日到 10 月 1 日开。</desc><type>车站</type></wpt>
+<wpt lat="39.26544" lon="68.135037"><ele>2440</ele><name>过河（按大河对待）</name><desc>这条水有多大没查到（图上标为小溪，但上游至少 4 公里长），按大河对待：不要涉水，先找最近的桥。图上没有标桥，只标了涉水处，不代表人能走过去。找不到桥就不要过，请当地人带，或改走别处。河宽和水深没查到。</desc><type>过河</type></wpt>
+<wpt lat="39.2632" lon="68.134"><ele>2418</ele><name>丘库拉克湖 / Chukurak Lake</name><desc>озеро Чукурак；约 2,430 米的小湖，靠融雪补水，夏末可能干掉。湖边能扎营。</desc><type>休息</type></wpt>
+<wpt lat="39.2626992" lon="68.1344863"><ele>2427</ele><name>露营地 / camp site</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="39.262513" lon="68.134622"><ele>2427</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.2609183" lon="68.1370709"><ele>2478</ele><name>饮水点 / drinking water</name><desc>Water tube；开放街图标注的饮水点，喝前最好还是过滤。</desc><type>水源</type></wpt>
+<wpt lat="39.2621" lon="68.1381"><ele>2471</ele><name>里什金湖 / Rishkin Lake</name><desc>озеро Ришкин；上坡路边的季节性小湖，水少时岸上留一圈白色的盐。</desc><type>休息</type></wpt>
+<wpt lat="39.261535" lon="68.140903"><ele>2514</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 2 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.2634304" lon="68.1446461"><ele>2652</ele><name>山泉 / spring</name><desc>родник；开放街图标注的泉眼，喝前要过滤。</desc><type>水源</type></wpt>
+<wpt lat="39.264207" lon="68.148254"><ele>2779</ele><name>过河</name><desc>小溪，图上标为涉水处，没有桥。上午水小，午后融雪水大。水大、水急就不要过。附近约 3 处过这条河。</desc><type>过河</type></wpt>
+<wpt lat="39.2646233" lon="68.154297"><ele>2978</ele><name>露营地 / flat area, a bit windy but has some protection from trees and rocks</name><desc>место для палатки；开放街图标注的露营地或蒙古包营地。</desc><type>营地</type></wpt>
+<wpt lat="39.263629" lon="68.154311"><ele>2947</ele><name>季节性溪水</name><desc>图上标为季节性的水，夏末可能是干的，不能只指望这里。位置由地图推算，没有实地看过；要过滤或烧开。</desc><type>取水</type></wpt>
+<wpt lat="39.2643" lon="68.1603"><ele>3172</ele><name>丘库拉克垭口 / Chukurak Pass</name><desc>перевал Чукурак；约 3,180 米，折返点。东南脚下就是库利卡隆湖，南面是一排石壁。</desc><type>垭口</type></wpt>
+<trk><name>丘库拉克湖和丘库拉克垭口 / Chukurak Lake and Pass</name><trkseg>
+<trkpt lat="39.272966" lon="68.136782"><ele>2161</ele></trkpt>
+<trkpt lat="39.273225" lon="68.136839"><ele>2158</ele></trkpt>
+<trkpt lat="39.273357" lon="68.136890"><ele>2158</ele></trkpt>
+<trkpt lat="39.273343" lon="68.137014"><ele>2158</ele></trkpt>
+<trkpt lat="39.273191" lon="68.137011"><ele>2162</ele></trkpt>
+<trkpt lat="39.272760" lon="68.136967"><ele>2173</ele></trkpt>
+<trkpt lat="39.272418" lon="68.136953"><ele>2178</ele></trkpt>
+<trkpt lat="39.272076" lon="68.136939"><ele>2184</ele></trkpt>
+<trkpt lat="39.271943" lon="68.136990"><ele>2192</ele></trkpt>
+<trkpt lat="39.271833" lon="68.137022"><ele>2196</ele></trkpt>
+<trkpt lat="39.271731" lon="68.137006"><ele>2197</ele></trkpt>
+<trkpt lat="39.271693" lon="68.136933"><ele>2195</ele></trkpt>
+<trkpt lat="39.271613" lon="68.136728"><ele>2195</ele></trkpt>
+<trkpt lat="39.271163" lon="68.136614"><ele>2216</ele></trkpt>
+<trkpt lat="39.270843" lon="68.136182"><ele>2230</ele></trkpt>
+<trkpt lat="39.270729" lon="68.135823"><ele>2235</ele></trkpt>
+<trkpt lat="39.270538" lon="68.135714"><ele>2245</ele></trkpt>
+<trkpt lat="39.270607" lon="68.135524"><ele>2244</ele></trkpt>
+<trkpt lat="39.270496" lon="68.135394"><ele>2252</ele></trkpt>
+<trkpt lat="39.270205" lon="68.135453"><ele>2274</ele></trkpt>
+<trkpt lat="39.269914" lon="68.135512"><ele>2289</ele></trkpt>
+<trkpt lat="39.269524" lon="68.135415"><ele>2296</ele></trkpt>
+<trkpt lat="39.269257" lon="68.135542"><ele>2296</ele></trkpt>
+<trkpt lat="39.268990" lon="68.135668"><ele>2298</ele></trkpt>
+<trkpt lat="39.268602" lon="68.135619"><ele>2306</ele></trkpt>
+<trkpt lat="39.268574" lon="68.135587"><ele>2308</ele></trkpt>
+<trkpt lat="39.268353" lon="68.135337"><ele>2316</ele></trkpt>
+<trkpt lat="39.268133" lon="68.135087"><ele>2327</ele></trkpt>
+<trkpt lat="39.268198" lon="68.135003"><ele>2330</ele></trkpt>
+<trkpt lat="39.268128" lon="68.134863"><ele>2337</ele></trkpt>
+<trkpt lat="39.267966" lon="68.134538"><ele>2352</ele></trkpt>
+<trkpt lat="39.267804" lon="68.134214"><ele>2361</ele></trkpt>
+<trkpt lat="39.267508" lon="68.134098"><ele>2375</ele></trkpt>
+<trkpt lat="39.267211" lon="68.133983"><ele>2400</ele></trkpt>
+<trkpt lat="39.266953" lon="68.134235"><ele>2384</ele></trkpt>
+<trkpt lat="39.266849" lon="68.134562"><ele>2376</ele></trkpt>
+<trkpt lat="39.266744" lon="68.134890"><ele>2377</ele></trkpt>
+<trkpt lat="39.266365" lon="68.134962"><ele>2394</ele></trkpt>
+<trkpt lat="39.265987" lon="68.135034"><ele>2418</ele></trkpt>
+<trkpt lat="39.265925" lon="68.134944"><ele>2423</ele></trkpt>
+<trkpt lat="39.265440" lon="68.135037"><ele>2440</ele></trkpt>
+<trkpt lat="39.265084" lon="68.135106"><ele>2432</ele></trkpt>
+<trkpt lat="39.264913" lon="68.135102"><ele>2427</ele></trkpt>
+<trkpt lat="39.264435" lon="68.135260"><ele>2425</ele></trkpt>
+<trkpt lat="39.263957" lon="68.135419"><ele>2423</ele></trkpt>
+<trkpt lat="39.263539" lon="68.135153"><ele>2435</ele></trkpt>
+<trkpt lat="39.263205" lon="68.135069"><ele>2434</ele></trkpt>
+<trkpt lat="39.262870" lon="68.134986"><ele>2431</ele></trkpt>
+<trkpt lat="39.262513" lon="68.134623"><ele>2427</ele></trkpt>
+<trkpt lat="39.262465" lon="68.134522"><ele>2428</ele></trkpt>
+<trkpt lat="39.262436" lon="68.134306"><ele>2427</ele></trkpt>
+<trkpt lat="39.262465" lon="68.134522"><ele>2428</ele></trkpt>
+<trkpt lat="39.262185" lon="68.134468"><ele>2435</ele></trkpt>
+<trkpt lat="39.261904" lon="68.134414"><ele>2446</ele></trkpt>
+<trkpt lat="39.261786" lon="68.134849"><ele>2445</ele></trkpt>
+<trkpt lat="39.261604" lon="68.135257"><ele>2440</ele></trkpt>
+<trkpt lat="39.261330" lon="68.135540"><ele>2445</ele></trkpt>
+<trkpt lat="39.261055" lon="68.135823"><ele>2455</ele></trkpt>
+<trkpt lat="39.261183" lon="68.136270"><ele>2462</ele></trkpt>
+<trkpt lat="39.261311" lon="68.136717"><ele>2466</ele></trkpt>
+<trkpt lat="39.261440" lon="68.137164"><ele>2468</ele></trkpt>
+<trkpt lat="39.261480" lon="68.137553"><ele>2475</ele></trkpt>
+<trkpt lat="39.261521" lon="68.137942"><ele>2473</ele></trkpt>
+<trkpt lat="39.261454" lon="68.138323"><ele>2474</ele></trkpt>
+<trkpt lat="39.261483" lon="68.138704"><ele>2482</ele></trkpt>
+<trkpt lat="39.261417" lon="68.139200"><ele>2497</ele></trkpt>
+<trkpt lat="39.261504" lon="68.139699"><ele>2498</ele></trkpt>
+<trkpt lat="39.261591" lon="68.140198"><ele>2508</ele></trkpt>
+<trkpt lat="39.261563" lon="68.140550"><ele>2504</ele></trkpt>
+<trkpt lat="39.261535" lon="68.140903"><ele>2514</ele></trkpt>
+<trkpt lat="39.261573" lon="68.141419"><ele>2532</ele></trkpt>
+<trkpt lat="39.261673" lon="68.141674"><ele>2541</ele></trkpt>
+<trkpt lat="39.262079" lon="68.141945"><ele>2556</ele></trkpt>
+<trkpt lat="39.262485" lon="68.142216"><ele>2584</ele></trkpt>
+<trkpt lat="39.262859" lon="68.142555"><ele>2586</ele></trkpt>
+<trkpt lat="39.263244" lon="68.142850"><ele>2599</ele></trkpt>
+<trkpt lat="39.263402" lon="68.143078"><ele>2607</ele></trkpt>
+<trkpt lat="39.263512" lon="68.143572"><ele>2618</ele></trkpt>
+<trkpt lat="39.263539" lon="68.144197"><ele>2639</ele></trkpt>
+<trkpt lat="39.263379" lon="68.144733"><ele>2652</ele></trkpt>
+<trkpt lat="39.263288" lon="68.144926"><ele>2650</ele></trkpt>
+<trkpt lat="39.263419" lon="68.144969"><ele>2655</ele></trkpt>
+<trkpt lat="39.263469" lon="68.145350"><ele>2676</ele></trkpt>
+<trkpt lat="39.263358" lon="68.145316"><ele>2668</ele></trkpt>
+<trkpt lat="39.263207" lon="68.145262"><ele>2657</ele></trkpt>
+<trkpt lat="39.263402" lon="68.145696"><ele>2699</ele></trkpt>
+<trkpt lat="39.263390" lon="68.145846"><ele>2708</ele></trkpt>
+<trkpt lat="39.263232" lon="68.145871"><ele>2727</ele></trkpt>
+<trkpt lat="39.263375" lon="68.146432"><ele>2723</ele></trkpt>
+<trkpt lat="39.263517" lon="68.146993"><ele>2748</ele></trkpt>
+<trkpt lat="39.263704" lon="68.147302"><ele>2753</ele></trkpt>
+<trkpt lat="39.263997" lon="68.147587"><ele>2762</ele></trkpt>
+<trkpt lat="39.264102" lon="68.147921"><ele>2771</ele></trkpt>
+<trkpt lat="39.264207" lon="68.148254"><ele>2779</ele></trkpt>
+<trkpt lat="39.264251" lon="68.148318"><ele>2782</ele></trkpt>
+<trkpt lat="39.264226" lon="68.148471"><ele>2783</ele></trkpt>
+<trkpt lat="39.264102" lon="68.148738"><ele>2786</ele></trkpt>
+<trkpt lat="39.263849" lon="68.149253"><ele>2795</ele></trkpt>
+<trkpt lat="39.263687" lon="68.149674"><ele>2807</ele></trkpt>
+<trkpt lat="39.263512" lon="68.149927"><ele>2814</ele></trkpt>
+<trkpt lat="39.263246" lon="68.150476"><ele>2806</ele></trkpt>
+<trkpt lat="39.263161" lon="68.150664"><ele>2804</ele></trkpt>
+<trkpt lat="39.263315" lon="68.150835"><ele>2812</ele></trkpt>
+<trkpt lat="39.263161" lon="68.151342"><ele>2830</ele></trkpt>
+<trkpt lat="39.263300" lon="68.151678"><ele>2843</ele></trkpt>
+<trkpt lat="39.263342" lon="68.151820"><ele>2852</ele></trkpt>
+<trkpt lat="39.263213" lon="68.151860"><ele>2862</ele></trkpt>
+<trkpt lat="39.263373" lon="68.152112"><ele>2875</ele></trkpt>
+<trkpt lat="39.263244" lon="68.152152"><ele>2879</ele></trkpt>
+<trkpt lat="39.263275" lon="68.152254"><ele>2885</ele></trkpt>
+<trkpt lat="39.263171" lon="68.152252"><ele>2885</ele></trkpt>
+<trkpt lat="39.263032" lon="68.152203"><ele>2880</ele></trkpt>
+<trkpt lat="39.262922" lon="68.152461"><ele>2900</ele></trkpt>
+<trkpt lat="39.263051" lon="68.152528"><ele>2904</ele></trkpt>
+<trkpt lat="39.262999" lon="68.152616"><ele>2907</ele></trkpt>
+<trkpt lat="39.263078" lon="68.152772"><ele>2906</ele></trkpt>
+<trkpt lat="39.262989" lon="68.152936"><ele>2904</ele></trkpt>
+<trkpt lat="39.263128" lon="68.153552"><ele>2917</ele></trkpt>
+<trkpt lat="39.263343" lon="68.153959"><ele>2937</ele></trkpt>
+<trkpt lat="39.263559" lon="68.154367"><ele>2946</ele></trkpt>
+<trkpt lat="39.263795" lon="68.154676"><ele>2955</ele></trkpt>
+<trkpt lat="39.263954" lon="68.154585"><ele>2957</ele></trkpt>
+<trkpt lat="39.264173" lon="68.154550"><ele>2961</ele></trkpt>
+<trkpt lat="39.264424" lon="68.155108"><ele>2986</ele></trkpt>
+<trkpt lat="39.264496" lon="68.155439"><ele>2998</ele></trkpt>
+<trkpt lat="39.264561" lon="68.155748"><ele>3008</ele></trkpt>
+<trkpt lat="39.264687" lon="68.156182"><ele>3019</ele></trkpt>
+<trkpt lat="39.264721" lon="68.156590"><ele>3027</ele></trkpt>
+<trkpt lat="39.264755" lon="68.156998"><ele>3041</ele></trkpt>
+<trkpt lat="39.265003" lon="68.157514"><ele>3068</ele></trkpt>
+<trkpt lat="39.265252" lon="68.158030"><ele>3099</ele></trkpt>
+<trkpt lat="39.265215" lon="68.158392"><ele>3117</ele></trkpt>
+<trkpt lat="39.265179" lon="68.158753"><ele>3137</ele></trkpt>
+<trkpt lat="39.264791" lon="68.159185"><ele>3154</ele></trkpt>
+<trkpt lat="39.265092" lon="68.159354"><ele>3158</ele></trkpt>
+<trkpt lat="39.264699" lon="68.159679"><ele>3164</ele></trkpt>
+<trkpt lat="39.264307" lon="68.160004"><ele>3169</ele></trkpt>
+<trkpt lat="39.264355" lon="68.160053"><ele>3168</ele></trkpt>
+<trkpt lat="39.264307" lon="68.160105"><ele>3170</ele></trkpt>
+<trkpt lat="39.264378" lon="68.160194"><ele>3169</ele></trkpt>
+<trkpt lat="39.264287" lon="68.160306"><ele>3172</ele></trkpt>
+</trkseg></trk></gpx>

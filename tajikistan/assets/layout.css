@@ -1,0 +1,82 @@
+/* 手机新排版：规则都以 .新版 开头，电脑宽屏不受影响。阅读模式（只看攻略）在最后一段，手机电脑都用。颜色、字体沿用样式.css */
+.新版,.新版 body{height:100%;overflow:hidden;overscroll-behavior:none}
+.新版 .版面{position:fixed;inset:0;height:100vh;height:100dvh;display:grid;background:var(--纸)}
+.新版 .版面[data-向=上下]{grid-template:"头" auto "险" auto "图" calc(var(--比)*100vh) "条" 24px "签" auto "文" minmax(0,1fr) / minmax(0,1fr)}
+.新版 .版面[data-向=宽]{grid-template:"图 条 头" auto "图 条 险" auto "图 条 签" auto "图 条 文" minmax(0,1fr) / calc(var(--比)*100vw) 20px minmax(0,1fr)}
+@supports (height:100dvh){ .新版 .版面[data-向=上下]{grid-template-rows:auto auto calc(var(--比)*100dvh) 24px auto minmax(0,1fr)} }
+.新版 [hidden],.新版 .收{display:none!important}
+
+/* 名字和要点 */
+.手头{grid-area:头;display:flex;align-items:center;min-width:0;padding:6px 14px 6px 0;background:var(--纸)}
+.手头 .退{flex:none;display:grid;place-items:center;width:44px;height:44px;color:var(--墨);font:400 32px/1 var(--黑);text-decoration:none;padding-bottom:5px}
+.手头>div{min-width:0}
+.新版 .手头 h1{margin:0;font-size:22px;line-height:1.3;letter-spacing:0} .新版 .手头 h1.匀{word-break:normal}
+.要点{display:flex;flex-wrap:wrap;gap:0 12px;margin:1px 0 0;font-size:15px;line-height:1.5} .要点 b{color:var(--红)} .要点 b{white-space:nowrap}
+.险条{grid-area:险;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;min-height:44px;padding:7px 14px;border:0;background:#a01622;color:#fff;text-align:left;font-size:15px;line-height:1.45;cursor:pointer}
+.险条 span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden} .险条 i{font:400 24px/1 var(--黑)} .险条 b{white-space:nowrap}
+
+/* 分栏按钮：右边露出半个，看得出能横滑 */
+.页签{grid-area:签;touch-action:pan-x;display:flex;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;background:var(--纸);border-bottom:1px solid var(--墨);position:relative} .页签::-webkit-scrollbar,.天钮::-webkit-scrollbar{display:none}
+.页签 button{flex:none;min-width:58px;min-height:46px;padding:0 13px;border:0;border-bottom:4px solid transparent;border-top:4px solid transparent;background:none;font-size:16px;color:var(--淡墨);cursor:pointer}
+.页签 button[aria-selected=true]{color:var(--墨);font-weight:700;border-bottom-color:var(--红)}
+
+/* 拖动条：看着窄，能按到的范围往地图那边多出一截 */
+.拖条{grid-area:条;position:relative;z-index:5;display:grid;place-items:center;background:var(--纸);touch-action:none;cursor:row-resize;user-select:none;-webkit-user-select:none}
+.拖条::before{content:"";position:absolute;inset:-20px 0 0} .拖条 i{width:52px;height:5px;border-radius:3px;background:var(--淡墨)}
+.拖条.在拖{background:var(--湖浅)} .拖条.在拖 i{background:var(--湖)}
+.版面[data-向=上下] .拖条{border-top:1px solid var(--墨);border-bottom:1px solid var(--线)}
+.版面:not([data-向=上下]) .拖条{cursor:col-resize;border-left:1px solid var(--墨);border-right:1px solid var(--线)} .版面:not([data-向=上下]) .拖条 i{width:5px;height:52px}
+.版面[data-向=宽] .拖条::before{inset:0 -4px 0 -20px}
+
+/* 地图 */
+.新版 .图栏{grid-area:图;position:relative;overflow:hidden;height:auto;display:grid;grid-template-rows:minmax(0,1fr);border:0}
+.新版 .带剖 .图栏{grid-template-rows:minmax(0,1fr) 158px}
+.新版 .图盒{height:auto;min-height:0}
+.新版 .图例{left:8px;top:8px;min-height:44px;font-size:13px} .新版 .图钮.上{top:8px;right:8px} .新版 .图钮.下{top:60px;bottom:auto;right:8px} .新版 .图钮 .字{font-size:15px}
+.新版 .图钮.上{grid-auto-flow:column} .新版 .图钮.下{grid-auto-flow:row} .新版 .图钮.上 button{border-bottom:0;border-right:1px solid var(--线)} .新版 .图钮.下 button{border-right:0;border-bottom:1px solid var(--线)} .新版 .图钮.上 button:last-child{border-right:0} .新版 .图钮.下 button:last-child{border-bottom:0}
+.新版 .图署{left:4px;bottom:3px;max-width:calc(100% - 8px)}
+.新版 .地卡{left:8px;right:8px;top:auto;bottom:8px;z-index:4;max-width:none;max-height:calc(50% - 14px);overflow:auto;overscroll-behavior:contain;padding:10px 46px 10px 13px;font-size:15px;line-height:1.55} .新版 .地卡 button{width:44px;height:44px;right:0;top:0}
+.新版 .图说{left:8px;right:60px;bottom:28px;font-size:15px}
+.新版 .层框{position:fixed;z-index:70;left:auto;right:8px;bottom:8px;width:min(320px,calc(100vw - 16px));max-height:calc(100dvh - 16px);box-shadow:0 2px 14px rgba(23,48,44,.4)} .新版 .层框 button{min-height:44px;font-size:15px} .新版 .层框 small,.新版 .层框 p{font-size:15px}
+.新版 .矮图 .图钮.下{display:none}
+.新版 .满屏 .地卡{position:absolute;left:8px;right:8px;bottom:8px} .新版 .满屏 .图钮.下{display:grid} .新版 .满屏 :is(.图钮,.图例){margin:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+
+/* 攻略 */
+.新版 .文栏{grid-area:文;padding:0;border:0;overflow:hidden;position:relative}
+.新版 .站头,.新版+.回图,.新版 .回图{display:none!important}
+.页{height:100%;overflow-y:auto;overscroll-behavior:contain;--侧:20px;padding:14px var(--侧) 40px;-webkit-overflow-scrolling:touch} .页:focus{outline:none}
+.新版 .页 h2{margin:0 0 12px;font-size:24px} .新版 .页 section+section h2{margin-top:44px}
+.新版 .页 .警告{margin-bottom:22px} .新版 .页>.先看{margin-top:26px} .新版 .短句{font-size:18px;line-height:1.65}
+.新版 :is(#页-行程,#页-交通,#页-住用,#页-来源){padding-top:0} .新版 :is(#页-交通,#页-住用,#页-来源) h2{margin-top:0;padding-top:16px} .新版 .天钮+section>h3:first-of-type{margin-top:20px} .新版 #页-行程 .剖面{margin:10px calc(-1*var(--侧)) 14px;height:150px;border:solid var(--线);border-width:1px 0} .新版 #页-行程 h2{padding-top:16px}
+.天钮{display:flex;gap:8px;position:sticky;top:0;z-index:3;margin:0 calc(-1*var(--侧));padding:7px var(--侧);overflow-x:auto;scrollbar-width:none;background:var(--纸);border-bottom:1px solid var(--线)}
+.天钮 button{flex:none;min-height:44px;padding:0 15px;border:1px solid var(--墨);background:var(--纸);font-size:16px;font-weight:600;cursor:pointer} .天钮 button[aria-pressed=true]{background:var(--红);border-color:var(--红);color:#fff}
+.新版 .天{border-top:0;padding-top:4px} .新版 .天::before{display:none} .新版 .天头{gap:2px 12px}
+.总览{border-bottom:1px solid var(--线);margin-bottom:20px} .览{display:grid;grid-template-columns:4em minmax(0,1fr);gap:0 8px;width:100%;padding:11px 0;border:0;border-top:1px solid var(--线);background:none;text-align:left;line-height:1.55;cursor:pointer} .览 b{color:var(--红)} .览 span{font-weight:600} .览 small{grid-column:2;font-size:15px;color:var(--淡墨)} .览:hover{background:var(--湖浅)}
+html:not(.新版) .换天{display:none} .换天{display:flex;gap:10px;margin-top:24px} .换天 button{flex:1;min-height:48px;border:1px solid var(--墨);background:var(--纸);font-weight:600;cursor:pointer} .换天 button:last-child{background:var(--墨);color:#fff} .换天 button:only-child{background:var(--纸);color:var(--墨)}
+
+/* 小字最小 15，能点的地方最矮 44 */
+.新版 :is(.外,.提示,.尾,.下载 span,.数格 dt,.数格 dd,.途中 small,.途中 .自 button,.路书 .细,.路书 .到 span,.路注,.给司机 small,.车程 h4 small,.大段>span,ol.来源,table,.日况,.离线,.还有,.路书,.直段 button,.车程 .钮,.剖读){font-size:15px}
+.新版 .数格 .宽 b{white-space:normal} .新版 .注{font-size:15px;vertical-align:baseline;line-height:inherit} .新版 .注 a{padding:6px 3px} .新版 .荐{font-size:15px;line-height:24px} .新版 .剖面 text{font-size:15px}
+.新版 .文栏 :is(summary,.钮,.直段 button,.途中 button,.路书 button,.给司机 button){min-height:44px} .新版 .文栏 .钮{padding-top:8px;padding-bottom:8px} .新版 .文栏 .链{padding:9px 0;margin:-9px 0} .新版 .文栏 a[href^="tel:"]{display:inline-block;padding:9px 0;margin:-9px 0} .新版 .季 summary{padding:8px 0}
+.新版 ol.来源 li{margin:14px 0} .新版 ol.来源 a{padding:10px 0} .新版 ol.来源 li:target{background:none} .新版 ol.来源 li.指到{background:var(--湖浅)}
+.回读{position:absolute;right:12px;bottom:12px;z-index:4;min-height:44px;padding:0 16px;border:0;background:var(--墨);color:#fff;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 2px 10px rgba(23,48,44,.35)}
+.附近:not([hidden])+.等附近{display:none}
+
+/* 右边窄的时候：表格一格一行，名目和内容上下排 */
+.中 .四栏 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.中 .四栏 tr{display:grid;grid-template-columns:auto 1fr;gap:0 16px;padding:12px 0;border-bottom:1px solid var(--线)} .中 .四栏 :is(th,td){padding:0;border:0} .中 .四栏 th,.中 .四栏 td:last-child{grid-column:1/-1} .中 .四栏 th{font-size:17px} .中 .四栏 td:nth-child(3){font-weight:600}
+.中 .给司机 button{display:block;padding:10px 14px} .中 .给司机 i{display:block;margin-top:2px;text-align:left} .中 .清单{columns:1}
+/* 横屏很矮：名字和要点放一行 */
+@media (max-height:500px){ .新版 [data-向=宽] .手头{padding:4px 12px 4px 0} .新版 [data-向=宽] .手头>div:not(.读组){display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px} .新版 [data-向=宽] .手头 h1{font-size:19px} .新版 [data-向=宽] .页签 button{min-height:44px} .新版 [data-向=宽] .险条{padding:4px 14px} }
+/* ---------- 看法：只看攻略 / 各占一半 / 全屏地图 ---------- */
+.读组{display:flex;flex:none;border:1px solid var(--墨);background:var(--纸)}
+.读钮{min-height:36px;padding:0 13px;border:0;background:none;font-size:14px;line-height:1.25;font-weight:600;white-space:nowrap;cursor:pointer} .读钮+.读钮{border-left:1px solid var(--墨)} .读钮 span{display:inline-block} .读钮[aria-pressed=true]{background:var(--墨);color:#fff} .读钮[aria-pressed=false]:hover{background:var(--湖浅)}
+.站头 .回,.站头 b{order:-2} .站头 .读组{order:-1} .站头::before{content:"";flex-basis:100%;height:0} /* 电脑上：第一行回列表和看法，第二行目录 */
+.新版 .手头{padding-right:10px;gap:0 8px} .新版 .手头>div:nth-of-type(1){flex:1} .新版 .读钮{min-width:45px;min-height:46px;padding:0 6px;font-size:15px} .新版 .读钮 span{display:block}
+.新版 .长点{flex-wrap:wrap} .新版 .手头.长点>div:nth-of-type(1){display:contents} .长点 .名位{flex:1;min-width:0} .长点 .要点{order:9;flex:0 0 100%;box-sizing:border-box;padding:2px 4px 0 14px}
+.只看 .版面{grid-template-columns:minmax(0,1fr)} .只看 :is(.图栏:not(.露满),.拖条,.回图){display:none!important} .只看 .图栏.露满{display:contents}
+/* 攻略用满宽度，字行最宽约 42 个字，两边留白 */
+.只看 .文栏{--侧:max(24px,calc(50vw - 360px));padding-left:var(--侧);padding-right:var(--侧);border-left:0} .只看 :is(.站头,.天){margin-left:calc(-1*var(--侧));margin-right:calc(-1*var(--侧));padding-left:var(--侧);padding-right:var(--侧)}
+.只看 .文栏 :is(p,li,dd){max-width:46em} .只看 .文栏 .剖面{height:186px;margin:0 0 20px;border:solid var(--线);border-width:1px 0} .只看 .去图{display:inline-block}
+.新版.只看 .版面[data-向]{grid-template:"头" auto "险" auto "签" auto "文" minmax(0,1fr) / minmax(0,1fr)} .新版.只看 .文栏{padding:0} .新版.只看 .页{--侧:max(20px,calc(50vw - 360px))}
+@media print{ .读组{display:none!important} .新版,.新版 body,.新版 .文栏,.页{height:auto;overflow:visible} .新版 .版面{position:static;display:block;height:auto} .新版 .页[hidden],.新版 .页 [hidden],.新版 .页 .收{display:revert!important} .拖条,.页签,.天钮,.换天,.险条,.回读,.等附近,.手头 .退{display:none!important} .新版 .图盒{height:var(--印高,120mm)} }
