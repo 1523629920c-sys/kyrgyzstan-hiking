@@ -36,7 +36,11 @@
   const 条目 = 行 => 造("dl", null, 行.map(([a, b, c]) => 造("div", null, 造("dt", null, a), 造("dd", null, b, 源(c)))));
   const 宽屏 = matchMedia("(min-width:960px)");
   const 顺 = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-  const 露图 = () => window.排版 && window.排版.开着 ? window.排版.露图() : $("地图").scrollIntoView({ behavior: 顺 });      /* 手机新排版里地图一直在屏幕上，不用滚回去 */
+  /* 阅读模式：上次选了“只看攻略”，一开始就不显示地图。切换的按钮和做法在 排版.js */
+  const 只看 = (() => { try { return localStorage.getItem("阅读模式") === "只看"; } catch { return false; } })();
+  document.documentElement.classList.toggle("只看", 只看);
+  /* 要在地图上看东西：只看攻略时先换回地图加攻略。手机新排版里地图一直在屏幕上，不用滚回去；电脑上也一直在旁边 */
+  const 露图 = () => { const 版 = window.排版; if (版 && 版.只看) 版.切读(false, true); if (宽屏.matches) return; 版 && 版.开着 ? 版.露图() : $("地图").scrollIntoView({ behavior: 顺 }); };
   const 公里处 = v => typeof v === "string" ? D.地点.find(p => p.名 === v).公里 : v === null ? D.全长 : v;
 
   /* ---------- 从奥什来回：把公共干线和这条路线自己的步骤拼起来。没有数据的路线，奥 是空的 ---------- */
@@ -53,9 +57,12 @@
   const [车去, 车回] = 稳("奥什来回", () => 奥 ? [奥.去.map(q => 展步(q, "去")), 奥.回.map(q => 展步(q, "回"))] : [[], []], [[], []]), 车程 = 车去.concat(车回);
 
   /* ---------- 地图 ---------- */
+  const 引入 = u => new Promise((好, 坏) => { const e = document.createElement("script"); e.src = u; e.onload = 好; e.onerror = () => { e.remove(); 坏(new Error(u)); }; document.head.append(e); });
   const 盒 = $("图盒");
   const 地卡 = 造("div", { class: "地卡", hidden: true, role: "status" });
   const 图 = 稳("地图", () => new window.徒步地图(盒, D, window.路线目录 + D.底图, {
+    图形址: window.网站版 && window.网站版.图形, 取图形: window.网站版 && window.网站版.图形 ? () => 引入(window.网站版.图形).then(() => { if (!window.地图图形) throw new Error("geo.js 不完整"); return window.地图图形; }) : null,
+    歇: true, 当底好: () => 等闲(() => 接全国().catch(() => {})),
     当移动: k => 剖.指(k, false),
     /* 点在推算的路段上：说明这里没有路 */
     当点推: k => {
@@ -76,7 +83,7 @@
   盒.append(地卡); 图.装钮(() => { 看天(-1); 图.选中(null); 图.看全程(); }, async () => { 图.选中(null); if (!图.国) 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); 图.看全国(); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); } }, 奥 ? () => 看车(null) : null);
   /* 在地图上看奥什来回的车路：s 是一步，null 是全程 */
   async function 看车(s) {
-    if (!宽屏.matches) 露图(); 图.选中(null); if (现天 >= 0) 看天(-1);
+    露图(); 图.选中(null); if (现天 >= 0) 看天(-1);
     if (图.关层.has("行车")) [...盒.querySelectorAll(".层框 button")].find(b => b.querySelector(".样行车")).click();      /* 图层里关掉了，先打开 */
     if (!图.国) { 图.说("正在打开全国地图…", 0); try { await 接全国(); 图.说(""); } catch { 图.说("全国地图没下载成功，检查网络后再点一次。"); return; } }
     图.看车(s ? [s.段] : null); 地卡.hidden = false;
@@ -87,16 +94,17 @@
   }
 
   /* 全国底图和其他路线：页面先显示完，再悄悄下载；点“全国”时马上下载 */
-  const 引入 = u => new Promise((好, 坏) => { const e = document.createElement("script"); e.src = u; e.onload = 好; e.onerror = () => { e.remove(); 坏(new Error(u)); }; document.head.append(e); });
   const 本号 = D.编号, 站 = window.网站版, 址 = r => "../" + r.号 + (location.protocol === "file:" ? "/index.html" : "/");
-  let 全国事 = null;
-  function 接全国() {
-    return 全国事 ||= Promise.all(站.全国.map(引入)).then(() => {
-      稳("附近的路线", 写附近);
-      图.接国(new window.全国层(图, window.总图数据, window.全部路线, { 根: "../assets/kg/", 址, 本号, 当选: 员 => { if (图.开 !== null) 图.选中(null); if (员 && 员.length === 1) 图.国.亮 = 员[0]; window.全国层.填卡(地卡, 员, 址, () => 图.选中(null)); } }));
-    }).catch(e => { 全国事 = null; throw e; });
-  }
-  const 去地点 = p => { if (现天 >= 0 && !图.当天.has(D.地点.indexOf(p))) 看天(-1); if (!宽屏.matches) 露图(); 图.选中(D.地点.indexOf(p), true); };
+  let 全国事 = null, 动过手 = false; for (const t of ["wheel", "touchstart", "mousedown", "keydown"]) addEventListener(t, () => { 动过手 = true; }, { once: true, passive: true });
+  const 等闲 = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 4000 }) : f => setTimeout(f, 1200);
+  /* “附近的路线”也要用这份数据，所以只看攻略时照样下载，但不往地图上装，等地图醒了再装 */
+  const 接全国 = () => (全国事 ||= Promise.all(站.全国.map(引入)).then(() => {
+    稳("附近的路线", 写附近);
+    if (!动过手 && 宽屏.matches && location.hash.length > 1) { let e = null; try { e = $(decodeURIComponent(location.hash.slice(1))); } catch { } if (e) e.scrollIntoView({ behavior: "instant" }); }      /* 上面插进了附近的路线，把链接要看的那一段顶到了屏幕外，重新对准 */
+  }).catch(e => { 全国事 = null; throw e; })).then(() => {
+    if (!图.国 && !图.歇着) 图.接国(new window.全国层(图, window.总图数据, window.全部路线, { 根: "../assets/kg/", 址, 本号, 当选: 员 => { if (图.开 !== null) 图.选中(null); if (员 && 员.length === 1) 图.国.亮 = 员[0]; window.全国层.填卡(地卡, 员, 址, () => 图.选中(null)); } }));
+  });
+  const 去地点 = p => { if (现天 >= 0 && !图.当天.has(D.地点.indexOf(p))) 看天(-1); 露图(); 图.选中(D.地点.indexOf(p), true); };
 
   /* ---------- 海拔剖面 ---------- */
   const 剖 = 稳("海拔剖面", () => {
@@ -165,7 +173,7 @@
     }
     return { 建, 指, 亮天(i) { 天 = i; 亮 && 亮.更(i); }, 框 };
   }, { 建() {}, 指() {}, 亮天() {}, 框: $("剖面") });
-  稳("海拔剖面", () => { 剖.建(); new ResizeObserver(剖.建).observe(剖.框); });
+  稳("海拔剖面", () => { new ResizeObserver(剖.建).observe(剖.框); });      /* 观察一开始就会来一次，这里不先建，免得还没排好版就量一遍，再建第二遍 */
 
   /* ---------- 看某一天 ---------- */
   let 现天 = -1; const 天块 = [];
@@ -174,7 +182,7 @@
 
   /* ---------- 每天的数字 ---------- */
   const 推段 = D.推 || [], 段字 = ([a, b]) => `第 ${(+a).toFixed(1)}–${(+b).toFixed(1)} 公里`;
-  const 到图 = () => { if (!宽屏.matches) 露图(); };
+  const 到图 = () => { 露图(); };
   const 看段 = (a, b) => { 看天(-1); 图.选中(null); 图.看(a, b); 到图(); };
   const 路面名 = { 小: "小路", 土: "土路", 乡: "乡村公路", 公: "公路", 推: "图上没有小路，按地形推算" };
   const 半时 = h => h < .91 ? `${Math.max(10, Math.round(h * 6) * 10)} 分钟` : `${Math.round(h * 2) / 2} 小时`, 分字 = m => m < 60 ? `${m} 分钟` : `${Math.floor(m / 60)} 小时${m % 60 ? ` ${m % 60} 分` : ""}`;
@@ -308,6 +316,7 @@
       路面 ? 造("p", { class: "提示" }, 路面 + "。") : null,
       造("button", { class: "钮", type: "button", 点: () => 看车(s) }, "在地图上看这一段"));
   }
+  const 新字 = (名, q) => q && q.最新 ? `${名}资料最新到 ${q.最新} 年，${q.核对.replace("-0", "-").replace("-", " 年 ")} 月核对过。` : "";      /* 资料时效 */
   const 车列 = 步 => 造("ol", { class: "车程" }, 步.map(步卡));
   function 奥什块() {
     if (!奥) return null;
@@ -342,6 +351,7 @@
     警示.length || 要导 ? 造("div", { class: "警告 警示头", role: "note" }, 造("h3", null, 要导 ? `${等级.级}级：${等级.叫}` : "出发前先看安全警示"), 要导 ? 造("p", null, `评级原因：${等级.因}。`) : null,
       警示.length ? [造("p", null, "这条路线有这些危险：", 造("b", null, 警示.map(w => w.题).join("、")), "。"), 造("p", null, 造("a", { href: "#安全" }, "看详细说明和怎么做"))] : null) : null,
     条目(等级 ? [["安全等级", `${等级.级}级，${等级.叫}。${要导 ? "" : 等级.因 ? `评级原因：${等级.因}。` : ""}只按公开资料和地图评，没有实地走过`], ...N.概况] : N.概况),
+    N.资料 ? 造("p", { class: "提示" }, 新字("路线", N.资料) + 新字("交通", 奥)) : null,
     N.先看 ? 造("div", { class: "先看" }, 造("h3", null, `先知道这${"零一两三四五"[N.先看.length]}件事`), 造("ul", null, N.先看.map(t => 造("li", null, t)))) : null,
     D.不给轨迹 ? 造("div", { class: "先看" }, 造("h3", null, "这条路线不提供轨迹文件"), 造("p", null, D.不给轨迹)) : 造("div", { class: "下载" }, window.网站版 && location.protocol.startsWith("http") ? 造("a", { class: "钮 主", href: window.网站版.轨迹, download: D.名称 + ".gpx" }, "下载轨迹文件") : 造("button", { class: "钮 主", type: "button", 点: 下轨迹 }, "下载轨迹文件"), 造("span", null, "GPX 格式，带沿线营地、取水点和过河处，" + (推段.length ? "文件里写明了哪几段是推算的，" : "") + "地点有中文和英文名，可导入两步路、六只脚或 Organic Maps 离线使用。"), 微信 ? 造("span", { class: "紧" }, "微信里多半下载不了：先点右上角“…”，选“在浏览器打开”，再点下载。") : null),
     离线块,
@@ -431,7 +441,7 @@
   /* 手机上往下读的时候，右下角留一个回到地图的按钮 */
   const 回图 = 造("button", { class: "回图", type: "button", hidden: true, 点: () => 露图() }, "回到地图"); document.body.append(回图);
   if (window.IntersectionObserver) new IntersectionObserver(([e]) => { 回图.hidden = e.isIntersecting; }).observe(盒);
-  (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => 接全国().catch(() => {}), { timeout: 4000 });
+  if (只看) 等闲(() => 接全国().catch(() => {}));
 
   /* 宽屏时，读到哪一天，地图就飞到哪一天；读完行程回到全程 */
   let 上次 = -2, 等;
@@ -450,4 +460,8 @@
   });
   addEventListener("afterprint", () => document.querySelectorAll("details[data-印]").forEach(e => { e.open = false; delete e.dataset.印; }));
   window.图 = 图; window.页面 = { 看天, 飞天 };
+  /* 地图一开始歇着，等文字显示出来再画，慢手机上能早一点看到攻略 */
+  if (!只看) requestAnimationFrame(() => setTimeout(() => { if (!window.排版 || !window.排版.只看) 图.醒(); }));
+  /* 断网时可能配到旧的 layout.js，那里没有切换按钮：放回地图，不然地图再也出不来 */
+  addEventListener("load", () => { if (只看 && !(window.排版 && window.排版.切读)) { document.documentElement.classList.remove("只看"); 图.醒(); } });
 })();

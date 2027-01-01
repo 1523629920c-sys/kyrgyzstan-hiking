@@ -3,12 +3,17 @@
 (function () {
   "use strict";
 
-  const 墨 = "#17302c", 线红 = "#cf1f2e", 棕 = "150,98,48", 水蓝 = "#0b6f86";
+  /* 线的颜色只写在这一处：画图、图例、全国图都用它 */
+  const 色 = { 徒步: "#cf1f2e", 去: "#6a2c91", 回: "#e08a00", 别: "#d9565f", 路边: "#7d7468", 路心: "#fbe9b8", 国界: "#17302c" };
+  const 墨 = "#17302c", 线红 = 色.徒步, 棕 = "150,98,48", 水蓝 = "#0b6f86";
   const 宋 = '"Source Han Serif SC","Noto Serif SC","STZhongsong","Songti SC","SimSun",serif';
   const 黑 = '"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif';
   const 慢动 = () => !matchMedia("(prefers-reduced-motion: reduce)").matches;
   const 窄屏 = matchMedia("(max-width:640px)");
   const 夹 = (v, a, b) => Math.min(b, Math.max(a, v));
+
+  const 形键 = ["林", "居", "冰", "湖", "河", "溪", "大路", "小路", "步道", "等高线", "等高注记"];
+  const 取网 = async 址 => { const r = await fetch(址); if (!r.ok) throw new Error(址 + " " + r.status); return r; };
 
   /* 标记图形，24×24 画布 */
   const 图形 = {
@@ -34,8 +39,10 @@
   const 点色 = { 营地: "#2c5f3f", 扎营: "#fff", 取水: "#1f8fb0", 水源: "#0b6f86", 过河: "#b4560a", 桥: 墨, 补给: "#7a4a1c", 休息: "#7a4a1c" };
 
   /* 从奥什来回的行车线：去是紫色，回是橙色。走同一条路时叠在一起，紫在中间、橙在两边 */
-  const 车色 = { 去: "#6a2c91", 回: "#e08a00" };
+  const 车色 = 色;
 
+  /* 几何小工具。整个函数会原样抄进后台线程，所以里面不能用外面的东西 */
+  function 几何() {
   function 解线(o, u) {
     const n = o.length >> 1, p = new Float32Array(o.length);
     let x = 0, y = 0;
@@ -48,18 +55,13 @@
     return [a, b, c, d];
   }
   /* 把很多条线按位置分成小块，每帧只画看得见的块 */
-  function 分块(线组, 闭合) {
-    const 块 = new Map(), 边 = 240;
-    for (const p of 线组) {
-      const f = 外框(p), k = ((f[0] + f[2]) / 2 / 边 | 0) + "," + ((f[1] + f[3]) / 2 / 边 | 0);
-      let b = 块.get(k);
-      if (!b) 块.set(k, b = { 路: new Path2D(), 框: f.slice() });
-      b.路.moveTo(p[0], p[1]);
-      for (let i = 2; i < p.length; i += 2) b.路.lineTo(p[i], p[i + 1]);
-      if (闭合) b.路.closePath();
-      const g = b.框; g[0] = Math.min(g[0], f[0]); g[1] = Math.min(g[1], f[1]); g[2] = Math.max(g[2], f[2]); g[3] = Math.max(g[3], f[3]);
-    }
-    return [...块.values()];
+  function 并块(块, p) {
+    const 边 = 240, f = 外框(p), k = ((f[0] + f[2]) / 2 / 边 | 0) + "," + ((f[1] + f[3]) / 2 / 边 | 0);
+    let b = 块.get(k);
+    if (!b) 块.set(k, b = { 路: new Path2D(), 框: f.slice() });
+    b.路.moveTo(p[0], p[1]);
+    for (let i = 2; i < p.length; i += 2) b.路.lineTo(p[i], p[i + 1]);
+    const g = b.框; g[0] = Math.min(g[0], f[0]); g[1] = Math.min(g[1], f[1]); g[2] = Math.max(g[2], f[2]); g[3] = Math.max(g[3], f[3]);
   }
   function 面块(组, u) {
     return 组.map(环组 => {
@@ -74,36 +76,256 @@
       return { 路, 框: g };
     });
   }
+  return { 解线, 外框, 并块, 面块 };
+  }
+  const { 解线, 外框 } = 几何();
+
+  /* ---------- 画底图：地形、森林、等高线、河、路 ----------
+     画一张要几百毫秒，放在后台线程里画，手指拖动时就不会卡。整个函数会原样抄进后台线程，里面不能用外面的东西。
+     浏览器不支持、或者双击本机文件打开时，就在页面里跑同一份代码，一点一点画。
+     收到：基、形（geo.js）、图（路线地形）、国、国底、块、格、丢、画、停、还；送回：形好、图好、国底好、块好、格好、画好，或者 坏 */
+  function 底图工(几何, 棕, { 回, 造布, 交布, 缩图, 解图, 歇会 }) {
+    const { 解线, 外框, 并块, 面块 } = 几何(), 夹 = (v, a, b) => Math.min(b, Math.max(a, v)), 格边 = 128;
+    let d = null, 色 = null, 形 = null, 层 = null, 建 = null, 图 = null, 羽 = null, 国 = null, 活 = null, 排着 = false, 备 = null; const 块们 = new Map(), 格们 = new Map();
+    const 读 = 文 => new TextDecoder().decode(文), 分块 = 线组 => { const 块 = new Map(); for (const p of 线组) 并块(块, p); return [...块.values()]; };
+
+    function* 建层() {
+      const u = d.精度, 粗距 = d.粗距 || 500, 新 = {}, 线 = function* (键, 组们) { const 块 = new Map(); for (const o of 组们) { 并块(块, 解线(o, u)); yield; } 新[键] = [...块.values()]; };
+      for (const 键 of ["林", "居", "冰", "湖"]) { 新[键] = []; for (const 环组 of 形[键]) { 新[键].push(...面块([环组], u)); yield; } }
+      for (const 键 of ["河", "溪", "大路", "小路", "步道"]) yield* 线(键, 形[键]);
+      yield* 线("细线", 形.等高线.filter(l => l[0] % 粗距).flatMap(l => l[1])); yield* 线("粗线", 形.等高线.filter(l => l[0] % 粗距 === 0).flatMap(l => l[1]));
+      层 = 新; 形 = null;
+    }
+    /* 路线地图的四边慢慢变透明，和全国底图接起来看不出方框 */
+    const 羽化 = () => 羽 ||= (() => {
+      const w = 图.width, h = 图.height, 布 = 造布(w, h), c = 布.getContext("2d"), 缘 = Math.min(w, h) * .05;
+      c.drawImage(图, 0, 0); c.globalCompositeOperation = "destination-out";
+      for (const [x0, y0, x1, y1, r] of [[0, 0, 缘, 0, [0, 0, 缘, h]], [w, 0, w - 缘, 0, [w - 缘, 0, 缘, h]], [0, 0, 0, 缘, [0, 0, w, 缘]], [0, h, 0, h - 缘, [0, h - 缘, w, 缘]]]) {
+        const q = c.createLinearGradient(x0, y0, x1, y1); q.addColorStop(0, "#000"); q.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = q; c.fillRect(...r);
+      }
+      return 布;
+    })();
+
+    /* 要：{ 次, x, y, k, w, h, 比, 原小, 详, 窗（要画全国底图时，看得见的范围）, 目（全国地形用到第几级）, 藏（首页筛掉的路线） } */
+    function* 画底步(要) {
+      const { x, y, k, w, h, 比, 详, 窗 } = 要;
+      if (形 && !层) { 建 ||= 建层(); while (!建.next().done) yield; 建 = null; }      /* 中途来了新的活，下次接着建，不从头来 */
+      const 布 = 备 || 造布(1, 1); 备 = 布; 布.width = Math.round(w * 比); 布.height = Math.round(h * 比);      /* 设一次宽就清空，上次画到一半的裁剪也清掉 */
+      const c = 布.getContext("2d", { alpha: false }), 左 = x - w / 2 / k, 上 = y - h / 2 / k, 右 = x + w / 2 / k, 下 = y + h / 2 / k;
+      const 见 = f => f[2] >= 左 && f[0] <= 右 && f[3] >= 上 && f[1] <= 下;
+      const 描 = function* (块, 色, 粗, 虚) { c.strokeStyle = 色; c.lineWidth = 粗 / k; c.setLineDash(虚 ? 虚.map(v => v / k) : []); for (const b of 块) if (见(b.框)) { c.stroke(b.路); yield; } };
+      const 填 = function* (块, 色) { c.fillStyle = 色; for (const b of 块) if (见(b.框)) { c.fill(b.路, "evenodd"); yield; } };
+      c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = 国 ? "#dde5e3" : "#e4ebe4"; c.fillRect(0, 0, 布.width, 布.height);
+      c.setTransform(比 * k, 0, 0, 比 * k, -左 * k * 比, -上 * k * 比);
+      c.lineJoin = c.lineCap = "round"; c.imageSmoothingQuality = "high";
+      const 图好 = !!图; if (窗) { 画形(c, 窗, 要.目); yield; }
+      if (图 && !d.总图) { c.globalAlpha = 国 ? 夹((k / 要.原小 - .55) / .3, 0, 1) : 1; if (c.globalAlpha > 0) c.drawImage(窗 ? 羽化() : 图, 0, 0, d.宽, d.高); c.globalAlpha = 1; yield; }
+      if (窗) {
+        c.save(); if (详) { const p = new Path2D(); p.rect(左, 上, 右 - 左, 下 - 上); p.rect(0, 0, d.宽, d.高); c.clip(p, "evenodd"); }
+        yield* 画物(c, 窗, k); 画线(c, k, 要.藏); c.restore(); yield;
+      }
+      if (详 && 层) { c.save(); if (窗) { c.beginPath(); c.rect(0, 0, d.宽, d.高); c.clip(); }
+      c.globalCompositeOperation = "multiply";
+      yield* 填(层.林, "#b9d3ac"); yield* 填(层.居, "#e6ddd6"); yield* 填(层.冰, "#dcf0f7");
+      c.globalCompositeOperation = "source-over";
+      yield* 描(层.细线, `rgba(${棕},${夹(.16 + k * .09, .16, .42)})`, k < 1 ? .5 : .7);
+      yield* 描(层.粗线, `rgba(${棕},${夹(.4 + k * .08, .4, .7)})`, k < 1 ? .8 : 1.15);
+      if (k * d.尺 > .7) yield* 描(层.溪, "rgba(38,140,163,.75)", 夹(k * .55, .6, 1.4));
+      yield* 描(层.河, "#2b91a8", 夹(k * .9, 1.1, 3));
+      yield* 填(层.湖, "#3fb0bd"); yield* 描(层.湖, "#0f7f93", 1);
+      yield* 描(层.步道, "rgba(60,70,66,.75)", 夹(k * .6, .7, 1.4), [4, 3]);
+      yield* 描(层.小路, "rgba(255,255,255,.85)", 夹(k * 1.3, 1.6, 4)); yield* 描(层.小路, "rgba(96,92,84,.8)", 夹(k * .6, .8, 1.6), [7, 2.5]);
+      yield* 描(层.大路, 色.路边, 夹(k * 2, 2.4, 6)); yield* 描(层.大路, "#fbf3dc", 夹(k * 1.3, 1.3, 4.2)); c.restore(); }
+      备 = 交布(布, { 类: "画好", 次: 要.次, 图好 });
+    }
+
+    /* ---------- 全国：地形、河、路、等高线、国界、其他路线 ---------- */
+    const 换 = c => c.transform(国.s, 0, 0, 国.s, 国.ox, 国.oy);
+    function 解格(d, x0, y0) {
+      const U = 32, 加 = (p, o, 闭) => { let x = 0, y = 0; for (let i = 0; i < o.length; i += 2) { x += o[i]; y += o[i + 1]; i ? p.lineTo(x0 + x / U, y0 + y / U) : p.moveTo(x0 + x / U, y0 + y / U); } if (闭) p.closePath(); };
+      const 出 = {};
+      for (const k of ["大", "路", "街", "土", "径", "河", "溪", "岸"]) if (d[k]) { 出[k] = new Path2D(); for (const o of d[k]) 加(出[k], o); }
+      if (d.湖) 出.湖 = d.湖.map(组 => { const p = new Path2D(); for (const o of 组) 加(p, o, true); return p; });      /* 一湖一条路径：图上有重叠的水面，合在一起填色会互相抵消 */
+      for (const [L, 线] of d.等 || []) { const k = L % 1000 ? "细" : "粗"; 出[k] ||= new Path2D(); for (const o of 线) 加(出[k], o); }
+      return 出;
+    }
+    function 画形(c, [a, b, d, e], 目) {
+      c.save(); 换(c); if (国.底) c.drawImage(国.底, 0, 0, 国.宽 & ~1, 国.高 & ~1);
+      for (let z = 9; z <= 目; z++) {
+        const 边 = 512 >> (z - 9);
+        for (let i = Math.floor(a / 边); i <= Math.floor(d / 边); i++) for (let j = Math.floor(b / 边); j <= Math.floor(e / 边); j++) { const t = 块们.get(z + "/" + i + "_" + j); if (t) c.drawImage(t, i * 边, j * 边, 边, 边); }
+      }
+      c.restore();
+    }
+    function* 画物(c, [a, b, d, e], k) {
+      const g = k * 国.s, 见 = f => f[2] >= a && f[0] <= d && f[3] >= b && f[1] <= e;
+      c.save(); 换(c);
+      const 描 = (p, 色, 粗, 虚) => { c.strokeStyle = 色; c.lineWidth = 粗 / g; c.setLineDash(虚 ? 虚.map(v => v / g) : []); c.stroke(p); };
+      const 有 = [];
+      if (g < 1.1) 画粗(c, g, 见, 描);
+      else {
+        const 缺 = new Path2D(); let n = 0; 缺.rect(-99, -99, 1, 1);
+        for (let i = Math.floor(a / 格边); i <= Math.floor(d / 格边); i++) for (let j = Math.floor(b / 格边); j <= Math.floor(e / 格边); j++) {
+          const q = 格们.get(i + "_" + j); if (q) 有.push(q); else { n++; 缺.rect(i * 格边, j * 格边, 格边, 格边); }
+        }
+        if (n) { c.save(); c.clip(缺); 画粗(c, g, 见, 描); c.restore(); }
+      }
+      yield;
+      const 逐 = function* (键, 色, 粗, 虚) { for (const q of 有) if (q[键]) { 描(q[键], 色, 粗, 虚); yield; } };
+      if (g > 2.2) yield* 逐("细", `rgba(150,98,48,${夹(.12 + g * .025, .16, .36)})`, .6);
+      if (g > 1.5) yield* 逐("粗", "rgba(150,98,48,.45)", .9);
+      if (g > 4) yield* 逐("溪", "rgba(38,140,163,.6)", .8);
+      yield* 逐("河", "#2b91a8", 夹(g * .35, .9, 2.4));
+      c.fillStyle = "#3fb0bd"; for (const q of 有) if (q.湖) for (const p of q.湖) c.fill(p, "evenodd"); yield* 逐("岸", "#0f7f93", 1);
+      if (g > 1.6) yield* 逐("径", "rgba(60,70,66,.7)", 夹(g * .14, .7, 1.3), [4, 3]);
+      if (g > 2) { yield* 逐("土", "rgba(255,255,255,.7)", 夹(g * .3, 1.5, 3.4)); yield* 逐("土", "rgba(96,92,84,.75)", 夹(g * .14, .7, 1.4), [7, 2.5]); }
+      if (g > 5) yield* 逐("街", "rgba(125,116,104,.55)", 1.1);
+      yield* 逐("路", "#8a8174", 夹(g * .4, 1.4, 4.4)); yield* 逐("路", "#fffaf0", 夹(g * .25, .7, 3));
+      yield* 逐("大", 色.路边, 夹(g * .6, 2.2, 6)); yield* 逐("大", 色.路心, 夹(g * .4, 1.2, 4.4));
+      c.setLineDash([]); c.restore();
+    }
+    function 画粗(c, g, 见, 描) {
+      const 组 = (块, 色, 粗) => { for (const b of 块) if (见(b.框)) 描(b.路, 色, 粗); };
+      组(国.河, `rgba(43,145,168,${夹(.3 + g * .9, .35, .95)})`, 夹(g * 2.2, .5, 1.5));
+      c.fillStyle = "#3fb0bd"; for (const b of 国.湖) if (见(b.框)) c.fill(b.路, "evenodd"); 组(国.湖, "#0f7f93", 夹(g * 2, .5, 1));
+      组(国.路, 色.路边, 夹(g * 3.4, .9, 2.6)); if (g > .16) 组(国.路, 色.路心, 夹(g * 2, .5, 1.5));
+    }
+    /* 国界和其他路线 */
+    function 画线(c, k, 藏) {
+      const g = k * 国.s; c.save(); 换(c); c.lineJoin = c.lineCap = "round";
+      c.strokeStyle = "rgba(23,48,44,.72)"; c.lineWidth = 1.5 / g; c.setLineDash([7 / g, 3 / g, 1.5 / g, 3 / g]); c.stroke(国.界);
+      const 画 = (路, 色, 粗) => { c.strokeStyle = 色; c.lineWidth = 粗 / g; c.setLineDash([]); c.stroke(路); }, 见 = 国.线.filter(([号]) => !藏.includes(号)), 粗 = g < .2 ? 1.5 : 2.3;
+      for (const [, 路] of 见) 画(路, "#fff", 粗 + 2); for (const [, 路] of 见) 画(路, 国.有本 ? 色.别 : 色.徒步, 粗);
+      c.setLineDash([]); c.restore();
+    }
+    const 成路 = 线们 => { const p = new Path2D(); for (const o of 线们) for (let i = 0; i < o.length; i += 2) i ? p.lineTo(o[i], o[i + 1]) : p.moveTo(o[i], o[i + 1]); return p; };
+
+    /* ---------- 收活 ---------- */
+    function 走() {
+      排着 = false; if (!活) return; const 止 = performance.now() + 活.时;
+      do if (活.步.next().done) { 活 = null; return; } while (performance.now() < 止);
+      排着 = true; 歇会(走);
+    }
+    const 收图 = async (m, 放) => { try { const b = await 解图(m.料); 放(b); 回({ 类: m.类 + "好", 键: m.键, ...(m.类 === "块" ? {} : 缩图(b)) }); } catch { 回({ 类: "坏", 哪: m.类, 键: m.键 }); } };
+    return m => {
+      if (m.类 === "基") ({ d, 色 } = m);
+      else if (m.类 === "形") try { if (m.文) { const t = 读(m.文), a = t.indexOf("JSON.parse('") + 12; m.数 = JSON.parse(t.slice(a, t.lastIndexOf("')")).replace(/\\(.)/g, "$1")); } 形 = m.数; 层 = 建 = null; 回({ 类: "形好", 注记: 形.等高注记 }); } catch { 回({ 类: "坏", 哪: "形" }); }
+      else if (m.类 === "图") 收图(m, b => { 图 = b; 羽 = null; });
+      else if (m.类 === "国") { const { s, ox, oy, 宽, 高, 精度: u, 有本 } = m; 国 = { s, ox, oy, 宽, 高, 有本, 底: null, 湖: 面块(m.湖, u), 河: 分块(m.河.map(o => 解线(o, u))), 路: 分块(m.大路.map(o => 解线(o, u))), 界: 成路(m.国界.map(o => 解线(o, u))), 线: m.线.map(([号, o]) => [号, 成路([解线(o, u)])]) }; }
+      else if (m.类 === "国底") 收图(m, b => { 国.底 = b; });
+      else if (m.类 === "块") 收图(m, b => { 块们.set(m.键, b); });
+      else if (m.类 === "格") try { if (m.文) { const t = 读(m.文); m.数 = JSON.parse(t.slice(t.indexOf(",") + 1, t.lastIndexOf(")"))); } const [i, j] = m.键.split("_").map(Number), x0 = i * 格边, y0 = j * 格边; 格们.set(m.键, 解格(m.数, x0, y0)); 回({ 类: "格好", 键: m.键, 名: (m.数.名 || []).map(([中, x, y, 类, 级, 原, 高]) => [中, x0 + x / 32, y0 + y / 32, 类, 级, 原, 高]) }); } catch { 回({ 类: "坏", 哪: "格", 键: m.键 }); }
+      else if (m.类 === "丢") (m.哪 === "块" ? 块们 : 格们).delete(m.键);
+      else if (m.类 === "停") 活 = null;
+      else if (m.类 === "还") 备 = m.布;
+      else if (m.类 === "画") { 活 = { 步: 画底步(m), 时: m.时 }; if (!排着) { 排着 = true; 歇会(走); } }
+    };
+  }
+  /* 开一个后台线程；开不了就在页面里跑。收：结果送到哪；坏了：线程出错时改用页面里的 */
+  function 开工(收, 坏了, 不用线程) {
+    let 能 = false; try { 能 = !不用线程 && location.protocol !== "file:" && !!window.Worker && !!window.createImageBitmap && !!OffscreenCanvas.prototype.transferToImageBitmap && !!new OffscreenCanvas(1, 1).getContext("2d"); } catch { }
+    if (能) try {
+      const 码 = `"use strict";const 造布=(w,h)=>new OffscreenCanvas(w,h),道=new MessageChannel;let 等着=null;道.port1.onmessage=()=>{const f=等着;等着=null;f&&f()};
+const 收=(${底图工})(${几何},"${棕}",{回:m=>postMessage(m),造布,解图:b=>createImageBitmap(b),歇会:f=>{等着=f;道.port2.postMessage(0)},
+交布:(布,m)=>{const b=布.transferToImageBitmap();postMessage({...m,布:b},[b]);return 布},
+缩图:b=>{const f=Math.min(1,1100/Math.max(b.width,b.height)),布=造布(Math.round(b.width*f),Math.round(b.height*f)),c=布.getContext("2d");c.imageSmoothingQuality="high";c.drawImage(b,0,0,布.width,布.height);return{图:布.transferToImageBitmap()}}});
+onmessage=e=>收(e.data);`;
+      const 址 = URL.createObjectURL(new Blob([码], { type: "text/javascript" })), w = new Worker(址); let 停了 = false;
+      w.onmessage = e => { if (!停了) 收(e.data); }; w.onerror = e => { e.preventDefault && e.preventDefault(); if (停了) return; 停了 = true; w.terminate(); 坏了(); };
+      return { 线程: true, 送: (m, 转) => { if (!停了) w.postMessage(m, 转 || []); } };
+    } catch { }
+    const 造布 = (w, h) => { const b = document.createElement("canvas"); b.width = w; b.height = h; return b; };
+    const 工 = 底图工(几何, 棕, { 回: 收, 造布, 解图: async b => b, 缩图: b => ({ 图: b }), 歇会: f => requestAnimationFrame(f), 交布: (布, m) => { 收({ ...m, 布 }); return null; } });
+    return { 线程: false, 送: m => 工(m) };
+  }
+
+  /* 一条长线，几千个点。每帧都原样描会很卡：按放大的倍数去掉看不出差别的点（差不到半个像素），再切成小段，只描看得见的。虚：断开的线不切，免得断点错位 */
+  class 细线 {
+    constructor(取点, 虚 = false) { this.取点 = 取点; this.虚 = 虚; this.存 = new Map(); }
+    块(k) {
+      const 级 = Math.ceil(Math.log2(k) * 2); if (this.存.has(级)) return this.存.get(级);
+      const 点 = this.点 ||= Array.from(this.取点()), 容 = (.4 / 2 ** (级 / 2)) ** 2, n = 点.length, 留 = new Uint8Array(n); 留[0] = 留[n - 1] = 1;
+      for (const 栈 = [[0, n - 1]]; 栈.length;) {
+        const [i, j] = 栈.pop(), [ax, ay] = 点[i], dx = 点[j][0] - ax, dy = 点[j][1] - ay, 长 = dx * dx + dy * dy || 1e-12; let 最 = 容, 中 = -1;
+        for (let m = i + 1; m < j; m++) { const px = 点[m][0] - ax, py = 点[m][1] - ay, t = 夹((px * dx + py * dy) / 长, 0, 1), d = (px - t * dx) ** 2 + (py - t * dy) ** 2; if (d > 最) { 最 = d; 中 = m; } }
+        if (中 > 0) { 留[中] = 1; 栈.push([i, 中], [中, j]); }
+      }
+      const 稀 = 点.filter((_, i) => 留[i]), 块 = [], 段长 = this.虚 ? Infinity : 60;
+      for (let i = 0; i < Math.max(1, 稀.length - 1); i += 段长) { const 段 = 稀.slice(i, i + 段长 + 1), 路 = new Path2D(); 段.forEach((q, m) => m ? 路.lineTo(q[0], q[1]) : 路.moveTo(q[0], q[1])); 块.push({ 路, 框: 外框(段.flatMap(q => [q[0], q[1]])) }); if (this.虚) break; }
+      if (this.存.size > 6) this.存.clear(); this.存.set(级, 块); return 块;
+    }
+    /* 看：[左, 上, 右, 下]，看得见的范围 */
+    描(c, k, 看) { for (const { 路, 框: f } of this.块(k)) if (f[2] >= 看[0] && f[0] <= 看[2] && f[3] >= 看[1] && f[1] <= 看[3]) c.stroke(路); }
+  }
 
   class 徒步地图 {
     constructor(容器, 数据, 底图路径, 选项 = {}) {
       this.d = 数据; this.盒 = 容器; this.选 = 选项;
       this.天 = -1; this.点 = null; this.开 = null; this.帧 = 0; this.关层 = new Set(); this.圆点 = [];
       this.国 = null; this.详 = !数据.总图; this.我 = null;
-      const 粗距 = 数据.粗距 || 500; this.尺 = 数据.尺 || 14.1 / 数据.米每像素;   /* 折算成每像素 14 米的底图 */
-      const u = 数据.精度, 解 = a => a.map(o => 解线(o, u));
-      this.层 = {
-        林: 面块(数据.林, u), 居: 面块(数据.居, u), 冰: 面块(数据.冰, u), 湖: 面块(数据.湖, u),
-        河: 分块(解(数据.河)), 溪: 分块(解(数据.溪)),
-        大路: 分块(解(数据.大路)), 小路: 分块(解(数据.小路)), 步道: 分块(解(数据.步道)),
-        细线: 分块(数据.等高线.filter(l => l[0] % 粗距).flatMap(l => 解(l[1]))),
-        粗线: 分块(数据.等高线.filter(l => l[0] % 粗距 === 0).flatMap(l => 解(l[1])))
-      };
-      this.段路 = 数据.分天.map(t => { const p = new Path2D(); this.截(Math.min(t.起, t.止), Math.max(t.起, t.止)).forEach((q, i) => i ? p.lineTo(q[0], q[1]) : p.moveTo(q[0], q[1])); return p; });
+      this.歇着 = !!选项.歇; this.底图路径 = 底图路径;      /* 歇着：只看攻略时地图藏起来，不画、不定位、不下载底图，等要用时 醒() */
+      this.尺 = 数据.尺 || 14.1 / 数据.米每像素;   /* 折算成每像素 14 米的底图 */
+      this.形有 = !!数据.总图; 数据.等高注记 ||= [];
+      this.段路 = 数据.分天.map(t => new 细线(() => this.截(Math.min(t.起, t.止), Math.max(t.起, t.止))));
       /* 推：图上没有小路、按地形推算的路段，画成断开的线 */
-      this.推路 = new Path2D(); (数据.推 || []).forEach(([a, b]) => this.截(a, b).forEach((q, i) => i ? this.推路.lineTo(q[0], q[1]) : this.推路.moveTo(q[0], q[1])));
-      this.全路 = new Path2D(); 数据.主线.forEach((q, i) => i ? this.全路.lineTo(q[0], q[1]) : this.全路.moveTo(q[0], q[1]));
+      this.推路 = (数据.推 || []).map(([a, b]) => new 细线(() => this.截(a, b), true));
+      this.全路 = new 细线(() => 数据.主线);
 
       this.面 = document.createElement("canvas"); this.面.className = "图面"; this.面.setAttribute("aria-hidden", "true");
       this.标层 = document.createElement("div"); this.标层.className = "标层";
       容器.append(this.面, this.标层);
       this.笔 = this.面.getContext("2d", { alpha: false });
-      if (底图路径) { this.图 = new Image(); this.图.onload = () => { this.图好 = true; this.画(); }; this.图.src = 底图路径; }
+      if (!this.歇着) this.取底图();
       this.建标记(); this.绑操作();
       this.初 = false;
       new ResizeObserver(() => this.量()).observe(容器);
       this.量();
     }
+
+    /* 地形图片，和分开放的森林、河、等高线（数据里没带的话），要画地图时才下载 */
+    取底图() {
+      if (this.取着 || this.歇着) return; const 事 = []; this.开底工();
+      if (!this.形有) 事.push(this.等工("形", async () => { if (!this.d.图形另放) { const o = {}; for (const k of 形键) o[k] = this.d[k]; return { 数: o }; } if (this.工.线程) { const 文 = await (await 取网(this.选.图形址)).arrayBuffer(); return { 文, 转: [文] }; } return { 数: await this.选.取图形() }; }));
+      if (!this.图 && this.底图路径) 事.push(this.等工("图", () => this.取图料(this.底图路径)));
+      if (!事.length) return void (this.选.当底好 && this.选.当底好()); this.取着 = true; this.缺话 = "";
+      const 慢 = setTimeout(() => { this.缺话 = "地形、河流和等高线还在下载，文字可以先看。"; if (this.说条 && this.说条.hidden) this.说(""); }, 3500);
+      Promise.allSettled(事).then(们 => {
+        clearTimeout(慢); this.取着 = false; const 原 = this.缺话; this.缺话 = 们.some(v => v.status === "rejected") ? "地图没下载全，缺地形或河流、等高线。文字照常能看。" : "";
+        if (this.说条 && (this.说条.hidden || this.说条.dataset.缺)) if (原 || this.缺话) this.说("");
+        this.选.当底好 && this.选.当底好();      /* 这条路线的地图下载完了，才轮到全国底图，免得抢网速 */
+      });
+    }
+    /* 画底图的工人：平时是后台线程 */
+    开底工() {
+      if (this.工) return; this.候 = {};
+      this.工 = 开工(m => this.收工(m), () => { this.无线程 = true; this.工 = null; const 候 = this.候; this.画着 = null; this.形有 = false; this.图好 = false; this.图 = null; for (const k in 候) 候[k][1](new Error("后台线程")); this.取着 = false; if (this.国) { this.开底工(); this.国.交底(); } this.取底图(); }, this.无线程);
+      const { 宽, 高, 总图, 精度, 粗距 } = this.d; this.工.送({ 类: "基", 色, d: { 宽, 高, 总图: !!总图, 精度, 粗距, 尺: this.尺 } });
+    }
+    /* 把下载来的东西交给工人，等它说好了 */
+    等工(类, 取) { return new Promise((好, 坏) => { const 工 = this.工; this.候[类] = [好, 坏]; 取().then(({ 转, ...料 }) => { if (工 === this.工) 工.送({ 类, ...料 }, 转); }).catch(坏); }); }
+    async 取图料(址) { if (this.工.线程) return { 料: await (await 取网(址)).blob() }; return { 料: await new Promise((好, 坏) => { const m = new Image(); m.onload = () => 好(m); m.onerror = () => 坏(new Error(址)); m.src = 址; }) }; }
+    收工(m) {
+      if (m.类 === "画好") {
+        const 着 = this.画着; if (!着 || 着.次 !== m.次) { m.布.close ? m.布.close() : this.工.送({ 类: "还", 布: m.布 }); return; }
+        const 旧 = this.存; this.画着 = null; this.存 = { 布: m.布, x: 着.x, y: 着.y, k: 着.k, w: 着.宽, h: 着.高, 比: 着.比, 图好: m.图好, 屏: [着.w, 着.h] };
+        if (旧) 旧.布.close ? 旧.布.close() : this.工.送({ 类: "还", 布: 旧.布 }); return this.画();
+      }
+      const 类 = m.类 === "坏" ? m.哪 : m.类.replace("好", ""), 行 = m.类 !== "坏";
+      if (类 === "块" || 类 === "格" || 类 === "国底") { if (this.国) this.国.收料(类, m, 行); return; }
+      if (行 && 类 === "形") { this.形有 = true; this.d.等高注记 = m.注记; } if (行 && 类 === "图") { this.图 = m.图; this.图好 = true; this.羽 = null; }
+      const 候 = this.候[类]; delete this.候[类]; if (候) 行 ? 候[0]() : 候[1](new Error(类)); if (行) { this.存脏 = true; this.画(); }
+    }
+
+    /* ---------- 歇和醒：只看攻略时地图完全停下，不耗电 ---------- */
+    歇() {
+      if (this.歇着) return; this.歇着 = true;
+      cancelAnimationFrame(this.帧); cancelAnimationFrame(this.飞号); clearTimeout(this.补画); this.帧 = 0; if (this.画着) { this.画着 = null; this.存脏 = true; this.工.送({ 类: "停" }); }
+      if (this.刷号) { clearTimeout(this.刷号); this.刷号 = 0; this.存脏 = true; }
+      if (this.飞往) { [this.x, this.y, this.k] = this.飞往; this.飞往 = null; }      /* 正飞到一半：直接算到了 */
+      if (this.守) { this.停定位(); this.说(""); }
+      if (this.收层) this.收层();
+    }
+    醒() { if (!this.歇着) return; this.歇着 = false; this.取底图(); this.量(); this.画(); }
 
     /* ---------- 坐标 ---------- */
     截(a, b) {
@@ -129,7 +351,7 @@
 
     /* ---------- 视野 ---------- */
     量() {
-      const w = this.盒.clientWidth, h = this.盒.clientHeight;
+      if (this.歇着) return; const w = this.盒.clientWidth, h = this.盒.clientHeight;
       if (!w || !h) return;
       if (this.重名) { this.重名 = false; this.清名(); }      /* 换了排版，名字重新选一次写在哪边 */
       this.w = w; this.h = h; this.比 = Math.min(devicePixelRatio || 1, 2.5);
@@ -142,9 +364,9 @@
       }
       this.原小 = this.小;                                        /* 小于它的六成，就换成全国底图来画 */
       if (this.国) { const f = this.国.国框, s = this.国.s; this.让 = !窄屏.matches ? 64 : this.盒.closest(".新版") ? 48 : 0;   /* 宽屏的按钮竖在右边，全国图往左让一点 */ this.国小 = Math.min((w - 56 - this.让) / (f[2] - f[0]), (h - 60) / (f[3] - f[1])) / s; this.小 = Math.min(this.小, this.国小 * .9); }
-      if (!this.初) { this.初 = true; this.看全程(false); }
-      else if (this.跟随 === "国") this.看全国(false); else if (this.跟随 === "车") this.看车(undefined, false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
-      if (变 && this.存) { cancelAnimationFrame(this.帧); this.帧 = 0; this.画一帧(); }      /* 画布改了大小就被清空，等下一帧再画会闪一下黑（手机上滑时工具栏收起就会这样） */
+      if (!this.初 && !this.跟随) { this.初 = true; this.看全程(false); }      /* 有 跟随：歇着的时候已经点过第几天，直接看那一天 */
+      else if (this.初 = true, this.跟随 === "国") this.看全国(false); else if (this.跟随 === "车") this.看车(undefined, false); else if (this.跟随) this.看(...this.跟随, false); else this.定(this.x, this.y, this.k);
+      if (变) { cancelAnimationFrame(this.帧); this.帧 = 0; this.画一帧(); }      /* 画布改了大小就被清空，等下一帧再画会闪一下黑（手机上滑时工具栏收起就会这样） */
     }
     定(x, y, k) {
       this.k = 夹(k, this.小, this.大);
@@ -160,20 +382,20 @@
       return this.h < 200 ? [24, 24, 56, 24] : [30, 72, 66, 46];
     }
     看(a, b, 动 = true) {
-      if (a > b) [a, b] = [b, a]; this.车亮 = null;
+      if (a > b) [a, b] = [b, a]; this.车亮 = null; if (this.歇着) { this.跟随 = [a, b]; return; }      /* 歇着：先记下要看哪一段，醒来就看那里 */
       const f = 外框(new Float32Array(this.截(a, b).flatMap(q => [q[0], q[1]])));
-      const [左, 右, 上, 下] = this.留(), k = Math.min((this.w - 左 - 右) / Math.max(20, f[2] - f[0]), (this.h - 上 - 下) / Math.max(20, f[3] - f[1]), 3.2 / this.尺);
-      this.跟随 = [a, b];
-      const x = (f[0] + f[2]) / 2 + (右 - 左) / 2 / k, y = (f[1] + f[3]) / 2 + (下 - 上) / 2 / k; if (动) this.预选(x, y, k);
+      const [左, 右, 上, 下] = this.留(), 摆 = (左, 上) => { const k = Math.min((this.w - 左 - 右) / Math.max(20, f[2] - f[0]), (this.h - 上 - 下) / Math.max(20, f[3] - f[1]), 3.2 / this.尺); return [(f[0] + f[2]) / 2 + (右 - 左) / 2 / k, (f[1] + f[3]) / 2 + (下 - 上) / 2 / k, k]; };
+      this.跟随 = [a, b]; let [x, y, k] = 摆(左, 上); const [例右, 例下] = this.例框 || [0, 0];
+      /* 左上角的图例盖住路线了，就把路线往右或往下让，挑能看得更大的那一种 */
+      if (例右 && this.截(a, b).some(q => (q[0] - x) * k + this.w / 2 < 例右 && (q[1] - y) * k + this.h / 2 < 例下)) [x, y, k] = [摆(Math.max(左, 例右), 上), 摆(左, Math.max(上, 例下))].sort((m, n) => n[2] - m[2])[0];
+      if (动) this.预选(x, y, k);
       this.飞(x, y, k, 动);
     }
     /* ---------- 从奥什来回的行车线 ----------
        段：[{ 点: [[纬,经],…], 向: "去"|"回", 虚: 飞机或步行 }]；站：[{ 名, 点: [纬,经] }] */
     制车(段) {
       return 段.map(s => {
-        const p = new Float32Array(s.点.length * 2), 路 = new Path2D();
-        s.点.forEach(([a, o], i) => { const x = p[2 * i] = this.经到x(o), y = p[2 * i + 1] = this.纬到y(a); i ? 路.lineTo(x, y) : 路.moveTo(x, y); });
-        return { 路, 框: 外框(p), 向: s.向, 虚: !!s.虚 };
+        const 点 = s.点.map(([a, o]) => [this.经到x(o), this.纬到y(a)]); return { 路: new 细线(() => 点, !!s.虚), 框: 外框(点.flat()), 向: s.向, 虚: !!s.虚 };
       });
     }
     设行车(段, 站) { this.车 = this.制车(段); this.车站 = 站.map(s => ({ 名: s.名, x: this.经到x(s.点[1]), y: this.纬到y(s.点[0]) })); this.车名 = new Set(站.map(s => s.名)); this.画(); }
@@ -188,7 +410,7 @@
     }
     画车(c, k) {
       if (!this.车 || this.关层.has("行车")) return;
-      const 描 = (组, 色, 粗) => { for (const s of 组) { c.strokeStyle = 色 || 车色[s.向]; c.lineWidth = 粗 / k; c.setLineDash(s.虚 ? [9 / k, 8 / k] : []); c.stroke(s.路); } }, 去 = this.车.filter(s => s.向 === "去"), 回 = this.车.filter(s => s.向 === "回");
+      const 描 = (组, 色, 粗) => { for (const s of 组) { c.strokeStyle = 色 || 车色[s.向]; c.lineWidth = 粗 / k; c.setLineDash(s.虚 ? [9 / k, 8 / k] : []); s.路.描(c, k, 看); } }, 看 = this.看见(k), 去 = this.车.filter(s => s.向 === "去"), 回 = this.车.filter(s => s.向 === "回");
       c.globalAlpha = this.车亮 ? .4 : 1; 描(this.车, "#fff", 9); 描(回, null, 6.4); 描(去, null, 3.4); c.globalAlpha = 1;
       if (this.车亮) { 描(this.车亮, "#fff", 10); 描(this.车亮, null, 5.6); }
       c.setLineDash([]);
@@ -205,27 +427,27 @@
     /* 点“全程”“第几天”时：先按要去的画面把名字写在哪边一次选好，再飞过去。自己拖、自己放大时从不换边 */
     清名() { this.名位 = this.牌侧 = this.线位 = null; }
     预选(x, y, k) {
-      this.清名(); if (!this.存 || this.k === undefined) return; const 原 = [this.x, this.y, this.k];
-      [this.x, this.y, this.k] = [x, y, 夹(k, this.小, this.大)]; this.画一帧(); [this.x, this.y, this.k] = 原; this.画一帧();
+      this.清名(); if (this.k === undefined) return; const 原 = [this.x, this.y, this.k];
+      [this.x, this.y, this.k] = [x, y, 夹(k, this.小, this.大)]; this.画一帧(this.虚笔 ||= document.createElement("canvas").getContext("2d")); [this.x, this.y, this.k] = 原; this.画一帧();      /* 只为选名字的位置，画在一张看不见的小画布上 */
     }
     看全程(动 = true) { this.d.总图 ? this.看全国(动) : this.看(0, this.d.全长, 动); }
     看全国(动 = true) {
-      const n = this.国; if (!n) return; const f = n.国框; this.车亮 = null;
+      const n = this.国; if (!n || this.歇着) return; const f = n.国框; this.车亮 = null;
       this.跟随 = "国"; this.飞((f[0] + f[2]) / 2 * n.s + n.ox + this.让 / 2 / this.国小, (f[1] + f[3]) / 2 * n.s + n.oy, this.国小, 动);
     }
     /* 接上全国底图和其他路线。接上以后才能缩到比这条路线更大的范围 */
-    接国(层) { this.国 = 层; this.存脏 = true; if (this.d.总图) this.初 = false; this.量(); this.画(); }
+    接国(层) { this.国 = 层; this.开底工(); 层.交底(); this.存脏 = true; if (this.d.总图) this.初 = false; this.量(); this.画(); }
     刷底() { if (this.刷号) return; this.刷号 = setTimeout(() => { this.刷号 = 0; this.存脏 = true; this.画(); }, 70); }
     飞(x, y, k, 动 = true) {
-      cancelAnimationFrame(this.飞号);
+      cancelAnimationFrame(this.飞号); this.飞往 = null; if (this.歇着) return;
       k = 夹(k, this.小, this.大);
       if (!动 || !慢动() || this.k === undefined) return this.定(x, y, k);
-      const s = { x: this.x, y: this.y, k: Math.log(this.k) }, e = Math.log(k), k0 = this.k, t0 = performance.now(), 时 = 650 + Math.min(450, Math.abs(e - s.k) * 130);
+      this.飞往 = [x, y, k]; const s = { x: this.x, y: this.y, k: Math.log(this.k) }, e = Math.log(k), k0 = this.k, t0 = performance.now(), 时 = 650 + Math.min(450, Math.abs(e - s.k) * 130);
       const 步 = t => {
         const p = 夹((t - t0) / 时, 0, 1), q = p < .5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2, kk = Math.exp(s.k + (e - s.k) * q);
         const f = p < 1 && Math.abs(e - s.k) > .1 ? (1 / kk - 1 / k0) / (1 / k - 1 / k0) : q;      /* 缩放幅度大时绕着一个不动点走，不会先甩出画面 */
         this.定(s.x + (x - s.x) * f, s.y + (y - s.y) * f, kk);
-        if (p < 1) this.飞号 = requestAnimationFrame(步);
+        if (p < 1) this.飞号 = requestAnimationFrame(步); else this.飞往 = null;
       };
       this.飞号 = requestAnimationFrame(步);
     }
@@ -233,7 +455,7 @@
       const [x, y] = this.图上(sx, sy), k = 夹(this.k * 倍, this.小, this.大);
       const nx = x - (sx - this.w / 2) / k, ny = y - (sy - this.h / 2) / k;
       this.跟随 = null;
-      动 ? this.飞(nx, ny, k) : (cancelAnimationFrame(this.飞号), this.定(nx, ny, k));
+      动 ? this.飞(nx, ny, k) : (cancelAnimationFrame(this.飞号), this.飞往 = null, this.定(nx, ny, k));
     }
 
     /* ---------- 操作 ---------- */
@@ -241,7 +463,7 @@
       const 指 = new Map(); let 末 = null, 动过 = 0, 速 = [0, 0], 时 = 0;      /* 指：按下的鼠标或笔；手指另走下面的触摸事件 */
       const 位 = e => { const r = this.盒.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
       const 面 = this.面, 可拖 = o => !!o.closest(".图面,.标,.群");
-      const 起步 = () => { cancelAnimationFrame(this.飞号); 速 = [0, 0]; 时 = performance.now(); this.盒.classList.add("拖动中"); };
+      const 起步 = () => { cancelAnimationFrame(this.飞号); this.飞往 = null; 速 = [0, 0]; 时 = performance.now(); this.盒.classList.add("拖动中"); };
       const 拖 = (dx, dy) => {
         const t = performance.now(), dt = Math.max(1, t - 时);
         动过 += Math.abs(dx) + Math.abs(dy); 速 = [速[0] * .6 + dx / dt * .4, 速[1] * .6 + dy / dt * .4]; 时 = t;
@@ -317,7 +539,7 @@
         else if (e.key === "+" || e.key === "=") this.缩(1.6, undefined, undefined, true);
         else if (e.key === "-" || e.key === "_") this.缩(1 / 1.6, undefined, undefined, true);
         else if (e.key === "0") this.看全程();
-        else if (e.key === "Escape") { if (this.层框 && !this.层框.hidden) this.收层(); else if (this.满) this.切满屏(); else this.选中(null); }
+        else if (e.key === "Escape") { if (this.层框 && !this.层框.hidden) this.收层(); else if (this.满) this.退满屏(); else this.选中(null); }
         else return;
         e.preventDefault();
       });
@@ -368,67 +590,43 @@
     }
 
     /* ---------- 绘制 ---------- */
-    画() { if (!this.帧 && this.w && this.k) this.帧 = requestAnimationFrame(() => { this.帧 = 0; this.画一帧(); }); }
-    /* 地形、森林、等高线、道路画在一张比屏幕大一圈的缓存上；拖动时直接搬，出圈或停下缩放后才重画 */
-    画底(x, y, k) {
-      const w = Math.ceil(this.w * 1.5), h = Math.ceil(this.h * 1.5), 比 = this.底比, 层 = this.层, d = this.d;
-      const 布 = this.存 ? this.存.布 : document.createElement("canvas");
-      if (布.width !== Math.round(w * 比) || 布.height !== Math.round(h * 比)) { 布.width = Math.round(w * 比); 布.height = Math.round(h * 比); }
-      const c = 布.getContext("2d", { alpha: false }), 左 = x - w / 2 / k, 上 = y - h / 2 / k, 右 = x + w / 2 / k, 下 = y + h / 2 / k;
-      const 见 = f => f[2] >= 左 && f[0] <= 右 && f[3] >= 上 && f[1] <= 下;
-      const 描 = (块, 色, 粗, 虚) => { c.strokeStyle = 色; c.lineWidth = 粗 / k; c.setLineDash(虚 ? 虚.map(v => v / k) : []); for (const b of 块) if (见(b.框)) c.stroke(b.路); };
-      const 填 = (块, 色) => { c.fillStyle = 色; for (const b of 块) if (见(b.框)) c.fill(b.路, "evenodd"); };
-      const 国 = this.国, 详 = !d.总图 && (!国 || k >= this.原小 * .8), 缘 = Math.min(d.宽, d.高) * .05;
-      const 外 = 国 && (d.总图 || !详 || 左 < 缘 || 上 < 缘 || 右 > d.宽 - 缘 || 下 > d.高 - 缘), 窗 = 外 && 国.窗(左, 上, 右, 下);
-      c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = 国 ? "#dde5e3" : "#e4ebe4"; c.fillRect(0, 0, 布.width, 布.height);
-      c.setTransform(比 * k, 0, 0, 比 * k, -左 * k * 比, -上 * k * 比);
-      c.lineJoin = c.lineCap = "round"; c.imageSmoothingQuality = "high";
-      if (外) 国.画形(c, 窗, k, 比);
-      if (this.图好 && !d.总图) { c.globalAlpha = 国 ? 夹((k / this.原小 - .55) / .3, 0, 1) : 1; if (c.globalAlpha > 0) c.drawImage(外 ? this.羽化() : this.图, 0, 0, d.宽, d.高); c.globalAlpha = 1; }
-      if (外) {
-        c.save(); if (详) { const p = new Path2D(); p.rect(左, 上, 右 - 左, 下 - 上); p.rect(0, 0, d.宽, d.高); c.clip(p, "evenodd"); }
-        国.画物(c, 窗, k); 国.画线(c, k); c.restore();
-      }
-      if (详) { c.save(); if (外) { c.beginPath(); c.rect(0, 0, d.宽, d.高); c.clip(); }
-      c.globalCompositeOperation = "multiply";
-      填(层.林, "#b9d3ac"); 填(层.居, "#e6ddd6"); 填(层.冰, "#dcf0f7");
-      c.globalCompositeOperation = "source-over";
-      描(层.细线, `rgba(${棕},${夹(.16 + k * .09, .16, .42)})`, k < 1 ? .5 : .7);
-      描(层.粗线, `rgba(${棕},${夹(.4 + k * .08, .4, .7)})`, k < 1 ? .8 : 1.15);
-      if (k * this.尺 > .7) 描(层.溪, "rgba(38,140,163,.75)", 夹(k * .55, .6, 1.4));
-      描(层.河, "#2b91a8", 夹(k * .9, 1.1, 3));
-      填(层.湖, "#3fb0bd"); 描(层.湖, "#0f7f93", 1);
-      描(层.步道, "rgba(60,70,66,.75)", 夹(k * .6, .7, 1.4), [4, 3]);
-      描(层.小路, "rgba(255,255,255,.85)", 夹(k * 1.3, 1.6, 4)); 描(层.小路, "rgba(96,92,84,.8)", 夹(k * .6, .8, 1.6), [7, 2.5]);
-      描(层.大路, "#7d7468", 夹(k * 2, 2.4, 6)); 描(层.大路, "#fbf3dc", 夹(k * 1.3, 1.3, 4.2)); c.restore(); }
-      this.存 = { 布, x, y, k, w, h, 比, 图好: this.图好, 屏: [this.w, this.h] }; this.存脏 = false;
+    画() { if (!this.歇着 && !this.帧 && this.w && this.k) this.帧 = requestAnimationFrame(() => { this.帧 = 0; this.画一帧(); }); }
+    /* 地形、森林、等高线、道路画在一张比屏幕大一圈的缓存上，拖动时直接搬。快出圈、停下缩放、改了大小，就叫工人（见 底图工）画一张新的，画好才换上 */
+    重画底() {
+      const 着 = this.画着, 近 = 着 && Math.abs(this.x - 着.x) * 着.k < this.w * .6 && Math.abs(this.y - 着.y) * 着.k < this.h * .6;
+      if (!this.工 || 着 && 近 && 着.k === this.k && 着.w === this.w && 着.h === this.h && 着.图好 === this.图好) return;      /* 正在画的还合用 */
+      const { x, y, k, d } = this, 国 = this.国, 比 = this.底比, 宽 = Math.ceil(this.w * 1.5), 高 = Math.ceil(this.h * 1.5), 详 = !d.总图 && (!国 || k >= this.原小 * .8), 缘 = Math.min(d.宽, d.高) * .05, 左 = x - 宽 / 2 / k, 上 = y - 高 / 2 / k, 右 = x + 宽 / 2 / k, 下 = y + 高 / 2 / k;
+      const 窗 = 国 && (d.总图 || !详 || 左 < 缘 || 上 < 缘 || 右 > d.宽 - 缘 || 下 > d.高 - 缘) ? 国.窗(左, 上, 右, 下) : null, 目 = 窗 ? 国.备料(窗, k, 比) : 0, 次 = this.工次 = (this.工次 || 0) + 1;
+      this.存脏 = false; this.画着 = { 次, x, y, k, w: this.w, h: this.h, 宽, 高, 比, 图好: this.图好 };
+      this.工.送({ 类: "画", 次, x, y, k, w: 宽, h: 高, 比, 原小: this.原小, 详, 窗, 目, 藏: 窗 ? 国.其.filter(r => r.藏).map(r => r.号) : [], 时: this.工.线程 ? 25 : this.飞往 || this.盒.classList.contains("拖动中") ? 5 : 12 });
     }
-    /* 路线地图的四边慢慢变透明，和全国底图接起来看不出方框 */
+    /* 缓存盖不满屏幕时垫在下面的路线地形，四边慢慢变透明 */
     羽化() {
       if (this.羽) return this.羽;
-      const 布 = document.createElement("canvas"), w = 布.width = this.图.naturalWidth, h = 布.height = this.图.naturalHeight, c = 布.getContext("2d"), 缘 = Math.min(w, h) * .05;
+      const 布 = document.createElement("canvas"), w = 布.width = this.图.width, h = 布.height = this.图.height, c = 布.getContext("2d"), 缘 = Math.min(w, h) * .05;
       c.drawImage(this.图, 0, 0); c.globalCompositeOperation = "destination-out";
       for (const [x0, y0, x1, y1, r] of [[0, 0, 缘, 0, [0, 0, 缘, h]], [w, 0, w - 缘, 0, [w - 缘, 0, 缘, h]], [0, 0, 0, 缘, [0, 0, w, 缘]], [0, h, 0, h - 缘, [0, h - 缘, w, 缘]]]) {
         const q = c.createLinearGradient(x0, y0, x1, y1); q.addColorStop(0, "#000"); q.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = q; c.fillRect(...r);
       }
       return this.羽 = 布;
     }
-    画一帧() {
-      const c = this.笔, k = this.k, 比 = this.比, d = this.d;
-      let m = this.存; this.详 = !d.总图 && (!this.国 || k >= this.原小 * .6);
-      const 废 = !m || (this.存脏 && m.k === k) || m.比 !== this.底比 || m.图好 !== this.图好 || m.屏[0] !== this.w || m.屏[1] !== this.h;
-      const 出圈 = () => Math.abs(this.x - m.x) * k > (m.w - this.w) / 2 || Math.abs(this.y - m.y) * k > (m.h - this.h) / 2;
-      clearTimeout(this.补画);
-      if (废 || (m.k === k && 出圈())) { this.画底(this.x, this.y, k); m = this.存; }
-      else if (m.k !== k) this.补画 = setTimeout(() => { this.画底(this.x, this.y, this.k); this.画(); }, 110);
-      c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = this.国 ? "#dde5e3" : "#e4ebe4"; c.fillRect(0, 0, this.面.width, this.面.height);
-      c.setTransform(比 * k, 0, 0, 比 * k, 比 * (this.w / 2 - this.x * k), 比 * (this.h / 2 - this.y * k));
+    画一帧(试 = null) {
+      if (!试) this.刷例();
+      const c = 试 || this.笔, k = this.k, 比 = this.比, d = this.d;
+      const m = this.存; this.详 = !d.总图 && (!this.国 || k >= this.原小 * .6);
+      if (!试) {
+        const 偏 = m ? Math.max(Math.abs(this.x - m.x) * k / Math.max(1, (m.w - this.w) / 2), Math.abs(this.y - m.y) * k / Math.max(1, (m.h - this.h) / 2)) : 9;      /* 离缓存的边还有多远：到 1 就出圈了 */
+        const 同 = m && m.k === k, 齐 = 同 && m.比 === this.底比 && m.图好 === this.图好 && m.屏[0] === this.w && m.屏[1] === this.h; clearTimeout(this.补画);
+        if (m && !同) { this.画着 = null; this.补画 = setTimeout(() => this.重画底(), 110); } else if (!齐 || this.存脏 && !this.画着 || 偏 > .4) this.重画底();
+        c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = this.国 ? "#dde5e3" : "#e4ebe4"; c.fillRect(0, 0, this.面.width, this.面.height);
+        c.setTransform(比 * k, 0, 0, 比 * k, 比 * (this.w / 2 - this.x * k), 比 * (this.h / 2 - this.y * k));
+        if (!m || m.w / m.k - this.w / k < 2 * Math.abs(this.x - m.x) || m.h / m.k - this.h / k < 2 * Math.abs(this.y - m.y)) {      /* 缓存盖不满屏幕时，先用粗的底图垫着 */
+          const n = this.国; if (n && n.底好) c.drawImage(n.底, n.ox, n.oy, n.C.宽 * n.s, n.C.高 * n.s);
+          if (this.图好 && this.详) c.drawImage(n ? this.羽化() : this.图, 0, 0, d.宽, d.高);
+        }
+        if (m) c.drawImage(m.布, m.x - m.w / 2 / m.k, m.y - m.h / 2 / m.k, m.w / m.k, m.h / m.k);
+      } else c.setTransform(比 * k, 0, 0, 比 * k, 比 * (this.w / 2 - this.x * k), 比 * (this.h / 2 - this.y * k));
       c.lineJoin = c.lineCap = "round";
-      if (m.k !== k) {
-        const n = this.国; if (n && n.底好) c.drawImage(n.底, n.ox, n.oy, n.C.宽 * n.s, n.C.高 * n.s);
-        if (this.图好 && this.详) c.drawImage(n ? this.羽化() : this.图, 0, 0, d.宽, d.高);
-      }
-      c.drawImage(m.布, m.x - m.w / 2 / m.k, m.y - m.h / 2 / m.k, m.w / m.k, m.h / m.k);
 
       if (this.国) this.国.画亮(c, k);
       this.画车(c, k);
@@ -453,17 +651,18 @@
       const r = this.盒.getBoundingClientRect();
       return [...this.盒.children].filter(e => e !== this.面 && e !== this.标层 && !e.classList.contains("群层") && !e.hidden).map(e => { const q = e.getBoundingClientRect(); return [q.left - r.left, q.top - r.top, q.right - r.left, q.bottom - r.top]; }).concat([[this.w - 156, this.h - 60, this.w, this.h - 26]]);
     }
+    看见(k) { const a = (this.w / 2 + 8) / k, b = (this.h / 2 + 8) / k; return [this.x - a, this.y - b, this.x + a, this.y + b]; }
     画主线(c, k) {
       /* 主线：白边红线；看某一天时，其余天变细变淡 */
-      c.setLineDash([]);
-      c.strokeStyle = "rgba(255,255,255,.92)"; c.lineWidth = 7.4 / k; c.stroke(this.全路);
-      if (this.天 < 0) { c.strokeStyle = 线红; c.lineWidth = 4 / k; c.stroke(this.全路); }
+      const 看 = this.看见(k), 描 = 线 => 线.描(c, k, 看); c.setLineDash([]);
+      c.strokeStyle = "rgba(255,255,255,.92)"; c.lineWidth = 7.4 / k; 描(this.全路);
+      if (this.天 < 0) { c.strokeStyle = 线红; c.lineWidth = 4 / k; 描(this.全路); }
       else {
-        c.strokeStyle = "#dc8d8f"; c.lineWidth = 3 / k; c.stroke(this.全路);
-        c.strokeStyle = "#fff"; c.lineWidth = 8.6 / k; c.stroke(this.段路[this.天]);
-        c.strokeStyle = 线红; c.lineWidth = 5 / k; c.stroke(this.段路[this.天]);
+        c.strokeStyle = "#dc8d8f"; c.lineWidth = 3 / k; 描(this.全路);
+        c.strokeStyle = "#fff"; c.lineWidth = 8.6 / k; 描(this.段路[this.天]);
+        c.strokeStyle = 线红; c.lineWidth = 5 / k; 描(this.段路[this.天]);
       }
-      if ((this.d.推 || []).length) { c.lineCap = "butt"; c.setLineDash([5 / k, 8 / k]); c.strokeStyle = "#fff"; c.lineWidth = 5.4 / k; c.stroke(this.推路); c.lineCap = "round"; }
+      if ((this.d.推 || []).length) { c.lineCap = "butt"; c.setLineDash([5 / k, 8 / k]); c.strokeStyle = "#fff"; c.lineWidth = 5.4 / k; this.推路.forEach(描); c.lineCap = "round"; }
     }
     画箭头(c) {
       if (this.d.往返) return;
@@ -650,13 +849,44 @@
     装钮(看全程, 看全国, 看奥什) {
       const 钮 = (字, 名, 点, 类) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = 字; if (名) b.setAttribute("aria-label", 名); if (类) b.className = 类; b.addEventListener("click", 点); return b; };
       const 组 = (类, ...子) => { const e = document.createElement("div"); e.className = "图钮 " + 类; e.append(...子.filter(Boolean)); return e; };
-      const 形 = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`, 开形 = 形('<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>'), 收形 = 形('<path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/>');
+      const 形 = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
       this.定位钮 = navigator.geolocation ? 钮(形('<circle cx="12" cy="12" r="6"/><path d="M12 2.500v4M12 17.500v4M2.500 12h4M17.500 12h4"/>'), "显示我在哪", () => this.切定位(), "图形钮") : null;
-      this.满钮 = 钮(开形, "地图铺满屏幕", () => this.切满屏(), "图形钮"); this.满形 = [开形, 收形];
+      this.满钮 = 钮("", "全屏看地图", () => this.切满屏(), "满钮"); this.满形 = ['<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>', '<path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/>'].map(形); this.标满();
       this.说条 = document.createElement("div"); this.说条.className = "图说"; this.说条.hidden = true; this.说条.setAttribute("role", "status");
       const 署 = document.createElement("div"); 署.className = "图署"; 署.innerHTML = '地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">开放街图（OpenStreetMap）</a> 贡献者';
-      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字"), 看奥什 && 钮("奥什", "看从奥什来回的车路", 看奥什, "字")), 组("下", this.d.总图 ? null : this.建层钮(钮), this.定位钮, this.满钮), 署, this.说条); if (this.层框) this.盒.append(this.层框);
-      addEventListener("popstate", () => { if (this.满) this.设满屏(false); });
+      this.盒.append(组("上", 钮("+", "放大", () => this.缩(1.8, undefined, undefined, true)), 钮("−", "缩小", () => this.缩(1 / 1.8, undefined, undefined, true)), 看全程 && 钮("全程", "", 看全程, "字"), 钮("全国", "", 看全国, "字"), 看奥什 && 钮("奥什", "看从奥什来回的车路", 看奥什, "字")), 组("下", this.满钮, this.d.总图 ? null : this.建层钮(钮), this.定位钮), 署, this.说条); if (this.层框) this.盒.append(this.层框);
+      this.装例(钮); this.重名 = true; this.量();      /* 图例和按钮都在了，再摆一次路线，不让它们盖住 */
+      addEventListener("popstate", e => { if (this.满) { e.退满屏 = true; this.设满屏(false); } });
+      addEventListener("pageshow", e => { if (e.persisted && this.满) this.退满屏(); });      /* 全屏时点卡片去了别的路线，再按返回：浏览器把这一页原样端回来，先退掉全屏 */
+      for (const t of ["fullscreenchange", "webkitfullscreenchange"]) document.addEventListener(t, () => {
+        const 真 = this.是真满(); if (真 && !this.满) return this.关真满();
+        if (!真 && this.真满) this.退满屏();      /* 按 Esc 或手机的返回手势，系统自己退出了全屏：按钮和历史跟着退 */
+        this.真满 = 真;
+      });
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && this.满 && !e.defaultPrevented) this.退满屏(); });
+      if (history.state && history.state.满屏) history.back();      /* 全屏时刷新了网页：把多出来的那一格历史退掉 */
+      addEventListener("online", () => this.取底图());
+      if (this.缺话) this.说("");
+    },
+    /* ---------- 图例：左上角，写明每种线是什么。图上有什么才列什么；收起来只剩徒步和交通两行 ---------- */
+    装例(钮) {
+      const 记 = (() => { try { return localStorage.getItem("图例"); } catch { return null; } })();
+      this.例开 = 记 ? 记 === "开" : matchMedia("(min-width:960px)").matches;
+      this.例 = 钮("", "", () => { this.例开 = !this.例开; try { localStorage.setItem("图例", this.例开 ? "开" : "收"); } catch { } this.刷例(); }, "图例");
+      this.盒.append(this.例); this.刷例();
+    },
+    刷例() {
+      if (!this.例 || this.歇着) return; const 总 = !!this.d.总图, 外 = !总 && !this.详, 车 = !!this.车 && !this.关层.has("行车"), 键 = [this.例开, 外, 车, this.w, this.h, this.满].join(); if (键 === this.例键) return; this.例键 = 键;
+      const 线 = (...们) => 们.map(([色, 粗, 虚]) => `<path d="M1 6H25" stroke="${色}" stroke-width="${粗}"${虚 ? ` stroke-dasharray="${虚}"` : ""}/>`).join(""), 行 = [], 加 = (字, ...们) => 行.push(`<span class="例"><svg viewBox="0 0 26 12" aria-hidden="true">${线(...们)}</svg>${字}</span>`), 有 = 向 => this.车.some(s => s.向 === 向);
+      const 红 = [色.徒步, 4], 路 = [[色.路边, 5], [色.路心, 2.6]];
+      if (this.例开) {
+        加("徒步路线", 红); if (外) 加("别的徒步线", [色.别, 2.5]);
+        if (!总 && (this.d.推 || []).length) 加("推算路段", [色.徒步, 4, "6 4"]);
+        if (车) { if (有("去")) 加("从奥什去", [色.去, 4]); if (有("回")) 加("回奥什", [色.回, 4]); if (有("去") && 有("回")) 加("去回同路", [色.回, 7], [色.去, 3.4]); if (this.车.some(s => s.虚)) 加("飞机或步行", [色.去, 3.4, "6 4"]); }
+        if (总) { 加("公路", ...路); 加("国界", [色.国界, 1.5, "7 3 1.5 3"]); }
+      } else { 加("徒步", 红); if (车) 加("交通", [色.回, 7], [色.去, 3.4]); if (总) 加("公路", ...路); }
+      this.例.innerHTML = `<span class="藏">图例：</span><span class="例组">${行.join("")}</span><i aria-hidden="true">${this.例开 ? "收起" : "▾"}</i>`; this.例.setAttribute("aria-expanded", this.例开);
+      this.例框 = [this.例.offsetLeft + this.例.offsetWidth + 10, this.例.offsetTop + this.例.offsetHeight + 10]; this.盒.style.setProperty("--例高", this.例.offsetHeight + 8 + "px");
     },
     /* 图层开关，也当图例用 */
     建层钮(钮) {
@@ -669,21 +899,37 @@
         b.setAttribute("aria-pressed", "true"); 框.append(b);
       }
       if (this.d.地点.some(p => /大|疑/.test(p.河级 || ""))) { const p = document.createElement("p"); p.innerHTML = '<i class="险"></i>红底黄圈：大河，或大小没查到的水。不要涉水，先找桥'; 框.append(p); }
-      if ((this.d.推 || []).length) { const p = document.createElement("p"); p.innerHTML = '<i></i>断开的红线：图上没有小路，按地形推算'; 框.append(p); }
-      if (this.车) { const p = document.createElement("p"); p.className = "车例"; p.innerHTML = '<i class="去"></i>从奥什去<br><i class="回"></i>回奥什<br><i class="叠"></i>去和回走同一条路<br><i class="虚"></i>飞机或步行'; 框.append(p); }
       return 钮层;
     },
-    说(话, 秒 = 5) { clearTimeout(this.说号); this.说条.textContent = 话; this.说条.hidden = !话; if (话 && 秒) this.说号 = setTimeout(() => { this.说条.hidden = true; this.画(); }, 秒 * 1000); this.画(); },
-    /* 手机的“返回”先退出满屏，不会直接离开这一页 */
-    切满屏() { if (this.满) history.back(); else { history.pushState({ 满屏: 1 }, ""); this.设满屏(true); } },
-    设满屏(开) {
-      this.满 = 开; this.盒.classList.toggle("满屏", 开); document.documentElement.classList.toggle("锁住", 开);
-      this.满钮.innerHTML = this.满形[开 ? 1 : 0]; this.满钮.setAttribute("aria-label", 开 ? "退出满屏" : "地图铺满屏幕"); this.量();
+    /* 没有别的话要说时，地图还没下载全就一直写着；没下载成功的，旁边有“再试一次” */
+    说(话, 秒 = 5) {
+      clearTimeout(this.说号); const 缺 = !话 && this.缺话; this.说条.textContent = 话 || 缺 || ""; this.说条.hidden = !话 && !缺; if (缺) this.说条.dataset.缺 = "1"; else delete this.说条.dataset.缺;
+      if (缺 && !this.取着) { const b = document.createElement("button"); b.type = "button"; b.textContent = "再试一次"; b.addEventListener("click", () => { this.取底图(); this.缺话 = "正在重新下载…"; this.说(""); }); this.说条.append(b); }
+      if (话 && 秒) this.说号 = setTimeout(() => this.说(""), 秒 * 1000); this.画();
     },
+    /* 手机的“返回”先退出满屏，不会直接离开这一页 */
+    切满屏() {
+      if (this.满) return this.退满屏(); history.pushState({ 满屏: 1 }, ""); this.设满屏(true);
+      /* 浏览器支持就用真正的全屏；苹果手机不支持，或者浏览器不让，就只铺满网页 */
+      const 求 = this.盒.requestFullscreen || this.盒.webkitRequestFullscreen; if (求) try { const 诺 = 求.call(this.盒); 诺 && 诺.catch && 诺.catch(() => { }); } catch { }
+    },
+    退满屏() { if (!this.满 || this.退着) return; this.退着 = true; history.back(); },      /* 只退一次：Esc 可能同时送来按键和“退出全屏”两个消息 */
+    是真满() { return (document.fullscreenElement || document.webkitFullscreenElement) === this.盒; },
+    关真满() { const 关 = document.exitFullscreen || document.webkitExitFullscreen, 诺 = 关 && 关.call(document); 诺 && 诺.catch && 诺.catch(() => { }); },
+    标满() { this.满钮.innerHTML = this.满形[this.满 ? 1 : 0] + `<span>${this.满 ? "退出全屏" : "全屏"}</span>`; this.满钮.setAttribute("aria-label", this.满 ? "退出全屏" : "全屏看地图"); },
+    设满屏(开) {
+      this.满 = 开; this.退着 = false; this.盒.classList.toggle("满屏", 开); this.盒.parentNode.classList.toggle("露满", 开); document.documentElement.classList.toggle("锁住", 开); this.标满();
+      if (!开) { this.真满 = false; if (this.是真满()) this.关真满(); }
+      if (开) { this.原焦 = document.activeElement; this.满钮.focus({ preventScroll: true }); } else if (this.盒.contains(document.activeElement) && this.原焦 && this.原焦.isConnected) this.原焦.focus({ preventScroll: true });
+      this.重名 = true;
+      if (开 && this.歇着) { this.满后歇 = document.documentElement.classList.contains("只看"); this.醒(); } else if (!开 && this.满后歇) { this.满后歇 = false; this.歇(); } else this.量();      /* 只看攻略时去全屏，看完接着歇 */
+      this.当满屏 && this.当满屏(开);
+    },
+    停定位() { navigator.geolocation.clearWatch(this.守); this.守 = 0; this.我 = null; this.定位钮.setAttribute("aria-pressed", "false"); },
     切定位() {
-      if (this.守) { navigator.geolocation.clearWatch(this.守); this.守 = 0; this.我 = null; this.定位钮.setAttribute("aria-pressed", "false"); this.说("已经关掉定位。", 2); return; }
+      if (this.守) { this.停定位(); this.说("已经关掉定位。", 2); return; }
       this.定位钮.setAttribute("aria-pressed", "true"); this.说("正在找你的位置。位置只在这台手机上显示，不会上传。", 0); let 头 = true;
-      const 停 = 话 => { navigator.geolocation.clearWatch(this.守); this.守 = 0; this.我 = null; this.定位钮.setAttribute("aria-pressed", "false"); this.说(话, 7); };
+      const 停 = 话 => { this.停定位(); this.说(话, 7); };
       this.守 = navigator.geolocation.watchPosition(p => {
         const x = this.经到x(p.coords.longitude), y = this.纬到y(p.coords.latitude), n = this.国, [a, b, w, h] = n ? [n.ox, n.oy, n.C.宽 * n.s, n.C.高 * n.s] : [0, 0, this.d.宽, this.d.高];
         if (x < a || y < b || x > a + w || y > b + h) return 停(n ? "你现在不在吉尔吉斯斯坦，地图上标不出来。" : "你离这条路线太远，先点“全国”再试。");
@@ -693,7 +939,7 @@
       }, e => { if (e.code === 1) 停("没有允许使用位置。在手机设置里允许浏览器定位，再点一次。"); else if (!this.我) 停("现在收不到定位信号，到开阔的地方再试。"); }, { enableHighAccuracy: true, maximumAge: 10000, timeout: 25000 });
     }
   });
-  徒步地图.工具 = { 解线, 外框, 分块, 面块 };
-  徒步地图.图形 = 图形;
+  徒步地图.工具 = { 解线, 外框 };
+  徒步地图.图形 = 图形; 徒步地图.色 = 色;
   window.徒步地图 = 徒步地图;
 })();

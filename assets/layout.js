@@ -1,5 +1,6 @@
 /* 手机新排版：把页面.js 已经造好的内容挪进分栏，地图一直留在屏幕上。宽 960 以上不启用，电脑上和现在一样。
-   竖屏：上地图、下攻略；横屏和平板：左地图、右攻略。 */
+   竖屏：上地图、下攻略；横屏和平板：左地图、右攻略。
+   看法（手机电脑都有）：“只看攻略”“各占一半”“全屏地图”一组三个按钮。只看攻略时地图藏起来、停下来；全屏地图不记成默认，退出后回到原来的看法。 */
 (function () {
   "use strict";
   const 根 = document.documentElement, D = window.地图数据, N = window.路线内容, 图 = window.图, 页面 = window.页面, $ = id => document.getElementById(id);
@@ -29,8 +30,9 @@
     return 出;
   }
   const 难 = ((N.概况 || []).find(r => /难度/.test(r[0])) || [])[1], 总 = document.querySelector(".总数"), 首页 = window.网站版 ? window.网站版.首页 : null;
+  const 读钮 = (号, 字, 点) => 造("button", { type: "button", class: "读钮", "data-读": 号, 点 }, ...字.map(t => 造("span", null, t))), 读组 = 造("div", { class: "读组", role: "group", "aria-label": "怎么看这一页" }, 读钮("只看", ["只看", "攻略"], () => 切读(true)), 读钮("图文", ["各占", "一半"], () => 切读(false)), 图.切满屏 ? 读钮("全屏", ["全屏", "地图"], () => 图.切满屏()) : null);
   const 名位 = 造("div", { class: "名位" }), 头 = 造("header", { class: "手头" }, 首页 ? 造("a", { class: "退", href: 首页, "aria-label": "回到全部路线" }, "‹") : null,
-    造("div", null, 名位, 造("p", { class: "要点" }, 难 ? 造("b", null, 难.split(/[。，（]/)[0]) : null, (总 ? 总.textContent : "").replace("累计爬升约", "爬升约").split("，").map(t => 造("span", null, t)))));
+    造("div", null, 名位, 造("p", { class: "要点" }, 难 ? 造("b", null, 难.split(/[。，（]/)[0]) : null, (总 ? 总.textContent : "").split("，").filter(t => !/爬升/.test(t)).map(t => 造("span", null, t)))));
   const 话们 = 安全话(), 险条 = 造("button", { class: "险条", type: "button", 点: () => { 开页("安全"); 页们.安全.scrollTop = 0; } }, 造("b", null, window.安全等级 && /[丙丁]/.test(window.安全等级.级) ? "请向导" : "安全提醒"), 造("span", null, 话们.join("、")), 造("i", { "aria-hidden": "true" }, "›"));
 
   /* ---------- 分栏 ---------- */
@@ -49,7 +51,7 @@
   function 开页(号, 改址 = true) {
     现页 = 号; 回读.hidden = true;
     for (const k in 页们) { 页们[k].hidden = k !== 号; 签们[k].setAttribute("aria-selected", k === 号); 签们[k].tabIndex = k === 号 ? 0 : -1; }
-    露出(页签, 签们[号]); if (号 === "行程" && 多日) 露出(天钮, 天钮.children[天 + 1]);
+    等记(); 露出(页签, 签们[号]); if (号 === "行程" && 多日) 露出(天钮, 天钮.children[天 + 1]);
     if (组们[号]) 露出(组们[号].条, 组们[号].条.querySelector("[aria-pressed=true]"));
     页们[号].scrollTop = 记.滚 && 记.滚[号] || 0;
     if (改址) 写址(号 === "行程" && 天 >= 0 ? "行程-" + (天 + 1) : 锚[号]);
@@ -62,7 +64,7 @@
   function 选天(i, 动图 = true) {
     天 = i; 天组.forEach(g => g.forEach(([e, j]) => { e.hidden = j !== i; }));
     [...天钮.children].forEach((b, j) => b.setAttribute("aria-pressed", j === i + 1)); if (现页 === "行程") 露出(天钮, 天钮.children[i + 1]);
-    放剖(); 页们.行程.scrollTop = 0;
+    放剖(); 等记(); 页们.行程.scrollTop = 0;
     if (动图) { if (i < 0) { 页面.看天(-1); 图.选中(null); 图.看全程(); } else 页面.飞天(i); }
     if (现页 === "行程") 写址(i < 0 ? "行程" : "行程-" + (i + 1));
   }
@@ -100,14 +102,14 @@
   function 选组(号, 名, 归零 = true) {
     const { 组, 条 } = 组们[号]; for (const [n, 们] of 组) for (const e of 们) e.classList.toggle("收", n !== 名);
     for (const b of 条.children) { const 中 = b.textContent === 名; b.setAttribute("aria-pressed", 中); if (中 && 现页 === 号) 露出(条, b); }
-    (记.组 ||= {})[号] = 名; if (归零) 页们[号].scrollTop = 0;
+    (记.组 ||= {})[号] = 名; 等记(); if (归零) 页们[号].scrollTop = 0;
   }
 
   /* ---------- 地图大小：拖横条（横屏和平板是竖条），点一下在小、中、大之间换 ---------- */
   const 拖条 = 造("div", { class: "拖条", role: "separator", tabindex: "0", "aria-label": "拖动调整地图大小", "aria-controls": "图盒" }, 造("i"));
   const 横 = () => 向 === "宽";
   function 设比(v) {
-    const 全 = 横() ? innerWidth : innerHeight, 余 = 横() ? Math.max(330, 全 * .3) : 头.offsetHeight + 险条.offsetHeight + 拖条.offsetHeight + 页签.offsetHeight + 60;
+    const 全 = 横() ? innerWidth : innerHeight, 余 = 横() ? Math.max(330, 全 * .3) : 头.offsetHeight + 险条.offsetHeight + 拖条.offsetHeight + 页签.offsetHeight + 100;
     v = Math.min(1 - 余 / 全, Math.max((横() ? 250 : 120) / 全, v)); 比们[向] = v; 版.style.setProperty("--比", v.toFixed(4)); 拖条.setAttribute("aria-valuenow", Math.round(v * 100)); return v;
   }
   let 拖 = null, 新 = null, 停 = 0;
@@ -148,30 +150,79 @@
   });
   /* 记住读到哪，刷新或离开再回来时还在原处 */
   const 存 = () => { if (!排版.开着) return; 记.滚 ||= {}; for (const k in 页们) if (!页们[k].hidden) 记.滚[k] = 页们[k].scrollTop; 记.比 = 比们; try { sessionStorage.setItem(键, JSON.stringify(记)); } catch { } };
-  addEventListener("popstate", () => { if (排版.开着) 去址(); });
+  addEventListener("popstate", e => { if (排版.开着 && !e.退满屏) 去址(); });      /* 退出全屏也会来这个消息，那时读到哪还在哪 */
   addEventListener("pagehide", 存); document.addEventListener("visibilitychange", () => { if (document.hidden) 存(); });
   for (const k in 页们) 页们[k].addEventListener("scroll", () => { 记.滚 ||= {}; if (!页们[k].hidden) 记.滚[k] = 页们[k].scrollTop; }, { passive: true });
 
-  /* 平板够高，海拔图放在地图下面；手机上放在行程栏里、标题下面，看哪天就跟到哪天 */
+  /* 电脑上和够高的平板，海拔图放在地图下面；手机上、还有只看攻略时，放在行程栏里、标题下面，看哪天就跟到哪天 */
   function 放剖() {
-    const 下 = 向 === "宽" && innerHeight >= 600; 版.classList.toggle("带剖", 下);
+    const 下 = 排版.开着 ? 向 === "宽" && innerHeight >= 600 && !排版.只看 : !排版.只看; 版.classList.toggle("带剖", 排版.开着 && 下);
     if (下) return void (剖.parentNode !== 图栏 && 图栏.append(剖));
-    const 前 = 天 >= 0 ? 正.querySelectorAll(".天")[天].querySelector(".天头") : $("行程"); if (前.nextElementSibling !== 剖) 前.after(剖);
+    const 前 = 排版.开着 && 天 >= 0 ? 正.querySelectorAll(".天")[天].querySelector(".天头") : $("行程"); if (前.nextElementSibling !== 剖) 前.after(剖);
+  }
+
+  /* ---------- 正在读哪一段：切模式、转屏以后还停在那一段 ---------- */
+  const 滚处 = () => 排版.开着 ? 页们[现页] : document.scrollingElement, 滚到处 = v => 滚处().scrollTo({ top: v, behavior: "instant" });
+  const 上沿 = () => { if (!排版.开着) { const h = 正.querySelector(".站头"); return h ? h.getBoundingClientRect().bottom : 0; } const 条 = 页们[现页].querySelector(":scope>.天钮"); return 页们[现页].getBoundingClientRect().top + (条 ? 条.offsetHeight : 0); };
+  /* 顶上露出来的第一段，和它离顶边多远；读到一段中间的，记读过了几成（换了宽度，一段的高矮会变） */
+  const 折着 = e => { for (let d = e.closest("details:not([open])"); d; d = d.parentElement.closest("details:not([open])")) if (!d.querySelector("summary").contains(e)) return true; return false; };      /* 收起的折叠块，里面的字看不见但照样量得到位置，不能算 */
+  function 记段() {
+    if (滚处().scrollTop < 4) return { 顶: true };
+    const 上 = 上沿();
+    for (const e of (排版.开着 ? 页们[现页] : 正).querySelectorAll("p,li,dd,dt,h2,h3,h4,td,summary")) {
+      const r = e.getBoundingClientRect(); if (!r.height || r.bottom <= 上 + 6 || e.closest(".站头,.天钮") || e.querySelector("p,li,h3,h4") || 折着(e)) continue;
+      return { e, 差: Math.max(0, r.top - 上), 成: Math.max(0, 上 - r.top) / r.height };
+    }
+    return null;
+  }
+  function 回段(段) {
+    if (!段) return; if (段.顶) return 滚到处(0);
+    if (排版.开着) {      /* 从电脑宽度转回手机：先打开那一段所在的栏 */
+      const 页 = 段.e.closest(".页"); if (!页) return; const 栏 = 页.id.slice(2); if (栏 !== 现页) 开页(栏, false);
+      const 在 = 组们[栏] && [...组们[栏].组].find(([, 们]) => 们.some(x => x.contains(段.e))); if (在 && 在[0] !== 记.组[栏]) 选组(栏, 在[0]);
+      const 日 = 多日 ? [...正.querySelectorAll(".天")].indexOf(段.e.closest(".天")) : -1; if (日 >= 0 && 日 !== 天) 选天(日, false);      /* 电脑上各天都摊开，手机上一次只看一天 */
+      for (let d = 段.e.closest("details"); d; d = d.parentElement.closest("details")) if (段.e.tagName !== "SUMMARY") d.open = true;
+    }
+    const r = 段.e.getBoundingClientRect(); if (r.height) 滚到处(滚处().scrollTop + r.top + 段.成 * r.height - 段.差 - 上沿());
+  }
+  let 近段 = null, 记号 = 0; const 等记 = () => { clearTimeout(记号); 记号 = setTimeout(() => { 近段 = 记段(); }, 150); };      /* 转屏的消息来的时候已经排完了，所以平时滚一下就记一次 */
+
+  /* ---------- 看法 ---------- */
+  let 原处 = null, 点处 = null;
+  const 现场 = () => ({ 栏: 现页, 组: (记.组 || {})[现页], 天, 滚: 滚处().scrollTop }), 没动 = (a, b) => a.栏 === b.栏 && a.组 === b.组 && a.天 === b.天 && Math.abs(a.滚 - b.滚) < 3;
+  正.addEventListener("click", e => { 点处 = e.target.closest("button,a"); }, true);
+  const 标读 = () => { 根.classList.toggle("只看", 排版.只看); const 今 = 图.满 ? "全屏" : 排版.只看 ? "只看" : "图文"; for (const b of 读组.children) b.setAttribute("aria-pressed", b.dataset.读 === 今); };
+  图.当满屏 = 标读;
+  /* 因点：在攻略里点了要看地图的东西才切的，点的那一行要留在屏幕里 */
+  function 切读(只, 因点 = false) {
+    if (只 === 排版.只看) return;
+    const 前 = 现场(), 段 = 记段(); 排版.只看 = 只; try { localStorage.setItem("阅读模式", 只 ? "只看" : "图文"); } catch { }
+    if (只) 图.歇(); 标读(); 放剖(); 量栏();
+    if (原处 && 没动(原处.后, 前)) 滚到处(原处.前.滚); else 回段(段);      /* 切过去以后没再翻动，就一点不差地回到原处 */
+    if (因点 && 点处 && 点处.isConnected) { const r = 点处.getBoundingClientRect(), 上 = 上沿(), 下 = 排版.开着 ? 正.getBoundingClientRect().bottom : innerHeight; if (r.height && (r.top < 上 || r.bottom > 下)) 滚到处(滚处().scrollTop + r.top - 上 - (下 - 上 - r.height) / 3); }
+    原处 = { 前, 后: 现场() }; if (!只) 图.醒();
+    if (排版.开着) 露出(页签, 签们[现页]);
   }
 
   /* ---------- 装上、拆下 ---------- */
+  /* 标题平时只在“–”“（”这些地方换行；有一截比标题栏还宽，就改成字间也能断、几行分匀，不在末尾掉一个字。要点超过两行就横跨整条，少占高度 */
+  function 理题() {
+    const h = 名位.firstElementChild, 点 = 头.querySelector(".要点"); if (!h) return; h.classList.remove("匀"); 头.classList.remove("长点");
+    h.classList.toggle("匀", Math.max(...h.textContent.split("\u200b").map(t => t.length)) * parseFloat(getComputedStyle(h).fontSize) > h.clientWidth);
+    头.classList.toggle("长点", 向 === "上下" && 点.offsetHeight > 2.5 * parseFloat(getComputedStyle(点).lineHeight));
+  }
   function 摆() {
     if (!排版.开着) return;
     const 前向 = 向; 向 = 宽式.matches ? "宽" : "上下"; if (向 !== 前向) 图.重名 = true; 版.dataset.向 = 向; 拖条.setAttribute("aria-orientation", 横() ? "vertical" : "horizontal");
     放剖();
-    版.style.setProperty("--比", 比们[向]); 设比(比们[向]);
+    版.style.setProperty("--比", 比们[向]); 理题(); 设比(比们[向]);
   }
   function 装() {
     根.classList.add("新版"); 排版.开着 = true; history.scrollRestoration = "manual";      /* 不然按返回时浏览器会再滚到标题，冲掉读到的位置 */
     挪过 = [];
     正.append(...Object.values(页们));      /* 先进文档，后面才能按编号找到 */
     const 节 = 号 => { const h = $(号); return h && h.closest("section"); }, 页头 = 正.querySelector(":scope > header");
-    挪(页头.querySelector("h1"), 名位);
+    挪(页头.querySelector("h1"), 名位); 头.append(读组);
     const 警 = 页头.querySelector(".警告:not(.警示头)"), 推 = [...页头.querySelectorAll(".先看")].find(e => /图上没有小路/.test(e.querySelector("h3").textContent));
     const 位 = 造("div"); 页们.安全.append(位); 挪(警, 位); 挪(节("安全"), 页们.安全); 挪(节("风险"), 页们.安全); 挪(推, 页们.安全);
     挪(页头, 页们.概况); 挪(节("行程"), 页们.行程); 挪(节("交通"), 页们.交通); 挪(节("住宿"), 页们.住用); 挪(节("营水"), 页们.住用); 挪(节("花费"), 页们.花费); 挪(document.querySelector(".附近"), 页们.附近); 页们.附近.append(造("p", { class: "等附近" }, "附近的路线还没载入。一直不出来，就等有网时再打开一次。")); 挪(节("来源"), 页们.来源);
@@ -191,13 +242,17 @@
     for (const [e, 号] of 挪过.reverse()) 号.replaceWith(e);
     for (const e of [头, 险条, 拖条, 页签, 回读, ...Object.values(页们)]) e.remove();
     for (const k in 页们) 页们[k].replaceChildren();
-    根.classList.remove("新版"); 版.classList.remove("带剖"); delete 版.dataset.向; 向 = ""; 图.重名 = true; 排版.开着 = false; history.scrollRestoration = "auto";
+    根.classList.remove("新版"); 版.classList.remove("带剖"); delete 版.dataset.向; 向 = ""; 图.重名 = true; 排版.开着 = false; history.scrollRestoration = "auto"; 归位(); 放剖();
   }
-  const 排版 = window.排版 = { 开着: false, 选天, 开页, 设比, 露图() { if (!横() && 比们[向] < .3) 设比(.4); } };
-  function 量栏() { 正.classList.toggle("中", 排版.开着 && 正.clientWidth < 560); }
-  const 换 = () => { if (小屏.matches && !排版.开着) { try { 装(); } catch (e) { console.error("手机排版", e); 拆(); } } else if (!小屏.matches && 排版.开着) 拆(); else 摆(); 量栏(); };
+  const 归位 = () => { const h = 正.querySelector(".站头"); if (h) h.append(读组); };      /* 电脑上，切换按钮放在攻略顶上那一条里 */
+  const 排版 = window.排版 = { 开着: false, 只看: 根.classList.contains("只看"), 切读, 选天, 开页, 设比, 露图() { if (!横() && 比们[向] < .3) 设比(.4); } };
+  let 栏宽 = 0;
+  function 量栏() { const w = 正.clientWidth; 正.classList.toggle("中", 排版.开着 && w < 560); if (排版.开着 && w !== 栏宽) 理题(); 栏宽 = w; }      /* 拖竖条会改标题栏的宽度，标题跟着重排 */
+  const 换 = () => { const 段 = innerWidth !== 上宽 && 近段; 上宽 = innerWidth; if (小屏.matches && !排版.开着) { try { 装(); } catch (e) { console.error("手机排版", e); 拆(); } } else if (!小屏.matches && 排版.开着) 拆(); else 摆(); 量栏(); if (段) { 回段(段); 近段 = 段; 原处 = null; } };
+  let 上宽 = innerWidth;
   /* 栏窄的时候，表格和两列的内容改成上下排 */
   new ResizeObserver(量栏).observe(正);
   new ResizeObserver(() => { 图栏.classList.toggle("矮图", 盒.clientHeight < 200); }).observe(盒);
-  addEventListener("resize", 换); 换();
+  addEventListener("resize", 换); addEventListener("scroll", 等记, { passive: true, capture: true });
+  归位(); 标读(); 换(); if (!排版.开着) 放剖();
 })();

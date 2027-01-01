@@ -64,7 +64,7 @@
     const 序 = 键 ? 现.slice().sort((a, b) => 键(a) - 键(b)) : 现;
     列.classList.toggle("平", !!键); 列.replaceChildren(...(!键 ? 地区序.map(g => 组(g, 序.filter(r => r.地 === g))) : 选.排 === 排法[1][0] ? 奥类.map(g => 组(g, 序.filter(r => 类奥(r) === g))).concat(组("", 序.filter(r => !r.奥))) : [组("", 序)]).filter(Boolean));
     计.textContent = 现.length === L.length ? `共 ${L.length} 条路线` : 现.length ? `筛出 ${现.length} 条` : "没有符合的路线，放宽一个条件试试。";
-    清钮.hidden = !Object.keys(初).some(k => k !== "排" && 选[k] !== 初[k]); 同步.forEach(f => f()); 存钮文();
+    const 选了 = 已选(); 筛钮.textContent = 选了.length ? `筛选（${选了.length} 项）` : "筛选"; 筛钮.classList.toggle("有", !!选了.length); 选字.textContent = 选了.join("、"); 清钮.hidden = !选了.length && !选.字; 同步.forEach(f => f()); 存钮文();
     try { sessionStorage.setItem(记, JSON.stringify(选)); } catch {}
     if (动图) 刷图(true);
   }
@@ -75,7 +75,13 @@
   搜框.addEventListener("input", e => { if (!e.isComposing) 搜了(); }); 搜框.addEventListener("compositionend", 搜了);      /* 拼音还没选好字时先不搜 */
   同步.push(() => { if (搜框.value !== 选.字) 搜框.value = 选.字; });
   const 边框 = 造("input", { type: "checkbox" }); 边框.addEventListener("change", () => { 选.边 = 边框.checked; 刷(); }); 同步.push(() => { 边框.checked = 选.边; });
-  const 清钮 = 造("button", { type: "button", class: "链 清除", hidden: true, 点: () => { Object.assign(选, 初, { 排: 选.排 }); 刷(); } }, "清除条件");
+  const 清钮 = 造("button", { type: "button", class: "链 清除", hidden: true, 点: () => { Object.assign(选, 初); 刷(); } }, "清除条件");
+  /* 条件平时收着，只露搜索框和“筛选”按钮；选了几项写在按钮上，选了什么写在条数旁边。展开没展开不用记 */
+  const 已选 = () => [选.天, 选.安, 选.难, 选.奥 && (选.奥 === 奥类[2] ? 选.奥 : "从奥什" + 选.奥), 选.地, 选.月 && 选.月 + " 月去", 选.排, 选.边 && "不用边境许可"].filter(Boolean);
+  const 选字 = 造("span", { class: "选字" }), 筛钮 = 造("button", { type: "button", class: "钮 筛钮", "aria-expanded": "false", "aria-controls": "筛选", 点: () => { 筛板.hidden = !筛板.hidden; 筛钮.setAttribute("aria-expanded", !筛板.hidden); } }, "筛选");
+  const 筛板 = 造("div", { class: "筛选", id: "筛选", hidden: true }, 组钮("天数", "天", ["当天", "2–4 天", "5 天以上"]), 组钮("安全", "安", Object.keys(安叫).map(a => a + "级")), 组钮("难度", "难", 难序), 组钮("从奥什", "奥", 奥类), 组钮("地区", "地", 地区序),
+    造("div", { class: "单们" }, 选单("月份", "月", [["", "哪个月都行"], ...Array.from({ length: 12 }, (_, i) => [String(i + 1), `${i + 1} 月去`])]), 选单("排序", "排", 排法.map(([名], i) => [i ? 名 : "", 名]))), 造("label", { class: "勾" }, 边框, "只看不用边境许可的"),
+    造("p", { class: "提示" }, "从奥什坐车的时间按不停车算，等车和换车另算。5 小时以内算半天。"));
 
   /* ---------- 存到手机：只在网址版可用 ---------- */
   const 能存 = !本地 && "serviceWorker" in navigator && "caches" in window, 存钮 = 造("button", { type: "button", class: "钮" }), 新钮 = 造("button", { type: "button", class: "钮", hidden: true }), 图钮 = 造("button", { type: "button", class: "钮", hidden: true }), 存况 = 造("p", { class: "计", role: "status" });
@@ -86,8 +92,8 @@
   async function 查存() {
     const c = await 库(); 旧存 = [];
     for (const r of L) {
-      const u = new URL(r.号 + "/", location.href).href, h = await c.match(u), 注 = 行.get(r).querySelector(".已存"), 存了 = !!h && await 有(c, u + "relief.webp") && await 有(c, u + "data.js") && await 有(c, u + "text.js"); 注.hidden = !存了; if (!存了) continue;
-      const 文 = await h.text(), 旧 = !!r.版 && ["data.js", "text.js", "relief.webp"].map(f => 文.split(f + "?v=")[1]?.slice(0, 4)).join("") !== r.版; 注.textContent = 旧 ? "已存到手机，网站上有更新" : "已存到手机"; if (旧) 旧存.push(r);
+      let 文 = ""; const u = new URL(r.号 + "/", location.href).href, h = await c.match(u), 注 = 行.get(r).querySelector(".已存"), 存了 = !!h && await 有(c, u + "relief.webp") && await 有(c, u + "data.js") && await 有(c, u + "text.js") && (!(文 = await h.text()).includes("geo.js?v=") || await 有(c, u + "geo.js")); 注.hidden = !存了; if (!存了) continue;      /* 以前存的页面没有 geo.js，照样算存过 */
+      const 旧 = !!r.版 && ["data.js", "text.js", "relief.webp", "geo.js"].map(f => 文.split(f + "?v=")[1]?.slice(0, 4)).join("") !== r.版; 注.textContent = 旧 ? "已存到手机，网站上有更新" : "已存到手机"; if (旧) 旧存.push(r);
     }
     新钮.hidden = !旧存.length; 新钮.textContent = `更新存过的 ${旧存.length} 条（约 ${兆(旧存)} MB）`;
   }
@@ -109,15 +115,13 @@
   document.getElementById("正文").replaceChildren(
     造("header", null, 造("h1", null, "吉尔吉斯徒步"), 造("p", { class: "外名" }, 造("span", { lang: "ru" }, "Пешие маршруты Кыргызстана"), 造("span", { lang: "en" }, "Hiking routes of Kyrgyzstan")),
       造("p", { class: "短句" }, `${L.length} 条路线，每条都有可拖动的地图、走法和交通。地名附俄语和英语，方便看路牌。`), 造("p", { class: "提示" }, "地图上的数字是那一带的路线数，点一下放大，点红点看路线。"),
-      造("p", null, 造("a", { class: "钮", href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"))),
-    造("div", { class: "筛选" }, 造("label", { class: "搜", for: "搜" }, 造("span", null, "找路线"), 搜框),
-      组钮("天数", "天", ["当天", "2–4 天", "5 天以上"]), 组钮("安全", "安", Object.keys(安叫).map(a => a + "级")), 组钮("难度", "难", 难序), 组钮("从奥什", "奥", 奥类), 组钮("地区", "地", 地区序),
-      造("div", { class: "单们" }, 选单("月份", "月", [["", "哪个月都行"], ...Array.from({ length: 12 }, (_, i) => [String(i + 1), `${i + 1} 月去`])]), 选单("排序", "排", 排法.map(([名], i) => [i ? 名 : "", 名]))), 造("label", { class: "勾" }, 边框, "只看不用边境许可的")),
-    造("div", { class: "计行" }, 计, 清钮), 造("details", { class: "级说" }, 造("summary", null, "安全等级是什么意思"), 造("ul", null, Object.entries(安叫).map(([a, 话]) => 造("li", null, 造("b", null, a + "级"), "：" + 话 + "。" ))), 造("p", null, "等级只按公开资料和地图评，看冰川、没有桥的大河、海拔、坡度、天数和资料多少，没有实地走过。甲级也会遇到坏天气和涨水，出发前仍要问当地人。")),
-    造("p", { class: "提示 说奥" }, "从奥什坐车的时间按不停车算，等车和换车另算。5 小时以内算半天。"), 列,
-    ...(能存 ? [造("section", { class: "先看" }, 造("h3", null, "进山前存到手机"), 造("p", null, "打开过的路线会自动存好。想一次存多条，先用上面的条件筛选，再点这里。苹果手机要先用 Safari“添加到主屏幕”，再从桌面图标进来存。"), 新钮, " ", 存钮, " ", 图钮, 存况)]
+      造("p", { class: "另看" }, 造("a", { href: "prepare" + (本地 ? "/index.html" : "/") }, "行前准备：签证、许可、现金、电话卡"))),
+    造("div", { class: "找行" }, 造("label", { class: "搜", for: "搜" }, 造("span", null, "找路线"), 搜框), 筛钮), 筛板,
+    造("div", { class: "计行" }, 计, 选字, 清钮), 造("details", { class: "级说" }, 造("summary", null, "安全等级是什么意思"), 造("ul", null, Object.entries(安叫).map(([a, 话]) => 造("li", null, 造("b", null, a + "级"), "：" + 话 + "。" ))), 造("p", null, "等级只按公开资料和地图评，看冰川、没有桥的大河、海拔、坡度、天数和资料多少，没有实地走过。甲级也会遇到坏天气和涨水，出发前仍要问当地人。")),
+    列,
+    ...(能存 ? [造("section", { class: "先看" }, 造("h3", null, "进山前存到手机"), 造("p", null, "打开过的路线会自动存好。想一次存多条，先点上面的“筛选”挑好，再点这里。苹果手机要先用 Safari“添加到主屏幕”，再从桌面图标进来存。"), 新钮, " ", 存钮, " ", 图钮, 存况)]
       : 本地 ? [] : [造("section", { class: "先看" }, 造("h3", null, "进山前存到手机"), 造("p", null, /MicroMessenger/i.test(navigator.userAgent) ? "微信里存不了，要换到浏览器：点右上角“…”，选“在浏览器打开”。苹果手机再点“分享”，选“添加到主屏幕”，从桌面图标进来，这里就会有存的按钮。" : "这个浏览器存不了。苹果手机请用 Safari，安卓手机请用 Chrome 打开。"))]),
-    造("p", { class: "尾" }, "所有路线都没有实地走过，线路来自开放街图，价格和班车会变，出发前请在当地再核对。"));
+    造("p", { class: "尾" }, "所有路线都没有实地走过，线路来自开放街图，坐车时间按不停车算，等车和换车另算，价格和班车会变，出发前请在当地再核对。"));
   刷(false); if (!现.length) { Object.assign(选, 初); 刷(false); }      /* 恢复的条件已经对不上任何路线，就从头来 */
   /* 从路线页点“全部路线”回来：停在刚才那一条，不用重新往下翻 */
   const 刚看 = performance.getEntriesByType?.("navigation")[0]?.type === "navigate" && 现.find(r => document.referrer === new URL(址(r), location.href).href); if (刚看) 行.get(刚看).scrollIntoView({ block: "center", behavior: "instant" });
