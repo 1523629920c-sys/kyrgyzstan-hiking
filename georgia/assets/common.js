@@ -294,6 +294,31 @@ Object.assign(window.公共内容.来源, {
   "https://wander-lush.org/tbilisi-to-tusheti/",
   "去图舍季的小巴、越野车和公路开放日期，2026 年 10 月更新"
  ],
+ "ge-ct-arv": [
+  "Caucasus Trekking: Hike in the Arsha valley",
+  "https://www.caucasus-trekking.com/treks/arsha-valley-hike",
+  "四个人自己走过的指南，轨迹文件里的时间是 2022 年 9 月，2023 年 3 月更新"
+ ],
+ "ge-gt-ars": [
+  "Georgia Travel: Arsha Waterfall",
+  "https://georgia.travel/arsha-waterfall",
+  "国家旅游局的瀑布介绍，不是实走，没写哪年更新"
+ ],
+ "ge-ct-art": [
+  "Caucasus Trekking: Hike in the Artkhmo gorge",
+  "https://www.caucasus-trekking.com/treks/artkhmo",
+  "作者自己走过的指南，轨迹是 2017 年的；写到 2025 年吊桥没了，2025 年 12 月更新"
+ ],
+ "ge-esri": [
+  "Esri World Imagery 卫星图",
+  "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "只用来看老路和河道在哪，没查拍摄日期，2027-01-02 查看"
+ ],
+ "ge-ct-ach": [
+  "Caucasus Trekking: Hike from Artani to Chargali",
+  "https://www.caucasus-trekking.com/treks/hike-from-artani-to-chargali",
+  "当地徒步向导自己走过的指南，轨迹文件里的时间是 2022 年 9 月，2023 年 11 月更新"
+ ],
  "ge-ct-chala": [
   "Caucasus Trekking: Hike to Chalaadi glacier",
   "https://www.caucasus-trekking.com/treks/chalaadi",
@@ -353,6 +378,61 @@ Object.assign(window.公共内容.来源, {
   "Travel and Tour World: Ushguli–Lentekhi road",
   "https://www.travelandtourworld.com/news/article/o0q2doz842rq/",
   "2026 年 7 月 19–23 日、8 月 28–30 日两次断路和恢复，2026 年 9 月 17 日的新闻"
+ ],
+ "ge-ct-zur": [
+  "Caucasus Trekking: Walk on the Zuruldi massif",
+  "https://www.caucasus-trekking.com/treks/zuruldi",
+  "作者自己走过的详细指南，没写哪年走，2024 年 8 月更新，写到 2024 年的围栏"
+ ],
+ "ge-ct-tsv": [
+  "Caucasus Trekking: Mestia to Ushguli via Tsvirmi",
+  "https://www.caucasus-trekking.com/treks/tsvirmiushguli",
+  "作者自己走过的详细指南，没写哪年走，页面标 2024 年 11 月更新，写到 2024 年的人数"
+ ],
+ "ge-ii-tsv": [
+  "Imperfect Idealist: Mestia to Ushguli Trek",
+  "https://imperfectidealist.com/mestia-to-ushguli-trek/",
+  "两个人 8 月中旬走的茨维尔米线，没写哪年走，2026 年 3 月发布、8 月更新"
+ ],
+ "ge-pp-tsv": [
+  "Packing Up the Pieces: Mestia to Ushguli with Tsvirmi",
+  "https://www.packing-up-the-pieces.com/mestia-to-ushguli-trek-guide-tsvirmi/",
+  "作者 9 月走的茨维尔米线，没写哪年走，2022 年 6 月发布、2024 年 2 月更新"
+ ],
+ "ge-tct-maz": [
+  "Transcaucasian Trail: Day Hikes from Mazeri",
+  "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/day-hikes-from-mazeri/",
+  "步道组织写的瀑布和冰川走法，没写哪年走，2024 年 6 月更新"
+ ],
+ "ge-ct-ush": [
+  "Caucasus Trekking: Hike from Mazeri to the Ushba glacier",
+  "https://www.caucasus-trekking.com/treks/ushba",
+  "作者自己走过的详细指南，没写哪年走，2018 年 11 月更新；只用来写地形和落石"
+ ],
+ "ge-ct-maz": [
+  "Caucasus Trekking: Best Day Hikes Around Mazeri",
+  "https://www.caucasus-trekking.com/regions/svaneti/best-hikes-around-mazeri",
+  "同一作者对马泽里几条线的比较，页面没写年份，2026-12 查看"
+ ],
+ "ge-ct-becho": [
+  "Caucasus Trekking: Mazeri towards Becho pass",
+  "https://www.caucasus-trekking.com/treks/mazeri-to-becho-pass-hike",
+  "作者走过同一条谷的上段，没写哪年走，2024 年 9 月更新；写了哪一段要边境许可"
+ ],
+ "ge-gtr-shd": [
+  "Georgia Travel: Mazeri to Shdugra waterfall",
+  "https://georgia.travel/hike-from-mazeri-village-to-shdugra-waterfall",
+  "格鲁吉亚旅游局官网，没写年份，2026-12 查看；只用来写取水的地方"
+ ],
+ "ge-mad-shd": [
+  "Madloba: Ushba and Shdugra waterfall",
+  "https://madloba.info/documents/81/08-ushba-shdugra-en.pdf",
+  "当地旅行网站的步道说明，2026 年 12 月更新；用来写大石堆和瀑布脚下的落石"
+ ],
+ "ge-mad-lift": [
+  "Madloba: Hatsvali cable car, lower station",
+  "https://www.madloba.info/en/mestia/transport/kanatnaia-doroga-khatsvali-nizhniaia-stantsiia/",
+  "当地旅行网站的缆车页面，2026 年 9 月更新；用来写开放时间和末班"
  ],
  "ge-cn-免签": [
   "中国驻格鲁吉亚使馆：关于互免普通护照签证协定的说明",

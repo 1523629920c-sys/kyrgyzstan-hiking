@@ -29,7 +29,7 @@
   const 外 = (俄, 英) => 俄 || 英 ? 造("span", { class: "外" }, 俄 ? 造("span", { lang: "ru" }, 俄) : null, 俄 && 英 ? " / " : null, 英 ? 造("span", { lang: "en" }, 英) : null) : null;
   const 数 = n => n.toLocaleString("en-US");
   const 段 = (文, 源号) => 文.map((t, i) => 造("p", null, t, i === 文.length - 1 ? 源(源号) : null));
-  const 表 = (头, 行) => 造("div", { class: "表框" }, 造("table", { class: 头.length > 3 ? "四栏" : null },
+  const 表 = (头, 行, 类 = 头.length > 3 ? "四栏" : null) => 造("div", { class: "表框" }, 造("table", { class: 类 },
     造("thead", null, 造("tr", null, 头.map(h => 造("th", { scope: "col" }, h)))),
     造("tbody", null, 行.map(r => 造("tr", null, r.map((c, i) => 造(i ? "td" : "th", i ? { class: /^约? ?[\d.,–]+ ?(公里|小时|分钟|米|索莫尼|美元)$/.test(c) ? "整" : null } : { scope: "row" }, c)))))));
   const 栏 = (号, 题, ...子) => 造("section", { "aria-labelledby": 号 }, 造("h2", { id: 号 }, 题), ...子);
@@ -405,7 +405,7 @@
     () => 栏("住宿", "住宿和用水", N.住宿 ? [N.住宿.说明 ? 造("p", null, N.住宿.说明, N.住宿.表 ? null : 源(N.住宿.源)) : null, N.住宿.表 ? 表(["地点", "住什么", "开放时间"], N.住宿.表) : null, N.住宿.价 ? 造("p", null, N.住宿.价) : null, N.住宿.提醒 ? 段(N.住宿.提醒, N.住宿.源) : null] : null,
       N.水 ? [造("h3", null, "喝水"), 造("p", null, N.水.文, 源(N.水.源))] : null),
 
-    () => 栏("花费", "花费和装备", N.花费 ? [表(["项目", "价格", "说明"], N.花费.表), N.花费.说明 ? 造("p", null, N.花费.说明, 源(N.花费.源)) : null] : null,
+    () => 栏("花费", "花费和装备", N.花费 ? [表(["项目", "价格", "说明"], N.花费.表, "四栏 三列"), N.花费.说明 ? 造("p", null, N.花费.说明, 源(N.花费.源)) : null] : null,
       造("h3", null, "必带装备"), 造("ul", { class: "清单" }, (装.必带 || 装备.必带).concat(装.另带 || []).map(x => 造("li", null, D.不给轨迹 ? x.replace("和本页的轨迹文件", "") : x))),
       (装.露营加 || 装备.露营加) && !装.不露营 ? [造("h3", null, "自己露营再加"), 造("ul", { class: "清单" }, (装.露营加 || 装备.露营加).map(x => 造("li", null, x)))] : null,
       R && R.租 ? 造("p", null, R.租.文, 源(R.租.源)) : null),
